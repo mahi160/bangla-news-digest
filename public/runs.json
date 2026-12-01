@@ -1,5 +1,847 @@
 [
   {
+    "dt": "2026-12-01T01:09:37.531Z",
+    "file": "runs/2026-12-01-0109.html",
+    "counts": {
+      "Local": 1,
+      "International": 26,
+      "Entertainment": 1,
+      "Tech": 52,
+      "Sports": 11
+    },
+    "grouped": {
+      "Entertainment": [
+        {
+          "headline": "নির্বাহী ম্যাজিস্ট্রেটদের অতিরিক্ত ক্ষমতা দিল বাংলাদেশের সরকার",
+          "excerpt": "সরাসরি কভারেজসোমবার সারাদিন যা যা হলো:\n      শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল ১৫ বছর পরিচালনার জন্য বেবিচক ও জাপানি কনসোর্টিয়ামের মধ্যে চুক্তি স্বাক্ষর করা হয়েছে।\n    \n      বাংলাদেশের নির্বাহী ম্যাজিস্ট্রেটদের এক বছরের জন্য বিচারিক ক্ষমতা দিয়ে প্রজ্ঞাপন জারি করেছে মন্ত্রিপরিষদ বিভাগ।\n    \n      আগামীকাল পহেলা ডিসেম্বর থেকে বাংলাদেশের সরকারি অফিস সকাল নয়টা থেকে বিকাল পাঁচটা পর্যন্ত…",
+          "source": "BBC Bangla Entertainment",
+          "link": "https://www.bbc.co.uk/bengali/live/cjkgk42e37rlt?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5db8/live/4c74fef0-ecce-11f1-99b6-a35a62fa4264.jpg",
+          "time": ""
+        }
+      ],
+      "International": [
+        {
+          "headline": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+          "excerpt": "Skip linksSkip to Content Live Navigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored Content Live Navigation menuUS-Israel war on IranStrait of HormuzDid Iran capture a US submarine?Why have  strikes resumed?Al…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+          "author": "Enes Abuomer, Adam Hancock",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261130__D93J3KF__v1__HighRes__YemenSaudiIranUsIsraelWarDemo-1796076742.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+          "excerpt": "Hasan plans to file a habeas corpus petition, citing ‘unlawful command influence’ in the approval of his execution.A federal judge in the United States has temporarily paused the execution of Nidal Hasan, the man convicted of killing 13 people during a 2009 attack at the Fort Hood military base in Texas.On Monday, US District Judge Anthony Mattivi granted Hasan’s request for a stay of execution,…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0dfcb8-1796078776.jpg?resize=1920%2C1440",
+          "time": "ভোর ৫:৫৯"
+        },
+        {
+          "headline": "Did Palestine just lose its staunchest supporter in Europe?",
+          "excerpt": "NewsFeedSpain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority between them, ending eight years of a PM who recognised Palestine. So, what happens now that Palestine lost its most vocal supporter in Europe?Published On 30 Nov 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796077168.jpg?resize=1920%2C1080&quality=80",
+          "time": "ভোর ৪:২২"
+        },
+        {
+          "headline": "See how World Cup stadium was transformed into a new venue",
+          "excerpt": "NewsFeedDoha’s Al Janoub Stadium is set to make sporting history as the first venue to host matches at both the FIFA Football World Cup in 2022 and the FIBA Basketball World Cup in 2027. Al Jazeera’s David Stokes explores how the venue has been reinvented into an 8,200-seat basketball arena.Published On 30 Nov 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796077281.jpg?resize=1763%2C1080&quality=80",
+          "time": "ভোর ৪:২১"
+        },
+        {
+          "headline": "US warns of ‘significant deterioration in China’s investment climate’",
+          "excerpt": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by BeijingThe United States has issued an advisory warning US companies of growing risks of doing business in China, just two weeks before US President Donald Trump is set to host his Chinese counterpart Xi Jinping in Miami.The warning on Monday comes after a scandal involving Nvidia…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+          "author": "By AP and Reuters",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b095ec3-1795776195.jpg?resize=1920%2C1440",
+          "time": "ভোর ৪:১০"
+        },
+        {
+          "headline": "Nine nations sign charter for world’s first global defence bank",
+          "excerpt": "Canada has championed the creation of the DSRB bank, securing roughly $4bn to fund defence projects among member states.Nine countries have signed ⁠⁠the founding charter for the world’s first global defence bank, a Canada-led initiative aimed at assisting participating nations in securing defence-related financing.Monday’s signing ceremony in Luxembourg marked the establishment of the Defence…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/cxc-1796067251.jpg?resize=1920%2C1440",
+          "time": "রাত ৩:০৭"
+        },
+        {
+          "headline": "Poland’s president blocks bid to ease restrictions on abortion",
+          "excerpt": "The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one.Poland’s staunchly right-wing president has vetoed two bills that would have eased the country’s strict restrictions on abortion.The vetoes exercised by Karol ⁠Nawrocki blocked a government bill that would have permitted abortions in cases of foetal abnormalities and removed…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0dd669b81f-1796068969.jpg?resize=1920%2C1440",
+          "time": "রাত ২:৫৪"
+        },
+        {
+          "headline": "Meta glasses thief gave himself away by recording his face, Canadian police say",
+          "excerpt": "Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses went wrong after he accidentally recorded a video of his own face.Authorities say a man walked into an eyewear store in Innisfil, Ontario, earlier in the month and asked staff if he could try on a pair of Ray-Ban Meta glasses.The spectacles, which typically range in price from $379 to $650, can…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+          "author": "Leyland Cecco",
+          "image": "https://i.guim.co.uk/img/media/14b50de35fcbd232b9a04e57dbccf3f6b3f73e59/0_34_1208_966/master/1208.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=548ba0b9d2da52c9668494ecc33d4d61",
+          "time": "রাত ১২:২১"
+        },
+        {
+          "headline": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+          "excerpt": "Georgetown academic is subject of several legal challenges, as the Trump administration seeks to deport him.A United States immigration judge has ruled that the administration of US President Donald Trump can deport Badar Khan Suri, a Georgetown University scholar who had advocated for Palestinian rights and opposed Israel’s war in Gaza.Suri’s attorneys said on Monday that a US immigration…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0dd47d97200-1796068477.jpg?resize=1920%2C1440",
+          "time": "রাত ২:৫১"
+        },
+        {
+          "headline": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+          "excerpt": "Ol Pejeta conservancy says CEO, Justin Heath, will step down from his role as investigation continues.Investigators have arrested the chief executive of one of Kenya’s best-known wildlife conservancies after a search revealed unregistered weapons, elephant tusks and a dried lion skin.Justin Heath, chief executive of Ol Pejeta Conservancy, was arrested for illegal possession of wildlife trophies…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26333562654081-1796067849.jpg?resize=1920%2C1440",
+          "time": "রাত ২:৩৮"
+        },
+        {
+          "headline": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "excerpt": "European states reiterate support for Kyiv but say they fear broader escalation of conflict following attacks on Russian ships off Libya and Finland.Germany and Italy have expressed concern over the widening of the Russia-Ukraine war days after Kyiv launched attacks on ships in the Baltic and Mediterranean Seas.During a press conference in ⁠⁠Rome on Monday alongside German Chancellor Friedrich…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261122__D8AN4NQ__v1__HighRes__FinlandRussiaUkraineBalticSecurityTransport-1795425878.jpg?resize=1200%2C610&quality=80",
+          "time": "রাত ১:৫০"
+        },
+        {
+          "headline": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+          "excerpt": "Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to the region.Residents in some areas of the city of Los Angeles are facing evacuation warnings ahead of a storm that is expected to bring potentially dangerous flash-flooding to southern California.Weather forecasters have said that heavy rain is set to begin on Monday night and will…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+          "author": "Brian Osgood",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T155439Z_132753672_RC27YOALETY4_RTRMADP_3_USA-WEATHER-CALIFORNIA-1796063340.jpg?resize=1920%2C1440",
+          "time": "রাত ১:২৭"
+        },
+        {
+          "headline": "Bolivia deploys army nationwide amid strike over diesel price hike",
+          "excerpt": "Bolivia’s ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.The Bolivian government has deployed the armed forces nationwide in response to transport unions launching a large-scale strike protesting diesel price increases.Defence Minister Ernesto Justiniano said on Monday that the measures were preventative and aimed at guarding critical infrastructure ‌and protecting…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+          "author": "By AP and Reuters",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0dac0e-1796058126.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:৩০"
+        },
+        {
+          "headline": "Can Eisenkot break Israel’s political deadlock?",
+          "excerpt": "Inside StoryPrime Minister-Designate faces a December 6 deadline to form a coalition.Israel is at a political crossroads.The future of its government and, crucially, its policy towards Palestinians, is uncertain.Recommended Stories list of 3 itemslist 1 of 3Where things stand after Eisenkot-Netanyahu coalition talkslist 2 of 3Eisenkot plays down prospect of forming unity government with…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796057540.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১২:৩০"
+        },
+        {
+          "headline": "Anthropic delays AI model release to focus on safer technology",
+          "excerpt": "Anthropic advocates for regulations allowing the US government to halt the development of overly powerful AI models.Anthropic said it is slowing down the release of its next artificial intelligence (AI) model as it pushes for safer development of the technology.In a lengthy blog post on Monday, CEO Dario Amodei said the company would delay the release of the model for at least six weeks which,…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
+          "author": "Andy Hirschfeld",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0da7698bde4-1796056937.jpg?resize=1920%2C1350",
+          "time": "রাত ১২:২১"
+        },
+        {
+          "headline": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+          "excerpt": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.A left-wing French member of the European Parliament has received a six‑month suspended prison sentence after a Paris court found that she had expressed support for “terrorism” in a social media post.In a statement on Monday, the court said that Rima Hassan had been found “guilty of…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+          "author": "By AFP and Reuters",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:১৯"
+        },
+        {
+          "headline": "Board of Peace officials brief Trump on Gaza stabilization force",
+          "excerpt": "Senior officials from the United States-backed Board of Peace have briefed US President Donald Trump on their “progress in implementing” his 20-point peace plan for Gaza as plans for a so-called International Stabilization Force (ISF) for the strip appear to be gaining pace.According to a White House official, the board’s envoy, Nickolay Mladenov, attended the meeting on Monday alongside former…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:১৩"
+        },
+        {
+          "headline": "Two children die hours after father drowns in Sydney, with mother later pulled from water",
+          "excerpt": "Police are investigating the deaths of a family of four after a woman and two children were found dead in Sydney on Monday and a fisherman drowned off a popular beach on Sunday.Emergency services were called to Wedding Cake Rock in the Royal national park about 2.30pm Monday after reports of a woman’s body in the water, about 25 metres down from the sandstone rock formation.Marine Area Command…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
+          "author": "Achol Arok",
+          "image": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/480_0_4800_3840/master/4800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c471aa31162ab0a8683ad8821610a756",
+          "time": "সকাল ৬:৪৫"
+        },
+        {
+          "headline": "Pakistan and India tussle over Netflix programming",
+          "excerpt": "The latest move in a back-and-forth brawl between the access to each other’s media.The Pakistan Telecommunication Authority (PTA) has called on Netflix to suspend access to Indian programming as the Asian rivals conduct a back-and-forth nationalist tussle over broadcasting.The PTA said in a statement issued on Monday that it had made the call due to the restriction of Pakistani content on the…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0da35f-1796055903.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:১০"
+        },
+        {
+          "headline": "Jess Wilson’s pledge to scrap First Nations treaty will not save costs, former commissioner says",
+          "excerpt": "Victoria’s inaugural treaty commissioner is holding out hope the incoming Coalition government will spare the state’s historic agreement with its First Peoples, despite new premier Jess Wilson’s pledge to scrap it.Wilson has promised to repeal Victoria’s treaty – the first in Australia – within the first 100 days of government and replace it with a standalone government department called First…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/01/victoria-election-jess-wilson-pledge-to-scrap-first-nations-treaty-ntwnfb",
+          "author": "Douglas Smith, Benita Kolovos",
+          "image": "https://i.guim.co.uk/img/media/e6690c35b57e64fa0f30cf30b123dbe366c9d3f7/500_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=10bb50a4ad27564239c8750e10387bc1",
+          "time": "ভোর ৫:০০"
+        },
+        {
+          "headline": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+          "excerpt": "The Greens will help the Albanese government secure its $10bn-a-year free trade deal with the European Union next year after the Coalition’s infighting risked stalling the agreement further.With the minor party’s support in the Senate, Australia is expected to ratify the enabling laws early next year with the major trading bloc after nearly a decade of talks.The Coalition had not yet formally…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+          "author": "Sarah Basford Canales",
+          "image": "https://i.guim.co.uk/img/media/d5fb09657851d45f8199440035f90c04a0776673/1220_19_5122_4098/master/5122.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f9d9a22cba3df62c1dc43267333df84f",
+          "time": "রাত ২:৫৪"
+        },
+        {
+          "headline": "Powell takes aim at Gove’s legacy with sweeping changes to education in England",
+          "excerpt": "In proposing the biggest changes to the English curriculum in over a decade, Lucy Powell has one particular predecessor in her sights.“Michael Gove was the future once,” she told MPs on Monday, referring to a man who left the office she now occupies over a decade ago. “Now he wants us to rest on our laurels.”The education secretary outlined her sweeping plans on Monday, including the removal of…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy",
+          "author": "Kiran Stacey, Sally Weale",
+          "image": "https://i.guim.co.uk/img/media/dc1312c0d0a5bd49e96d9b385c7115513f1dae41/212_0_2501_2001/master/2501.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=af7826287e7a494571b409ae98120d53",
+          "time": "ভোর ৪:২৩"
+        },
+        {
+          "headline": "Spelling and grammar tests for primary school leavers to be scrapped in England",
+          "excerpt": "The government is to scrap compulsory spelling and grammar tests for primary school leavers as part of radical changes to the national curriculum and assessment in England, which will also cut time spent sitting GCSE exams to alleviate the burden on pupils.The education secretary, Lucy Powell, said a consultation would be launched on making the current spelling, punctuation and grammar (Spag)…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+          "author": "Sally Weale, Kiran Stacey",
+          "image": "https://i.guim.co.uk/img/media/15ab72552c5684a6d1c1feaf11288e0d8b7dcf3d/937_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0696bf81c75d4271f1fa6905afb09432",
+          "time": "রাত ১:৫৯"
+        },
+        {
+          "headline": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+          "excerpt": "She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk.If approved, construction would begin on the Norwich Apex datacentre in autumn 2027, about half a mile from the Marston Marsh nature reserve. Activists say noise…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+          "author": "George Francis Lee",
+          "image": "https://i.guim.co.uk/img/media/eaf0c3dffa36419eab8c6988461c58201d283524/0_296_5464_4369/master/5464.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=00502473ce295286cd761b4750c06ede",
+          "time": "রাত ১:৪৮"
+        },
+        {
+          "headline": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+          "excerpt": "A federal judge in Kansas has ordered a halt in the pending execution of Nidal Hasan, the former US army major sentenced to death for murdering 13 people in a 2009 gun rampage, postponing for now what would have been the first US military firing squad since 1945. US district judge Tony Mattivi issued a six-month pause in what was scheduled to be the first military execution in the US since 1961.…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+          "author": "Ed Pilkington",
+          "image": "https://i.guim.co.uk/img/media/0b0a76dc3e9c33ec1515d17919493f347b688209/458_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=353ec02ae3afc0b1915986eb834bcf4f",
+          "time": "ভোর ৫:৩৪"
+        },
+        {
+          "headline": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+          "excerpt": "The mayor of Los Angeles, Karen Bass, urged residents to work from home as a powerful, potentially “life-threatening” storm supercharged by El Niño is expected to bring heavy rains and strong winds to southern California on Tuesday.“Angelenos need to take this storm very seriously,” Bass said in a Sunday press release, citing potential risks including downed trees and power lines, flooded roads,…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+          "author": "Cris Seda Chabrier",
+          "image": "https://i.guim.co.uk/img/media/1b92abae746c19a2d199a36b0969a0fa1dce94ba/596_0_5415_4333/master/5415.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=672b165ecb54f3234bdaea845f3fe9e2",
+          "time": "রাত ২:৪৪"
+        }
+      ],
+      "Local": [
+        {
+          "headline": "বাংলাদেশে চলমান অস্থিরতার মধ্যে বিদ্যুৎ স্থাপনার নিরাপত্তা জোরদারের নির্দেশ",
+          "excerpt": "সরাসরি কভারেজলাইভ পাতায় রিপোর্টিং করেছেন মুকিমুল আহসান, সম্পাদনায় সায়েদুল ইসলামরোববার সারাদিন যা যা হলো:\n      ঢাকার গুলশান এলাকা\nথেকে ক্ষমতাচ্যুত আওয়ামী লীগ সরকারের স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের সাবেক\nপ্রতিমন্ত্রী স্বপন ভট্টাচার্যকে আটক করেছে মহানগর গোয়েন্দা পুলিশ।\n    \n      দেশের চলমান\nঅস্থিরতার মধ্যে বাংলাদেশের বিদ্যুৎ বিভাগের আওতাধীন বিভিন্ন বিদ্যুৎ…",
+          "source": "BBC Bangla",
+          "link": "https://www.bbc.co.uk/bengali/live/c6vg2vx3kdrkt?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/571d/live/26b7de70-ec02-11f1-99b6-a35a62fa4264.jpg",
+          "time": ""
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "UEFA orders closed-door Marseille match as Bulgaria launches attempted murder probe",
+          "excerpt": "Published : 1 December 2026\n            \n          \n          •\n                Updated : 1 December 2026, 01:27\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tAgencies \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tA blood-stained face Levski supporter tries to escape from Marseille supporters prior to the UEFA Europa League, league phase matchday 5,…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/uefa-orders-closed-door-marseille-match-bulgaria-launches-attempted-murder-probe-4337306",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/AFP__20261126__D8QP98G__v8__HighRes__TopshotFblEurC3MarseilleLevskiSofia%20%281%29.jpg",
+          "time": "রাত ১:২৭"
+        },
+        {
+          "headline": "VAR-style manager challenges set for EFL Trophy trial",
+          "excerpt": "Image source, Getty ImagesImage caption, In the Fifa trial each coach gets two challenge cards which they submit to initiate a Football Video Support reviewByFootball issues correspondentA variation of the video assistant referee which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.BBC Sport understands Football Video Support (FVS) will be…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+          "author": "Dale Johnson",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ebd4/live/25077e60-ed0a-11f1-80a2-134e283dd7fd.jpg",
+          "time": "রাত ১২:৫৯"
+        },
+        {
+          "headline": "'You can’t buy your way out': Pochettino warns Man Utd against January fix",
+          "excerpt": "Published : 1 December 2026\n            \n          \n          •\n                Updated : 1 December 2026, 00:29\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Reuters \n\t\t\t\t\t\t\n\t\t\t\t\t\nMauricio Pochettino has warned Manchester United cannot spend their way out of trouble by bringing in new players during the January…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/you-cant-buy-your-way-out-pochettino-warns-man-utd-against-january-fix-4337296",
+          "author": "AFP, London",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/2026-11-25T210738Z_1804973304_UP1EMBP1MOOME_RTRMADP_3_SOCCER-CHAMPIONS-SCP-MUN.JPG",
+          "time": "রাত ১২:২৯"
+        },
+        {
+          "headline": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+          "excerpt": "Image source, Getty ImagesImage caption, Manchester United head coach Mauricio Pochettino with Harry Maguire (left) and Bruno Fernandes after the 4-0 home defeat by BrentfordThere it is, in black and white.At the top of page four of a 91-page document published by the New York Stock Exchange to accompany Manchester United's end of year financial results to 30 September 2026.\"We cannot ensure…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+          "author": "Simon Stone, Dan Roan, Sami Mokbel",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/efa9/live/22e8e820-ecde-11f1-a094-5fdc692f3e33.jpg",
+          "time": "রাত ১২:২৮"
+        },
+        {
+          "headline": "Wu holds off Holt as Ding stuns Carter at UK Championship",
+          "excerpt": "World champion Wu Yize held off a spirited Michael Holt fightback to win 6-5 in a decider as he booked his place in the last 16 of the UK Championship at the York Barbican. As in their meeting 12 months ago at the same venue, Wu took control early on, making breaks of 60, 63 and 51 to go 3-1 and 4-1 up.However, Holt, 48, who came through qualifying, rallied with runs of 56, 53, 54 and 78 and had…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/snooker/articles/cry490qk24xyo?at_medium=RSS&at_campaign=rss",
+          "author": "Steve Sutcliffe",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f1bc/live/77907da0-ece5-11f1-bea7-dbdff43ac2cf.jpg",
+          "time": "ভোর ৪:৪৩"
+        },
+        {
+          "headline": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+          "excerpt": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak.Crystal Palace and Sunderland have joined the race to sign Tottenham's 29-year-old Brazil forward Richarlison. (Times - subscription required), externalTottenham have told Manchester United they must pay £10m to…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/22d3/live/6a36d3f0-ed0a-11f1-80a2-134e283dd7fd.png",
+          "time": "ভোর ৪:৩১"
+        },
+        {
+          "headline": "Browns quarterback Watson's season ended by injury",
+          "excerpt": "Cleveland Browns quarterback Deshaun Watson will miss the rest of the NFL season after sustaining a serious knee injury on Sunday.The Browns said Watson will have surgery on Monday after suffering a fracture to the top of his left tibia and ligament damage.The 31-year-old was carted off after being injured on his team's last drive in Sunday's 16-13 home defeat by the Las Vegas Raiders.That might…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+          "author": "Ben Collins",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bd5b/live/8943ace0-ed01-11f1-acab-11ae6ecdc5c2.jpg",
+          "time": "রাত ৩:৪৪"
+        },
+        {
+          "headline": "Broncos 'shocked' by death of defensive coach Cain",
+          "excerpt": "The Denver Broncos are in mourning after the \"sudden\" death of defensive line coach Jamar Cain aged 46.Cain had been involved with the Broncos' staff for their defeat to Pittsburgh Steelers on Friday and the cause of death has not yet been provided.A statement from the Broncos said they were \"shocked and devastated\" by the \"sudden passing\" of Cain.Sacramento-born Cain had joined head coach Sean…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/american-football/articles/crp3ed8qq32vo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6fa2/live/b591a1d0-ecfc-11f1-acab-11ae6ecdc5c2.jpg",
+          "time": "রাত ৩:০৬"
+        },
+        {
+          "headline": "Nicholson denies Desmond has 'undue influence' at Celtic",
+          "excerpt": "Celtic chief executive Michael Nicholson rejected claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claimed comments by the principal shareholder's son at last year's annual general meeting were \"twisted\".The meeting at Celtic Park was abandoned when shareholders jeered Ross Desmond - who attended in place of his father - for…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bcf3/live/b7a22490-ecf7-11f1-acab-11ae6ecdc5c2.jpg",
+          "time": "রাত ২:০৬"
+        },
+        {
+          "headline": "Millwall release Baker-Boaitey after social media posts",
+          "excerpt": "Millwall have released forward Benicio Baker-Boaitey after an investigation into social media posts critical of senior figures at the club.The 22-year-old winger, who joined from Brighton & Hove Albion in February 2025 for an undisclosed fee, leaves the Championship club without making a first-team appearance.Millwall opened disciplinary proceedings into the England Under-20 international…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/efda/live/fe5e1d50-ece6-11f1-bea7-dbdff43ac2cf.jpg",
+          "time": "রাত ১:০০"
+        },
+        {
+          "headline": "The cause for concern as Wales hunt Six Nations scalps",
+          "excerpt": "Image source, Huw Evans Picture AgencyImage caption, Wales made 227 tackles to Japan's 98 in the Nations ChampionshipByChris KirwanBBC Sport WalesWales were on a three-year Six Nations losing streak in March, yet they will go into the 2027 championship with a target of at least two victories.There has been an upsurge in Welsh belief courtesy of November performances in the Nations…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqkgmzd0nkk7o?at_medium=RSS&at_campaign=rss",
+          "author": "Chris Kirwan",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bb44/live/0b14cae0-ecaf-11f1-8c26-c73f200610dd.jpg",
+          "time": "ভোর ৪:০০"
+        }
+      ],
+      "Tech": [
+        {
+          "headline": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+          "excerpt": "But migration means a lot of time-consuming change. Hanible says the biggest migration challenge was dealing with the “unknown.” He explained:\nThat’s getting the data together, making sure everything was properly staged, taking care of the nuance of the business, and ensuring that business connectivity wasn’t disturbed while we were doing the migration connectivity on the back-end.\nHe said…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+          "author": "Scharon Harding",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
+          "time": "ভোর ৫:২৯"
+        },
+        {
+          "headline": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
+          "excerpt": "Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and rounded up the best discounts on the litany of presents we’ve recommended over the past several years.Our picks span budgets and interests, from a $90 camera-equipped bird feeder to Sony’s…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
+          "author": "Sheena Vasani",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6928.jpeg?quality=90&strip=all&crop=0%2C10.728990089582%2C100%2C78.542019820836&w=1200",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm",
+          "excerpt": "Southern California faces “life-threatening flash flooding” on Monday and Tuesday as a powerful storm hits the region. The record-breaking El Niño is juicing up the storm, which could pose a particularly serious threat to regions of the Los Angeles area ravaged by intense wildfires nearly two years ago.Los Angeles mayor Karen Bass declared a state of emergency Monday in advance of the storm,…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/",
+          "author": "Molly Taft",
+          "image": "https://media.wired.com/photos/6b0dc8e190321b60e773bbb8/191:100/w_1280,c_limit/Heavy-Rain-LA-Fire-Burn-Scars-Are-Recipe-for-Mudslide-Disaster-Science-2305531739.jpg",
+          "time": "সকাল ৬:৩৫"
+        },
+        {
+          "headline": "8 Useful Chrome 157 Features For Googlebook You Should Know About",
+          "excerpt": "Google is playing catch-up, releasing some features that should've been in Googlebook OS from day…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about/",
+          "author": "Jules Wang",
+          "image": "https://www.engadget.com/img/gallery/8-useful-chrome-157-features-for-googlebook-you-should-know-about/l-intro-1795627315.jpg",
+          "time": "সকাল ৬:৩০"
+        },
+        {
+          "headline": "Nothing teases ‘Essential’ app launching soon with its new earbuds – here’s what it can do",
+          "excerpt": "Alongside its new AI recorder, Ear (note), Nothing is launching an “Essential” app that will be able to organize recordings and act on what it “hears.”\n\n\n\nThe Essential app, Nothing says, will build on Essential Space. That’s an app on Nothing Phones that can analyze and create tasks, summaries, and more from screenshots or pictures.\n\n\n\nThis new app will do the same thing, but for voice and…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/11/30/nothing-essential-app/",
+          "author": "Ben Schoon",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/nothing-essential-app-ear-note-copy.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "ভোর ৪:১৫"
+        },
+        {
+          "headline": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+          "excerpt": "Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing “the recent substantial increase in games… shipping on Steam” and the delays that increase is causing in Valve’s traditional review process.\nIn recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+          "author": "Kyle Orland",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
+          "time": "ভোর ৪:১৯"
+        },
+        {
+          "headline": "Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials",
+          "excerpt": "Nov 30, 2026 7:13 PMThe Best Cyber Monday Travel Deals You Can Still Shop TonightBefore you pack for the holidays, save on a roomy carry-on, compression cubes, or an AirTag to tuck into your checked bag.If you’ll be traveling for the upcoming holidays—as many of us are—a roomy carry-on, packing cubes that keep your suitcase organized, and a few well-chosen accessories can make your trip a little…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/cyber-monday-travel-deals-11-30-2026/",
+          "author": "Kat Merck",
+          "image": "https://media.wired.com/photos/6893588e2d5fc658cf0c25e4/191:100/w_1280,c_limit/Packing%20Cubes-2024_00-Lede.jpg",
+          "time": "সকাল ৬:১৩"
+        },
+        {
+          "headline": "3 ways to get your phone ready for a holiday road trip",
+          "excerpt": "Prepare more than your wardrobe and car before you get on the road in…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2328190/ways-get-your-phone-ready-holiday-road-trip/",
+          "author": "Roger Fingas",
+          "image": "https://www.engadget.com/img/gallery/3-ways-to-get-your-phone-ready-for-a-holiday-road-trip/l-intro-1795621274.jpg",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "These 8 Black Friday deals are still available, and I vouch for all of them",
+          "excerpt": "Black Friday has come and gone, and you’ve likely looked at all the recommendation lists and gift guides and ordered a couple things. So here’s another such list, made up of a few gadgets that have really made me happy, or improved my life in some way, over the past year.\n\n\n\nXTEINK X4 Pro: $99 $84 right now\n\n\n\nThe most interesting thing about the XTEINK X4 Pro is how little room it asks for. Its…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/11/30/these-8-black-friday-deals-are-still-available-and-i-vouch-for-all-of-them/",
+          "author": "Daniel Bader",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-z-fold-8-review-40.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ৩:৫৫"
+        },
+        {
+          "headline": "China’s new export rules may block US access to robotics hardware",
+          "excerpt": "Skip to content\n\n  \n\n\n\n            \n  \n  \n  \n    \n      \n    \n  \n  \n    Export controls strike back\n  \n\n    \n\n    \n\n    \n      US companies like Tesla still depend heavily on China’s robotics supply chain.\n    \n\n          \n    \n    \n\n    \n  \n\n\n\n  \n\n  \n      \n    \n    \n                      \n                      \n          China announced new restrictions on exports of robots and related…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+          "author": "Jeremy Hsu",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+          "time": "ভোর ৪:০৭"
+        },
+        {
+          "headline": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
+          "excerpt": "In an alternate world, I’m the kind of person who grows her own produce and herbs, meal-preps every Sunday, and buys exclusively organic groceries from my local farmer’s market. But in this world, I live in a Chicago apartment with no counter space, a black thumb, and absolutely no desire to spend my precious free time sourcing ingredients. Without the occasional meal kit, I’d probably funnel my…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
+          "author": "Boutayna Chokrane",
+          "image": "https://media.wired.com/photos/6a823658a0ec4702efa7eaf3/191:100/w_1280,c_limit/Review-(2026)--CookUnity-Prepared-Delivery-Meals.jpg",
+          "time": "ভোর ৪:৩৬"
+        },
+        {
+          "headline": "Apple's Spotlight can do a lot more than just search for apps",
+          "excerpt": "From quick calculations to changing settings, here’s what you can do with…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+          "author": "Filipe Espósito",
+          "image": "https://www.engadget.com/img/gallery/apples-spotlight-can-do-a-lot-more-than-just-search-for-apps/l-intro-1795616655.jpg",
+          "time": "ভোর ৫:৩০"
+        },
+        {
+          "headline": "This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]",
+          "excerpt": "Find Hub trackers are everywhere now, with the wallet cards perhaps among the most useful because, after all, losing your wallet is everyone’s nightmare. Lately, though, I’ve been checking out the “LOC8” wallet from Journey, a magnetic wallet that has a Find Hub tracker baked in, and happens to fit my Pixel perfectly too.\n\n\n\nFor the past few years, my daily carry has included a Peak Design Slim…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/11/30/journey-loc8-android-find-hub-wallet-pixel/",
+          "author": "Ben Schoon",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/journey-loc8-wallet-pixel-1.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১:৩০"
+        },
+        {
+          "headline": "Apple launches its first (RED) products in three years",
+          "excerpt": "A closer look at the (RED) model of the Apple Watch Series 12.\n                              \n                  Credit:\n                                      Apple\n                                  \n                          \n          \n          \n        \n    \n    \n      A closer look at the (RED) model of the Apple Watch Series 12.\n\n              \n          Credit:\n\n          \n         …",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+          "author": "Scharon Harding",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
+          "time": "রাত ৩:২৭"
+        },
+        {
+          "headline": "The best deals and discounts to grab before Cyber Monday ends",
+          "excerpt": "$599Apple’s most affordable laptop uses the same A18 Pro chip found in the iPhone 16 Pro. It features a vibrant 13-inch display, surprisingly good speakers, and 8GB of RAM, making it a solid option for students and anyone who needs a laptop for everyday tasks. Read our review.$5You can get an ad-supported Disney Plus and Hulu bundle for $4.99 a month ($8 off) for an entire year. Both streaming…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+          "author": "Brad Bourque",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "সকাল ৬:১৪"
+        },
+        {
+          "headline": "The 8 Best Cyber Monday Deals on Laptops (2026): Last Call for up to $800 Off",
+          "excerpt": "Cyber Monday sales will end tonight, but you can still get the best deals on laptops. As WIRED’s head laptop reviewer, I’m seeing solid discounts on some of the best laptops I’ve tested this year, whether you’re looking for a new MacBook or Windows laptop.Want more deals? Check out our guide to the Absolute Best Cyber Monday Deals, the Best Cyber Monday TV Deals, Best Cyber Monday MacBook Deals,…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
+          "author": "Luke Larsen",
+          "image": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/191:100/w_1280,c_limit/The-Best-Black-Friday-Laptop-Deals.jpg",
+          "time": "ভোর ৪:০৪"
+        },
+        {
+          "headline": "When are solar panels worth the investment in your home?",
+          "excerpt": "It's worth doing the math before making the switch to solar.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                   …",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2328186/when-home-solar-panels-worth-investment/",
+          "author": "Thomas Godwin",
+          "image": "https://www.engadget.com/img/gallery/when-are-solar-panels-worth-the-investment-in-your-home/l-intro-1795623892.jpg",
+          "time": "ভোর ৫:০০"
+        },
+        {
+          "headline": "Giant collection of Android games and apps on sale for Cyber Monday",
+          "excerpt": "Reg. $1+/FREE+\n\nWe are well into the final 24 hours of the biggest deal event of the year and Amazon’s massive Cyber Monday sale is flying. We are taking a short break to surface a very much not so short lineup of the best Google Play app and game deals live for Cyber Monday, just be sure to also scope out the brand new Amazon Android Alexa Tablets from just $130, up to $400 off the latest Pixel…",
+          "source": "9to5Google",
+          "link": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
+          "author": "Justin Kahn",
+          "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Google-Play-collage-df3ee7.webp?resize=1200,628",
+          "time": "রাত ১:২১"
+        },
+        {
+          "headline": "Amazon takes another shot at productivity software, this time with AI agents",
+          "excerpt": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.\nQuick Docs, Quick Sheets, and Quick Slides are part of AWS Quick, an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automation, and a generative AI chatbot. Like other productivity suites aimed at businesses today, the new cloud-based apps…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "author": "Scharon Harding",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+          "time": "রাত ২:১৩"
+        },
+        {
+          "headline": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+          "excerpt": "Brad Bourque is a tech journalist and commerce writer based out of Portland, Oregon. He’s contributed to sites like Digital Trends, Business Insider, and WIRED.Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52.49 at Best Buy, a nice discount from its usual…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+          "author": "Brad Bourque",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/8bitdo_ultimate_2_1.jpg?quality=90&strip=all&crop=0,10.698809344798,100,78.602381310404",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)",
+          "excerpt": "Nov 30, 2026 4:38 PMLast Chance to Save on These Amazon Devices for Cyber MondayCyber Monday is winding down, but you can still find big discounts on some of Amazon’s best gadgets.Courtesy of Amazon; Illustration: Isadora-Ayesa LimaMy house has been powered by Alexa and Amazon devices to some degree for the past decade. There's always an Alexa somewhere in my house, ready for a quick command.…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
+          "author": "Nena Farrell",
+          "image": "https://media.wired.com/photos/6abd58106f8c64341c3fc8f7/191:100/w_1280,c_limit/Best%20Early%20Amazon%20Device%20Deals%20092026%20top%20art%20SOURCE%20Amazon.jpg",
+          "time": "রাত ৩:৩৮"
+        },
+        {
+          "headline": "These TVs are selling for less than half price this Cyber Monday, with up to $1,200 off",
+          "excerpt": "Samsung’s 65-inch S84H OLED and a 50-inch Toshiba Fire TV have both dropped below half…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331653/cyber-monday-2026-tv-deals/",
+          "author": "Luke James",
+          "image": "https://www.engadget.com/img/gallery/these-tvs-are-selling-for-less-than-half-price-this-cyber-monday-with-up-to-1200-off/l-intro-1796076447.jpg",
+          "time": "ভোর ৪:১০"
+        },
+        {
+          "headline": "The LTE Pixel Watch 5 just dropped another $100, and it still comes with 2 years of free data",
+          "excerpt": "Grab this Google Pixel Watch 5 LTE Cyber Monday deal for just $299 and get 2 years of free Google Fi data included with it.\n\n\n\nIt’s not often that we see the “deluxe” version of a product drop to the standard version’s price, but here we are on Cyber Monday, and the Olive Pixel Watch 5 LTE model is now down to the Bluetooth model’s $299 price. To sweeten that deal, this one still comes with a…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/11/30/google-pixel-watch-5-lte-cyber-monday-deal-2026/",
+          "author": "Nicholas Sutrich",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-Watch-5-Display.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১২:৪১"
+        },
+        {
+          "headline": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+          "excerpt": "Every year has a Prime Day—some years even have two Prime Days!—where we celebrate the life and achievements of the greatest leader the Autobots have ever known: the inimitable Optimus Prime. But just as every dawn is twinned by a dusk that steals its light, so too did Optimus Prime’s bright spark fade, extinguished by the foul hand of Megatron during the Great Decepticon Incursion of 2005.\nIt…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+          "author": "Lee Hutchinson",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg",
+          "time": "রাত ১:৪৫"
+        },
+        {
+          "headline": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+          "excerpt": "Antonio G. Di Benedetto is a reviewer covering laptops and the occasional gadget. He spent over 15 years in the photography industry before joining The Verge as a deals writer in 2021.I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
+          "author": "Antonio G. Di Benedetto",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/257597_Asus_ROG_Flow_Z13_2025_ADiBenedetto_0003.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "ভোর ৫:১০"
+        },
+        {
+          "headline": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
+          "excerpt": "Nov 30, 2026 4:27 PMAlo’s Cyber Monday Sale Is Almost Over. Just Thought You Should KnowI’m not saying you need another pair of Alo leggings, but I’m also not saying you don’t.Courtesy of AloJust when I thought I was done shopping, Alo Yoga has launched its annual sitewide sale. Almost everything is 30 percent off, with a few exclusions (including the brand’s luxury bag collection), but plenty…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
+          "author": "Boutayna Chokrane",
+          "image": "https://media.wired.com/photos/6b0de5684d4cb2cc6a49cb03/191:100/w_1280,c_limit/Alo%E2%80%99s-Cyber-Monday-Sale-Is-Almost-Over.-Just-Thought-You-Should-Know..jpg",
+          "time": "রাত ৩:২৭"
+        },
+        {
+          "headline": "Cursor has been officially Grok-ified",
+          "excerpt": "Cursor is now Grok Build, but retains the agent harness that made it…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+          "author": "Igor Bonifacic",
+          "image": "https://www.engadget.com/img/gallery/cursor-has-been-officially-grok-ified/l-intro-1796076026.jpg",
+          "time": "ভোর ৪:০১"
+        },
+        {
+          "headline": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+          "excerpt": "Carr alleged that AliKhan’s ruling in ABC’s favor contained factual errors in which it quoted “someone sa[ying] something about X but it was really a statement about Y, so it was an unrelated point.” He also said the district court did not have jurisdiction because “there’s Supreme Court precedent that says if you’re trying to effectively challenge or block an FCC decision, you need to go to the…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+          "author": "Jon Brodkin",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/12/brendan-carr-hearing-1152x648-1766003281.jpg",
+          "time": "রাত ১:৩৮"
+        },
+        {
+          "headline": "Anthropic says its AI hasn’t broken current encryption standards",
+          "excerpt": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: “Cryptography Incident Review Group,” followed by a link to a bare-bones website. The site listed “a group of cryptographers” from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile “break”…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "author": "Hayden Field",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "time": "ভোর ৫:০৬"
+        },
+        {
+          "headline": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
+          "excerpt": "A Standing Desk That Can Be Stored FlatPhotograph: LillipadLillipad Foldable Electric Standing DeskIf you don’t always work from home, a sit-stand desk like this one will probably work for you (you only need a surface). However, you could also try the Lillipad, which has a unique folding frame that can be lowered to the ground and rolled away under a bed or into a closet for storage. It means…",
+          "source": "Wired",
+          "link": "https://www.wired.com/gallery/best-standing-desks/",
+          "author": "Nicole Kinning, Luke Larsen",
+          "image": "https://media.wired.com/photos/685f10e6472f227b69cc9560/191:100/w_1280,c_limit/The%20Best%20Standing%20Desks.png",
+          "time": "রাত ৩:১৫"
+        },
+        {
+          "headline": "A spyware app was reportedly on the App Store for six months",
+          "excerpt": "UltraMob could access an iPhone’s mic, photos, videos and even WhatsApp chats.\n            \n\n    \n                \n                \n                \n                A spyware app from a company that seems to sell technology to Italian government clients slipped through Apple's barriers and was on the App Store for about six months, according to 404 Media. Researchers from Italian digital rights…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+          "author": "Kris Holt",
+          "image": "https://www.engadget.com/img/gallery/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/l-intro-1796074585.jpg",
+          "time": "রাত ৩:৪২"
+        },
+        {
+          "headline": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+          "excerpt": "Nvidia will also appoint other senior security executives to beef up its compliance department, while deploying new chip-tracking technology, Reuters reported. That tech, known as “Fleet Intelligence,” enables customers ⁠to “verify the identity and location of hardware for audits by the US Bureau of Industry and Security,” Reuters noted.\nFor Huang, these solutions—which also include elevating…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+          "author": "Ashley Belanger",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg",
+          "time": "রাত ১২:২৮"
+        },
+        {
+          "headline": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+          "excerpt": "Cameron Faulkner is an editor covering deals and gaming hardware. He joined in 2018, and after a two-year stint at Polygon, he rejoined The Verge in May 2025.If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised charging speeds.…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+          "author": "Cameron Faulkner",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nexodecable.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "রাত ৩:৩০"
+        },
+        {
+          "headline": "Last Call: Get Up to 55% Off With These Cyber Monday Mattress Deals (2026)",
+          "excerpt": "Nov 30, 2026 4:02 PMSave up to 55 percent on mattresses from Helix, Leesa, DreamCloud, and more.Courtesy of MoleculeMattress sales come and go so often that it’s hard to determine what’s an actual deal. The times of year when we see the most legit mattress deals are Black Friday, Cyber Monday, Memorial Day, and Labor Day. And this year is no different. Many of our favorite WIRED-tested bedding…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/",
+          "author": "Molly Higgins",
+          "image": "https://media.wired.com/photos/6b065b795e00c95c05adad67/191:100/w_1280,c_limit/The-Best-Black-Friday-Mattress-Deals.jpg",
+          "time": "রাত ৩:০২"
+        },
+        {
+          "headline": "Apple Calendar users are getting two new features with iOS 27.3",
+          "excerpt": "The update moves Calendar’s main buttons and expands what Siri AI can do with…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+          "author": "Luke James",
+          "image": "https://www.engadget.com/img/gallery/apple-calendar-users-are-getting-two-new-features-with-ios-27-3/l-intro-1795622010.jpg",
+          "time": "রাত ৩:০০"
+        },
+        {
+          "headline": "The Star Wars: Starfighter teaser is finally here",
+          "excerpt": "Star Wars fans have been counting the days until Lucasfilm released the first teaser for Star Wars: Starfighter, and that day has finally arrived. The teaser gives us our first look at Ryan Gosling in action.\nAt the D23 fan event in June, director Shawn Levy described the film as being “full of humor, danger, and spectacle, but above all the joyous spirit that has always been the beating heart…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+          "author": "Jennifer Ouellette",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-1152x648.jpg",
+          "time": "রাত ১২:১৮"
+        },
+        {
+          "headline": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+          "excerpt": "It may be Monday, but that doesn't mean you've missed the boat on holiday shopping just yet. An assortment of the best deals have stuck around for Cyber Monday, including many of our favorite tech products we've been using all year long.Featured Cyber Monday DealThe Reviews team at WIRED tracks prices on our favorite products year-round. We highlight deals only on the tech (and tech-adjacent…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
+          "author": "Simon Hill",
+          "image": "https://media.wired.com/photos/6b0c76e902df06f95ea961ec/191:100/w_1280,c_limit/cyber%20monday%20deals.png",
+          "time": "রাত ১:৫১"
+        },
+        {
+          "headline": "Google is adding a new way to opt out of its AI training programs",
+          "excerpt": "Keep your search history without giving Google yet more data.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                    DC…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+          "author": "Anna Washenko",
+          "image": "https://www.engadget.com/img/gallery/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/l-intro-1796072158.jpg",
+          "time": "রাত ২:৫৭"
+        },
+        {
+          "headline": "The College Board says SAT test taker data was breached with help from AI",
+          "excerpt": "Emma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "author": "Emma Roth",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "time": "রাত ২:৩২"
+        },
+        {
+          "headline": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+          "excerpt": "Nearly every MacBook in the lineup is on sale for Cyber Monday, with some at their lowest prices we’ve seen in the past six months. That includes new rock-bottom prices on the MacBook Air, MacBook Neo, and newly launched M6 MacBook Pro. But these deals won’t last, as they wrap up tonight.Note that authorized retailers offer these deals, as Apple rarely discounts its products. However, if you…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
+          "author": "Luke Larsen",
+          "image": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/191:100/w_1280,c_limit/_Apple-2026-MacBook-Air.jpg",
+          "time": "রাত ১:৩০"
+        },
+        {
+          "headline": "Paramount+ Premium's Cyber Monday deal drops its monthly fee to $2.99 for two months",
+          "excerpt": "Today is your last chance to grab this streaming discount.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                    Samuel…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331475/paramount-plus-premium-cyber-monday-savings-2026/",
+          "author": "Jules Wang",
+          "image": "https://www.engadget.com/img/gallery/paramount-premiums-cyber-monday-deal-drops-its-monthly-fee-to-2-99-for-two-months/l-intro-1796070457.jpg",
+          "time": "রাত ২:৪০"
+        },
+        {
+          "headline": "Last Call for the Best Cyber Monday Toy Deals (2026): Lego, Board Games, Toys",
+          "excerpt": "Nov 30, 2026 1:56 PMThere’s still time to get a Toniebox 2 for $100, save 30 percent on a Star Wars Lego set, and pick up a board game for the whole family.Courtesy of ThinkFunWith the weather worsening, taking advantage of Cyber Monday toy deals and picking up discounted board games or Lego sets could be a very smart move. The WIRED Reviews team has a bunch of kids of all ages among us, and…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
+          "author": "Simon Hill",
+          "image": "https://media.wired.com/photos/6b0787cf9b9296e3443e5e49/191:100/w_1280,c_limit/The-Best-Black-Friday-Toy-Deals.jpg",
+          "time": "রাত ১২:৫৬"
+        },
+        {
+          "headline": "Our favorite headphones are down $112 for Cyber Monday",
+          "excerpt": "Sony's flagship headphones are on sale, and there are cheaper options if you'd rather spend…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal/",
+          "author": "Jules Wang",
+          "image": "https://www.engadget.com/img/gallery/our-favorite-headphones-are-down-112-for-cyber-monday/l-intro-1796066438.jpg",
+          "time": "রাত ২:০৮"
+        },
+        {
+          "headline": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+          "excerpt": "Nov 30, 2026 1:30 PMSome of the best prices have already disappeared. Here are the discounts on WIRED-tested Apple gear you can still grab.Illustration: Isadora-Ayesa Lima; Courtesy of AmazonApple gear goes hand in hand with holiday sales. WIRED readers love opportunities to save on MacBooks, iPads, AirPods, and other gadgets—and while discounts on Apple products aren’t especially rare, Cyber…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/",
+          "author": "Louryn Strampe",
+          "image": "https://media.wired.com/photos/6ac507aafaca1c452d82d6a4/191:100/w_1280,c_limit/Amazon%20Prime%20Day%20Top%20Art%20102026%20Standalone%20Apple%20AirPods%20Max%202%20ILLUSTRATION%20Isadora-Ayesa%20Lima%20SOURCE%20Amazon.jpg",
+          "time": "রাত ১২:৩০"
+        },
+        {
+          "headline": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
+          "excerpt": "The legal action revolves around the effectiveness of Comet’s Browsing History Access Setting…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
+          "author": "Jackson Chen",
+          "image": "https://www.engadget.com/img/gallery/perplexity-hit-with-class-action-lawsuit-over-comet-browsers-privacy-lapse/l-intro-1796067175.jpg",
+          "time": "রাত ১:৩৩"
+        },
+        {
+          "headline": "Wine gets native Apple Silicon support for all of your Windows emulation needs",
+          "excerpt": "This should improve performance, as it will no longer require Rosetta 2.\n            \n\n    \n                \n                \n                \n                Wine has finally received support for Apple Silicon computers, thanks to a new software update with ARM64 integration for macOS. This has been a long time coming, as Apple's been pumping out devices with proprietary chips since 2020.\nFor…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+          "author": "Lawrence Bonk",
+          "image": "https://www.engadget.com/img/gallery/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/l-intro-1796066990.jpg",
+          "time": "রাত ১:৩১"
+        },
+        {
+          "headline": "DDR6 RAM is coming, and it won't look like what's in your PC right now",
+          "excerpt": "The latest RAM technology is still a few years out, though.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                   …",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2328072/ddr6-ram-coming-wont-look-like-whats-in-your-pc/",
+          "author": "Vincent Arogya",
+          "image": "https://www.engadget.com/img/gallery/ddr6-ram-is-coming-and-it-wont-look-like-whats-in-your-pc-right-now/l-intro-1795620681.jpg",
+          "time": "রাত ১:৩০"
+        },
+        {
+          "headline": "RuneScape developer tells players to change their passwords after a data breach",
+          "excerpt": "Jagex temporarily took login servers offline after it detected unauthorized access to some…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/",
+          "author": "Kris Holt",
+          "image": "https://www.engadget.com/img/gallery/runescape-developer-tells-players-to-change-their-passwords-after-a-data-breach/l-intro-1796065315.jpg",
+          "time": "রাত ১:০৩"
+        },
+        {
+          "headline": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
+          "excerpt": "An E Ink display works surprisingly well for artwork, but stick to the…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+          "author": "James Trew",
+          "image": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/l-intro-1796062877.jpg",
+          "time": "রাত ১:০০"
+        },
+        {
+          "headline": "Five useful features you will only find on Apple devices",
+          "excerpt": "One of Apple's biggest strengths is how well all its products work with each…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
+          "author": "Harish Jonnalagadda",
+          "image": "https://www.engadget.com/img/gallery/five-useful-features-you-will-only-find-on-apple-devices/l-intro-1795618416.jpg",
+          "time": "রাত ১:০০"
+        },
+        {
+          "headline": "iOS 27 lets you turn on two cameras on FaceTime calls – here's how",
+          "excerpt": "Keep that cute face of yours on screen all the time.\n            \n\n    \n                \n                                \n                                \n                        \n\t\t\t\t            FaceTime has come a long way since its debut on the iPhone 4 more than a decade ago, but the whole concept of video calling remains pretty much the same. You see someone and they see you, and if you…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2327928/how-to-use-two-cameras-facetime-ios-27/",
+          "author": "Filipe Espósito",
+          "image": "https://www.engadget.com/img/gallery/ios-27-lets-you-turn-on-two-cameras-on-facetime-calls-heres-how/l-intro-1795585707.jpg",
+          "time": "রাত ১২:১৫"
+        },
+        {
+          "headline": "Miracle-WM 0.12 Introduces Official Support For Rust-Based Wobbly Windows",
+          "excerpt": "Miracle-WM as the Wayland window manager built atop Canonical's Mir library is out with a new feature release. Nearly two decades after \"wobbly windows\" took off during the Compiz/Beryl days, more Wayland compositors have begun re-implementing similar functionality. With Miracle-WM 0.12 their main new feature is now officially supporting wobbly windows.\n\nThis Mir-based Wayland window manager now…",
+          "source": "Phoronix",
+          "link": "https://www.phoronix.com/news/Miracle-WM-0.12",
+          "author": "Written by Michael Larabel in Wayland on 30 November 2026 at 04:49 PM EST. 4 Comments",
+          "image": "",
+          "time": "রাত ৩:৪৯"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2026-11-30T06:24:57.776Z",
     "file": "runs/2026-11-30-0624.html",
     "counts": {
