@@ -1,5 +1,838 @@
 [
   {
+    "dt": "2026-12-12T05:11:14.727Z",
+    "file": "runs/2026-12-12-0511.html",
+    "counts": {
+      "Local": 35,
+      "International": 28,
+      "Entertainment": 4,
+      "Tech": 5,
+      "Sports": 18
+    },
+    "grouped": {
+      "International": [
+        {
+          "headline": "পত্রিকা: 'আগামী শুষ্ক মৌসুমে গঙ্গার পানি পাওয়া নিয়ে অনিশ্চয়তা'",
+          "excerpt": "Published ২ ঘন্টা আগেপড়ার সময়: ৭ মিনিটশনিবার (১২ই ডিসেম্বর) ঢাকা থেকে প্রকাশিত পত্রিকার খবরে গুরুত্ব পেয়েছে গঙ্গা চুক্তির কথা, এছাড়া কেএনএফের কাছে জিম্মি বন্দিদের নিয়েও প্রতিবেদন দেখা গিয়েছে, এর বাইরে বাংলাদেশের রাজনৈতিক পরিস্থিতি নিয়ে খবরও গুরুত্ব পেয়েছে।বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত ৩০ বছর মেয়াদি গঙ্গার পানিবণ্টন চুক্তির মেয়াদ শেষ হচ্ছে আজ শনিবার। এর মধ্য দিয়ে দুই দেশের মধ্যে প্রবাহিত…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/c699e8ny3p07o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/c434/live/b8ed7b10-f5d0-11f1-8195-9b194497d3ab.jpg",
+          "time": "সকাল ৯:০১"
+        },
+        {
+          "headline": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+          "excerpt": "Anthony Joshua won 114-114, 116-112, 116-112 against Tyson Fury to win the vacant WBA belt and become a three-time world champion.Anthony Joshua defeated Tyson Fury by a majority decision to win the vacant WBA “super” heavyweight title in Cardiff as their long-awaited “Battle of Britain” failed to ignite despite months of anticipation.Joshua, returning to the ring after nearly 18 months, won…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T032402Z_76682968_UP1EMCC09G1EL_RTRMADP_3_BOXING-HEAVYWEIGHT-JOSHUA-FURY-1797046167.jpg?resize=1920%2C1440",
+          "time": "সকাল ৯:৩৭"
+        },
+        {
+          "headline": "Anthony Joshua defeats Tyson Fury: WBA Heavyweight boxing fight – updates",
+          "excerpt": "Skip linksSkip to Content Live Navigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored Content Live All our updates as Anthony Joshua defeats Tyson Fury by majority decision to win the all-British fight in…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
+          "author": "Kevin Hand, Patrick Keddie, Hafsa Adil",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T031723Z_247682050_UP1EMCC094XEG_RTRMADP_3_BOXING-HEAVYWEIGHT-JOSHUA-FURY-1797045803.jpg?resize=1920%2C1440",
+          "time": "ভোর ৫:৫৯"
+        },
+        {
+          "headline": "গঙ্গা চুক্তির ভবিষ্যৎ নিয়ে ভারত কী ভাবছে?",
+          "excerpt": "ছবির উৎস, Getty Imagesছবির ক্যাপশান, গঙ্গার ওপরে পশ্চিমবঙ্গে নির্মিত ফারাক্কা ব্যারাজAuthor, শুভজ্যোতি ঘোষRole,  বিবিসি নিউজ বাংলা, দিল্লিPublished ৩ ঘন্টা আগেপড়ার সময়: ৭ মিনিট১৯৯৬ সালে বাংলাদেশ ও ভারত, দুই দেশের তৎকালীন দুই প্রধানমন্ত্রী শেখ হাসিনা ও এইচ ডি দেবেগৌড়ার মধ্যে স্বাক্ষরিত তিরিশ বছর স্থায়ী গঙ্গা চুক্তির মেয়াদ শেষ হচ্ছে ১২ ডিসেম্বর, শনিবার। এখনও পর্যন্ত চুক্তিটির বর্তমান আকারেই…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/cm2d9yk4wnz6o?at_medium=RSS&at_campaign=rss",
+          "author": "শুভজ্যোতি ঘোষ",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/280c/live/426e4790-f548-11f1-9603-853cf5de6bc0.jpg",
+          "time": "সকাল ৭:৪৯"
+        },
+        {
+          "headline": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+          "excerpt": "EXPLAINERA UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.The United Nations General Assembly has demanded that Israel lift restrictions on the UN agency for Palestinian refugees, UNRWA. But the resolution, passed in a December 7 vote, gives families from occupied East Jerusalem no date to return to six schools Israel closed in…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+          "author": "Mohamed Elgohari",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26161383278763-1797000459.jpg?resize=1920%2C1440",
+          "time": "সকাল ১০:৪৮"
+        },
+        {
+          "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১",
+          "excerpt": "ছবির উৎস, Getty Imagesছবির ক্যাপশান, নামাজ আদায়ের জন্য মুসল্লিরা যখন ইসলামিক দাওয়াহ সেন্টারে সমবেত হয়েছিলেন তখন সেখানে গুলির শব্দ শোনা যায়Published এক ঘন্টা আগেপড়ার সময়: ৪ মিনিটযুক্তরাষ্ট্রের উইসকনসিন অঙ্গরাজ্যের একটি ইসলামিক সেন্টারে সোয়াস্তিকা চিহ্নযুক্ত বডি আর্মার পরা ১৯ বছর বয়সী এক বন্দুকধারীর গুলিতে একজন নিহত এবং অপর একজন আহত হয়েছেন।পুলিশ জানিয়েছে, শুক্রবার বিকেলে মিলওয়াকির একটি মসজিদের…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/cm868npel970o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/db34/live/a576b4f0-f5d7-11f1-a177-cdd300155b36.jpg",
+          "time": "সকাল ৯:২৯"
+        },
+        {
+          "headline": "US agents search Shen Yun headquarters in New York",
+          "excerpt": "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.United States federal authorities have searched the New York headquarters of the Shen Yun dance group, which is closely tied to the Falun Gong spiritual movement, its lawyer said.Homeland Security officers arrived at the group’s Dragon Springs compound in upstate New York on Wednesday, said John Lauro,…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1cc8583cd90-1797048408.jpg?resize=1920%2C1440",
+          "time": "সকাল ১০:২৫"
+        },
+        {
+          "headline": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+          "excerpt": "Skip linksSkip to Content Live Navigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored Content Live Navigation menuDonald TrumpTrump’s new tariffs: Which countries are affected?Trump-Xi-Putin summit: Key…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-UKRAINE-1112-1797048235.png?resize=1920%2C1080&quality=80",
+          "time": "সকাল ১০:০৫"
+        },
+        {
+          "headline": "Milwaukee mosque shooting: What to know about gunman",
+          "excerpt": "US media identify 19-year-old shooter as Kaiden Fitterer, citing law enforcement officials.Police in the United States have said a man has killed one person and wounded another at a mosque in Milwaukee, Wisconsin, before being shot dead.Milwaukee police chief Jeffrey Norman said the incident was a “targeted attack” on the Muslim community, which took place at 1:18pm local time (19:18 GMT),…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1cb531e2398-1797043505.jpg?resize=1920%2C1440",
+          "time": "সকাল ৯:৪১"
+        },
+        {
+          "headline": "Maryland declares State of Emergency over cyberattacks",
+          "excerpt": "NewsFeedMaryland Governor Wes Moore declared a state of emergency after cyberattacks shut down government sites across the US. Moore said the attacks were coordinated and AI-driven, prompting federal investigations into the vulnerability of state computer systems.Published On 12 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797045246.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৯:১৪"
+        },
+        {
+          "headline": "১১ হাজার বছর আগের পাথরে কত গল্প",
+          "excerpt": "অন্য দুনিয়া ১১ হাজার বছর আগের পাথরে কত গল্পবিবিসি তুরস্কের সানলিউরফায় প্রাচীন কারাহানতেপে প্রত্নতাত্ত্বিক খননক্ষেত্রে একটি স্তম্ভ ও মানবমূর্তি। মানবসভ্যতায় রাষ্ট্রব্যবস্থা শুরুর হাজার বছর আগে স্থাপত্য ও সামাজিক চিন্তার বিকাশ বোঝার ক্ষেত্রে স্থানটি অত্যন্ত তাৎপর্যপূর্ণছবি: রয়টার্সতুরস্কের দক্ষিণ-পূর্বাঞ্চলের শুষ্ক পাহাড়ি এলাকায় দাঁড়িয়ে আছে এক বিস্ময়কর প্রাচীন জনপদ। সেখানে পাথরের গায়ে খোদাই করা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/8va0rwa59d",
+          "author": "বিবিসি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fv2es78ou%2FWhatsApp-Image-2026-12-11-at-11.41.26-PM.jpeg?rect=0%2C68%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "Ryanair confirms data breach affecting 500,000 customers",
+          "excerpt": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.Ryanair has said a data breach via third-party payment provider Apexx exposed the personal details of approximately 500,000 customers.In a statement on Friday, the Irish budget airline confirmed the breach and reassured customers that no payment information had been leaked.Recommended…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1c9bc88e87e-1797037000.jpg?resize=1920%2C1440",
+          "time": "সকাল ৮:০৫"
+        },
+        {
+          "headline": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+          "excerpt": "A cybersecurity researcher has published redacted images that appear to be passports of celebrities and world leaders, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan, after accessing millions of personal records across six countries.Eaton Zveare posted the images on his blog, saying he obtained them by allegedly hacking the immigration systems of Nigeria, Zambia, Fiji,…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-16T181404Z_1794851854_RC26POALNJVS_RTRMADP_3_USA-TECH-SEMAFOR-1797018707.jpg?resize=1920%2C1440",
+          "time": "সকাল ৭:৪১"
+        },
+        {
+          "headline": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+          "excerpt": "NewsFeedA witness recounts the attack at the Milwaukee Islamic Dawah Center, describing how rapid gunfire interrupted his prayers and forced worshippers to crawl for cover. Outside, he saw the gunman wearing military-style body armour and a Kevlar helmet.Published On 12 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797039316.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৭:৩৫"
+        },
+        {
+          "headline": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+          "excerpt": "NewsFeedA 19-year-old gunman killed one person and wounded another at an Islamic centre in Milwaukee, in what the city’s police chief has described as a ‘targeted attack on the Muslim community’.Published On 12 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-milwaukee-1112-clip_-1797034281.png?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৬:১২"
+        },
+        {
+          "headline": "Somali military helicopter crash kills 13",
+          "excerpt": "Defence Ministry says aircraft crashed returning to Mogadishu from Baidoa, where military is fighting rebel forces.A military helicopter has crashed in southern Somalia, killing all 13 people on board, the country’s Ministry of Defence said.In a statement posted on X on Friday, the ministry said that “a Somali National Army aircraft – a vertical take-off and landing (VTOL) aircraft – was…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c8349-1797030729.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "প্রধানমন্ত্রী হিসেবে আইজেনকটের প্রথম দিনেই গাজায় ইসরায়েলি হামলায় নিহত ১০",
+          "excerpt": "দ্য গার্ডিয়ান গাজা উপত্যকার উত্তরাঞ্চলের জাবালিয়ায় ইসরায়েলি হামলায় নিহত এক ফিলিস্তিনির মরদেহ নিয়ে যাচ্ছেন স্থানীয় বাসিন্দারা। ১১ ডিসেম্বর ২০২৬ছবি: এএফপিইসরায়েলের নতুন প্রধানমন্ত্রী হিসেবে গাদি আইজেনকটের দায়িত্ব নেওয়ার প্রথম দিবসে ফিলিস্তিনের গাজায় ইসরায়েলি হামলায় অন্তত ১০ জন ফিলিস্তিনি নিহত হয়েছেন। তাঁদের মধ্যে ফিলিস্তিনের জাতীয় বাস্কেটবল দলের এক সাবেক খেলোয়াড় এবং এক দম্পতিও রয়েছেন। স্থানীয় ও…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/middle-east/h4we86ikg4",
+          "author": "দ্য গার্ডিয়ান",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-12%2Fm8bv71a1%2Fisrael-001.jxl?rect=0%2C14%2C3800%2C1995&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৪৯"
+        },
+        {
+          "headline": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+          "excerpt": "Skip linksSkip to ContentNavigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored ContentLive updates, Video Duration 03 minutes 56 seconds 03:56Israel's Eisenkot vows to 'heal divisions' as new PM, but his record on…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+          "author": "Edna Mohamed, Yashraj Sharma, Mariem Bah",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "Why some Sikhs say Modi isn’t welcome in Canada",
+          "excerpt": "NewsFeedIndian PM Narendra Modi is visiting Canada, but Sikh activists say he’s not welcome after the 2023 killing of Hardeep Singh Nijjar, who advocated for an independent Sikh homeland known as Khalistan. Canada implicated Indian agents in his killing, an allegation New Delhi denies.Published On 11 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797032936.jpg?resize=1920%2C1080&quality=80",
+          "time": "ভোর ৫:৪৯"
+        },
+        {
+          "headline": "Scene inside mosque moments after Milwaukee shooter stopped",
+          "excerpt": "NewsFeedVideo from inside the Milwaukee Islamic Dawah Center shows the moments after a gunman was taken down. Police are investigating what led a 19-year-old to target and open fire on the mosque during Friday prayers.Published On 11 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797032314.jpg?resize=1920%2C1080&quality=80",
+          "time": "ভোর ৫:৩৮"
+        },
+        {
+          "headline": "At least one killed in shooting at Milwaukee Islamic centre",
+          "excerpt": "NewsFeedAt least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin. Police confirmed the gunman was shot and killed by an armed bystander. Several magazines of ammunition and a bulletproof vest with a swastika on it were found with the shooter.Published On 11 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c8137-1797030199.jpg?resize=1920%2C1440",
+          "time": "ভোর ৫:০৪"
+        },
+        {
+          "headline": "আলমারি থেকে জীবিত ফেরা নাতাশার রহস্যমৃত্যু",
+          "excerpt": "২০০৩ সালের ১০ এপ্রিল অস্ট্রেলিয়ার রকহ্যাম্পটনে প্রেমিকের বাড়ির আলমারি থেকে জীবিত উদ্ধার হন ১৮ বছরের নাতাশা রায়ান। পাঁচ বছর আগে নিখোঁজ হওয়ায় তাঁকে মৃত ধরে নিয়ে লিওনার্ড ফ্রেজারের বিরুদ্ধে হত্যা মামলা চলছিল। পরে আদালতে তাঁর উপস্থিতিতে ফ্রেজার খালাস পান। পুলিশকে বিভ্রান্ত করার দায়ে নাতাশাকে জরিমানা করা হয়। পরবর্তীতে তাশ ব্ল্যাক নামে জীবন কাটানো নাতাশার মরদেহ ২০২৪ সালের ২ জুন একই শহরের এক গলফ মাঠ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/aalmaari-theke-jiibit-pheraa-naataashaar-rhsymrtyu",
+          "author": "শর্টস",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-12%2Fmookezd7%2FThumb.jpg?rect=0%2C0%2C636%2C334&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১২"
+        },
+        {
+          "headline": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+          "excerpt": "Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his time as mayor of the region.The disclosure, published on Friday night on the UK prime minister’s personal website, includes 54 engagements between 2017 and 2025.But far from settle the matter, Burnham appears to have raised more questions than he has answered. Here we look at…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+          "author": "Nadeem Badshah, Aletha Adu",
+          "image": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f8cf7a8754cd94315331c5b21bf25332",
+          "time": "সকাল ৬:০১"
+        },
+        {
+          "headline": "পুলিশ ও পরিবারের ধারণা ছিল খুন, পাঁচ বছর পর প্রেমিকের আলমারিতে মিলল জীবিত কিশোরী",
+          "excerpt": "১৪ বছর বয়সে নিখোঁজ হয়েছিলেন নাতাশা রায়ান। পুলিশ ধারণা করেছিল, তাঁকে হত্যা করেছেন এক ক্রমিক কিলার। পরিবারও মেয়েকে মৃত ভেবে স্মরণসভার আয়োজন করেছিল। অথচ পাঁচ বছর ধরে প্রেমিকের বাড়িতে লুকিয়ে ছিলেন তিনি। নিজের হত্যার মামলার বিচার চলার সময় আদালতে হাজির হয়ে জানালেন, তিনি বেঁচে আছেন।সুজন সুপান্থ অস্ট্রেলিয়ার ‘সিক্সটি মিনিটস’ অনুষ্ঠানে সাক্ষাৎকার দিচ্ছেন নাতাশা রায়ানছবি: ভিডিও থেকে নেওয়াশোবার ঘরের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/1gh92zre2s",
+          "author": "সুজন সুপান্থ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F3ixluroo%2FThumb.jpg?rect=0%2C0%2C636%2C334&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+          "excerpt": "Maryland’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days.Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+          "author": "Marina Dunbar",
+          "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f22eca456281d6088b05ae9dcba8100",
+          "time": "সকাল ৯:১৩"
+        },
+        {
+          "headline": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+          "excerpt": "One person was killed and another wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee, Wisconsin, in what police said appears to be a “targeted attack on the Muslim community”.Police said that a 19-year-old man wearing ballistic armor with a swastika on it carried out the attack at about 1.15pm after the mosque’s weekly Friday afternoon prayers.The attacker…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "author": "Maya Yang",
+          "image": "https://i.guim.co.uk/img/media/2f6f8b4c006276b8713d0db13610f853f2ed3907/416_0_1965_1574/master/1965.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a3f499216fc8b79eb8dcc1e917ab5c1c",
+          "time": "সকাল ৮:৪৮"
+        },
+        {
+          "headline": "পতিত নেতানিয়াহুর ফিরে আসার পথ কেন এবার সবচেয়ে কঠিন",
+          "excerpt": "ইসরায়েলের নতুন প্রধানমন্ত্রী সাবেক সেনাপ্রধান গাদি আইজেনকট সংখ্যালঘু সরকারের নেতৃত্ব দিচ্ছেন। প্রথম কয়েক মাসেই এই জোটের টিকে থাকার বিষয়টি নির্ধারিত হয়ে যেতে পারে। তবে নেতানিয়াহুর বয়স, স্বাস্থ্য ও নিজের দল লিকুদ পার্টি থেকে চ্যালেঞ্জের মুখে পড়বেন, যা তাঁর ফিরে আসার পথে বাধা হয়ে দাঁড়াচ্ছে।এএফপি ইসরায়েলের সদ্যসাবেক প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু। পার্লামেন্টে নতুন প্রধানমন্ত্রী গাদি আইজেনকটের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/middle-east/yvb4h62v72",
+          "author": "এএফপি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F4jna4109%2FNetanyahuAFP.jpg?rect=0%2C0%2C6000%2C3150&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:৩৫"
+        },
+        {
+          "headline": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
+          "excerpt": "Robert Singleton, an educator and civil rights activist who spearheaded Freedom Rides as a University of California, Los Angeles student and later helped create the school’s Center for African American Studies, has died. He was 90.Singleton died Sunday in Inglewood, California, and had been dealing with cancer and Alzheimer’s disease, according to a statement from his family.A native of…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/6336b9f69e1b623146d2690d69b26e8f3a7982ca/47_0_1843_1474/master/1843.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=afd3aa6f57f3b6e0b9c881cdacf25f8e",
+          "time": "সকাল ৭:৪৩"
+        }
+      ],
+      "Local": [
+        {
+          "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
+          "excerpt": "পরবর্তী ভিডিওপরবর্তী ভিডিও",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/jcte6b7zyb",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fgsurys9x%2FEP-11.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৩০"
+        },
+        {
+          "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১০ | নুভিস্তা ফার্মা",
+          "excerpt": "পরবর্তী ভিডিওপরবর্তী ভিডিও",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/jtppp8y915",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Faq87r270%2FEP-10.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৩০"
+        },
+        {
+          "headline": "আগামী শুষ্ক মৌসুমে গঙ্গার পানি পাওয়া নিয়ে অনিশ্চয়তা",
+          "excerpt": "চুক্তির মেয়াদ শেষ হচ্ছে আজ  আগামী শুষ্ক মৌসুমে গঙ্গার পানি পাওয়া নিয়ে অনিশ্চয়তা কূটনৈতিক প্রতিবেদক ঢাকাতিস্তা নদীর পানি দিয়েই আগে সেচের কাজ চলত চর এলাকায়। এখন পানি অনেক আগেই শুকিয়ে যায়। রংপুরের গঙ্গাচড়ার ছালাপাক এলাকায়ফাইল ছবিবাংলাদেশ ও ভারতের মধ্যে সম্পাদিত ৩০ বছর মেয়াদি গঙ্গার পানিবণ্টন চুক্তির মেয়াদ শেষ হচ্ছে আজ শনিবার। এর মধ্য দিয়ে দুই দেশের মধে৵ প্রবাহিত ৫৪টি অভিন্ন নদীর পানিবণ্টনের একমাত্র…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/l2rt6nqyx4",
+          "author": "কূটনৈতিক প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-12%2Feqhni02z%2FCapture.PNG?rect=0%2C69%2C984%2C517&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০৬"
+        },
+        {
+          "headline": "গ্রিঞ্চ থেকে জিঞ্জারব্রেড: মেক্সিকো সিটির হাতে বানানো আইসক্রিমে সোশ্যাল মিডিয়া মাত",
+          "excerpt": "গ্রিঞ্চ থেকে জিঞ্জারব্রেড: মেক্সিকো সিটির হাতে বানানো আইসক্রিমে সোশ্যাল মিডিয়া মাত",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/international/ak357ltcsr",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fcr648n0r%2Fweb.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "গ্রিঞ্চ থেকে জিঞ্জারব্রেড: মেক্সিকো সিটির হাতে বানানো আইসক্রিমে সোশ্যাল মিডিয়া মাত",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/international/4dc7gd3yws",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fcr648n0r%2Fweb.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "ইসরায়েলে ক্ষমতার পালাবদল",
+          "excerpt": "ইসরায়েলের রাজনীতিতে নতুন অধ্যায় শুরু হয়েছে। দীর্ঘদিনের প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়েছেন ইয়াশার পার্টির নেতা ও সাবেক সেনাপ্রধান গাদি আইজেনকট। ১০ ডিসেম্বর পার্লামেন্ট নেসেটে আস্থা ভোটে জয় পেয়ে নতুন সরকার গঠন করে তাঁর নেতৃত্বাধীন ইয়াশার পার্টির জোট। নতুন সরকারের দায়িত্ব গ্রহণ, প্রেসিডেন্টের সঙ্গে আনুষ্ঠানিকতা, সমর্থকদের উদ্‌যাপন এবং নেতানিয়াহুর বিদায়ের মুহূর্ত উঠে এসেছে ছবির…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/photo/international/m73admq9va",
+          "author": "প্রথম আলো ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-12%2F2hny2k7a%2F02.jpg?rect=0%2C397%2C5597%2C2938&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F18c58c05-9e66-46f3-8946-4437460f8f90%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "ভোলার মানুষের দীর্ঘদিনের যে দাবির পক্ষে আন্দোলনেও যোগ দিয়েছিলেন তৌসিফ মাহবুব",
+          "excerpt": "কোনো কোনো জায়গার সঙ্গে জড়িয়ে থাকে ব্যক্তিগত গল্প, যেখানে প্রথম যাওয়ার দিনটা মনে থাকে আজীবন। বারবার সেখানে ফিরে যেতে চায় মন। প্রথম আলোর শনিবারের ক্রোড়পত্র ‘ছুটির দিনে’র নিয়মিত বিভাগ ‘ফিরে ফিরে যাই’-তে প্রিয় ভ্রমণস্থানের গল্প বলেন নানা ক্ষেত্রের বিখ্যাত ব্যক্তিরা। আজ বলেছেন অভিনয়শিল্পী তৌসিফ মাহবুবভোলায় অভিনয়শিল্পী তৌসিফ মাহবুবছবি: তৌসিফ মাহবুবের সৌজন্যেপ্রিয় বেড়ানোর জায়গা?আমার প্রিয় বেড়ানোর জায়গা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/lifestyle/travel/ri2jyq7vk4",
+          "author": "জীবনযাপন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-01-02%2Flmngbvk9%2Ftousif.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "চার মামলাতেও থামেনি মাটি লুট, ঝুঁকিতে মহাসড়ক–বিদ্যুৎ লাইন",
+          "excerpt": "কুমিল্লার চৌদ্দগ্রাম চার মামলাতেও থামেনি মাটি লুট, ঝুঁকিতে মহাসড়ক–বিদ্যুৎ লাইনআবদুর রহমান কুমিল্লাঢাকা-চট্টগ্রাম মহাসড়ক ঘেঁষে মাটি কেটে তৈরি করা হয়েছে গভীর গর্ত। এতে ঝুঁকিতে পড়েছে মহাসড়ক ও বিদ্যুৎ সঞ্চালন অবকাঠামো। গত ২৯ নভেম্বর কুমিল্লার চৌদ্দগ্রামের সামুকসার এলাকায়ছবি: প্রথম আলোমহাসড়কের পাশেই বিস্তীর্ণ জমিতে মাটি কেটে অসংখ্য গভীর গর্ত তৈরি করা হয়েছে। কোথাও গর্তে পানি জমেছে, কোথাও নিচু জমি ঢেকে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/mr4bb4tzi1",
+          "author": "আবদুর রহমান",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fzajh31xu%2Fcomilla-1.jpg?rect=0%2C16%2C1052%2C552&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "বিয়ের মৌসুমে মেহজাবীনের ব্যতিক্রমী ময়ূরকণ্ঠী ব্রাইডাল লুক",
+          "excerpt": "জনপ্রিয় অভিনেত্রী মেহজাবীন চৌধুরী। অভিনয়দক্ষতা আর সুন্দর মুখশ্রীর বদৌলতে সবার প্রিয় তিনি। ফ্যাশন–সেন্সেও কম যান না। তাই তো সাজপোশাক নিয়ে বেশ আগ্রহ তাঁর ফ্যাশনিস্তা ভক্তদের। একেক অনুষ্ঠানে অভিনেত্রী একেকভাবে নজর কাড়েন। কখনো এথনিক, আবার কখনো ওয়েস্টার্ন। সব ক্ষেত্রেই তিনি বেশ সুন্দরভাবে নিজেকে উপস্থাপন করতে জানেন। তবে সম্প্রতি শেয়ার করা ব্রাইডাল লুকের চোখধাঁধানো ছবিগুলো যেন সবকিছুকে ছাপিয়ে…",
+          "source": "Prothom Alo",
+          "link": "https://www.haal.fashion/celeb/style/x99vh2b4mx",
+          "author": "হাল ফ্যাশন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F2126z1do%2Fbridalwide.jpg?rect=0%2C0%2C1300%2C683&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2023-10%2Fdf4c7d13-96dc-4875-b8bf-5aac7b6aa475%2FHaalfashion_gpi_sample3.png&overlay_position=bottom&overlay_opacity=1&w=1200&h=627&auto=format%2Ccompress&ogImage=true&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "কিছু গাছের মাংস খাওয়ার অভ্যাস তৈরি হলো কেন",
+          "excerpt": "মাহমুদ নেওয়াজ একটা মাছি ভনভন করে উড়ছে। উড়তে উড়তে সে এক সবুজ পাতায় এসে বসল। পাতার ভেতরটা হালকা লালচে, দেখতে বেশ সুন্দর। মাছিটা কয়েক পা হাঁটল। তারপর হঠাৎ পাতার দুই পাশ ঝট করে বন্ধ হয়ে গেল। মাছিটা আর বের হতে পারল না।ভূতের গল্প ভেবো না। গাছটা সত্যিই আছে। নাম ভেনাস ফ্লাইট্র্যাপ। বাংলায় বলা যায় মাছিধরা গাছ। এর নাম এসেছে রোমান প্রেমের দেবী ভেনাসের নাম থেকে, অথচ কাজকর্ম মোটেও দেবীসুলভ নয়।…",
+          "source": "Prothom Alo",
+          "link": "https://www.kishoralo.com/feature/p5powh1fl5",
+          "author": "মাহমুদ নেওয়াজ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-09%2Fsji1j9jg%2Fvenus-flytrap-26679911920.jpg?rect=0%2C222%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-06%2Fbe2d99ee-c039-4acf-a6fb-2356c69a08a6%2FKIA_OG_watermark_final.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "এআইয়ের যুগেও যেভাবে বাড়ছে সফটওয়্যার ডেভেলপারদের চাকরি, ঝুঁকিতে কারা",
+          "excerpt": "তথ্যসূত্র: সিএনবিসিকৃত্রিম বুদ্ধিমত্তার (এআই) অন্যতম বিশেষ একটি দক্ষতা দ্রুত কোড লিখতে পারা। এতে সফটওয়্যার ডেভেলপারদের চাকরি কমে যাওয়ার আশঙ্কা তৈরি হয়েছিল। কিন্তু এ খাতের চাকরির বিজ্ঞপ্তি আবার বাড়ছে। তবে এই প্রবৃদ্ধির সুফল বেশি পাচ্ছেন অভিজ্ঞ ও এআইয়ে দক্ষ কর্মীরা। অন্যদিকে নতুন স্নাতক ও কর্মজীবনের শুরুতে থাকা ডেভেলপারদের জন্য চাকরিতে প্রবেশের পথ কঠিন হয়ে উঠছে।আরও পড়ুনকোড লিখছে এআই, বাড়ছে দক্ষ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/chakri/chakri-news/o2nn8fqxim",
+          "author": "তথ্যসূত্র:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-15%2Fsa0f6elh%2F110-China.jpg?rect=0%2C425%2C6000%2C3150&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "এক হাতেই দৈনিক ১০-১৫ মণ কাঠ ফাড়েন ৬২ বছরের শেরাজুল!",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/t5109rhzm9",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fbprp64r4%2FWEB.jpg?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "দেশের কয়েকটি জায়গায় বৃষ্টি হতে পারে আজ",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাআবহাওয়া অধিদপ্তরফাইল ছবিদেশের কয়েকটি জায়গায় আজ শনিবার বৃষ্টি হতে পারে। ঢাকায় আজ সকালের আকাশ ছিল কিছুটা মেঘাচ্ছন্ন। তবে বেলা বাড়ার সঙ্গে সঙ্গে রোদের দেখা পাওয়া গেছে। ঢাকাতেও আজ বৃষ্টির পূর্বাভাস রয়েছে। আর কদিন ধরেই শীত কিছুটা বেড়েছে।আবহাওয়া অধিদপ্তর বলছে, সন্ধ্যায় কুমিল্লা, রাজশাহী, ঢাকা, খুলনা ও চট্টগ্রাম বিভাগের অনেক জায়গায় আজ বৃষ্টি হতে পারে। এ ছাড়া রংপুর, ময়মনসিংহ, বরিশাল…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/environment/kjmd5p8fpu",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-04-16%2Fac1rxrms%2Fb4322d60_076b_43cf_a841_a07e7a3f7d8d.jfif?rect=0%2C113%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৪৫"
+        },
+        {
+          "headline": "ঠকবাজিতে নাকাল রশিদ চৌধুরীর ট্যাপেস্ট্রি",
+          "excerpt": "মৃত্যুদিনে স্মরণ ঠকবাজিতে নাকাল রশিদ চৌধুরীর ট্যাপেস্ট্রিলেখা: শফিকুল কবীর চন্দনশিল্পী রশিদ চৌধুরী (১ এপ্রিল ১৯৩২—১২ ডিসেম্বর ১৯৮৬) ও তাঁর ট্যাপেস্টি অবলম্বনেগ্রাফিকস: প্রথম আলোএ বছরের গত এপ্রিলে শিল্পী রশিদ চৌধুরীর ৯৪তম জন্মদিনটি চলে গেল অন্যান্য অনেক দিনের মতোই। তিনি নিজেও চলে গিয়েছিলেন মাত্র ৫৪ বছর বয়সে, ১৯৮৬ সালে। আজ ১২ ডিসেম্বর তাঁর অকালপ্রয়াণের ৪০ বছরও হয়ে গেল। তাঁর স্মৃতিধন্য চট্টগ্রাম…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/onnoalo/arts/zuzf7167f3",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F2nm5czwm%2FWhatsApp-Image-2026-12-11-at-10.17.44-PM.jpeg?rect=0%2C60%2C1147%2C602&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৩০"
+        },
+        {
+          "headline": "নাভারনের বানু ফুফুর বার্ডেন অব প্রুফ",
+          "excerpt": "লেখা: দিলরুবা শাহানাঅলকরণ: মাসুক হেলালচিঠিটা হাতে নিয়ে বেশ কিছুটা সময় থমকে বসে রইলাম। চিঠিতে তিনটি সংবাদ। ভালো-মন্দ মিলিয়ে খবর। তবে স্বস্তির বিষয় হলো, সব খবরই বেশ পুরোনো। আমাকে খুঁজে পেতেই চিঠিপ্রেরকের অনেক দিন বা বছর কেটে গেছে। টাটকা খবর জানাবেন কীভাবে? সুসংবাদটা দিয়েই শুরু করি।বাংলাদেশের যশোরে নাভারন নামে একটি জায়গা আছে। সেই নাভারনের বাসিন্দা ছিলেন বানু ফুফু। তাঁর একটি মূল্যবান কাঠের বাগান ছিল…",
+          "source": "Prothom Alo",
+          "link": "https://nagorik.prothomalo.com/durporobash/ms2lwt1i7h",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-15%2Fclmzoasj%2F15082026-cm-16.jpg?rect=0%2C69%2C1177%2C618&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১৫"
+        },
+        {
+          "headline": "অভ্যাস বদলান, সংরক্ষণব্যবস্থা উন্নত করুন",
+          "excerpt": "খাদ্যের ক্ষয় ও অপচয় অভ্যাস বদলান, সংরক্ষণব্যবস্থা উন্নত করুনসম্পাদকীয়বাংলাদেশে খাবার কেনার পেছনে মানুষের আয়ের একটি বড় অংশ ব্যয় হয়। সেই দেশে বছরে মাথাপিছু প্রায় ১৩১ কেজি খাবার নষ্ট বা অপচয় হওয়ার তথ্য উদ্বেগজনক। বাংলাদেশ পরিসংখ্যান ব্যুরোর প্রথম খাদ্য ক্ষয় ও অপচয় জরিপ আমাদের দৈনন্দিন অভ্যাস এবং খাদ্য ব্যবস্থাপনার বড় দুর্বলতা সামনে এনেছে। খাবারের দাম নিয়ে উদ্বেগের মধ্যে এত খাদ্য নষ্ট হওয়া পরিবার ও…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/editorial/sud9cgnenz",
+          "author": "সম্পাদকীয়",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2020-10%2F1029114c-37fd-4c36-a816-595983984828%2Feditorial_5.png?rect=0%2C10%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১২"
+        },
+        {
+          "headline": "যমুনার ভাঙন তবু কেন থামে না",
+          "excerpt": "প্রকল্পের পর প্রকল্প যমুনার ভাঙন তবু কেন থামে নাসম্পাদকীয়বগুড়ার সারিয়াকান্দি, সোনাতলা ও ধুনট উপজেলার যমুনাপারের তিন জনপদের জীবন ও জীবিকা প্রকৃতির এক খেয়ালি চক্রের সঙ্গে জড়িয়ে আছে। একদিকে আছে বাসিন্দাদের অনিশ্চয়তা ও বাস্তুচ্যুতির দীর্ঘ উপাখ্যান, অন্যদিকে রয়েছে বিপুল সরকারি অর্থ ব্যয়ের পরও ভাঙনের দীর্ঘমেয়াদি সমাধানে ব্যর্থতা। বগুড়ায় যমুনা নদীর ভাঙন নিয়ে প্রথম আলোর সাম্প্রতিক প্রতিবেদন যেন এ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/editorial/ze2zhire4p",
+          "author": "সম্পাদকীয়",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2020-10%2F1d63e6da-a8a2-4b30-a01c-0443c6229cd7%2Feditorial_3.png?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১০"
+        },
+        {
+          "headline": "সকালেই পড়ুন আলোচিত ৫ খবর",
+          "excerpt": "শুভ সকাল। আজ ১২ ডিসেম্বর, শনিবার। গতকাল শুক্রবার প্রথম আলোর অনেক আলোচিত সংবাদ হয়তো আপনার চোখ এড়িয়ে গেছে। তাই আজ দিনের শুরুতেই পড়তে পারেন দেশ-বিদেশের আলোচিত পাঁচ খবর ও বিশ্লেষণ।১শেখ হাসিনার প্রত্যাবর্তনের চেষ্টায় সংঘাতের পথ থেকে বাংলাদেশকে ফেরানোর উপায়বাংলাদেশের রাজনৈতিক পরিস্থিতি ও সংকট থেকে উত্তরণের উপায় নিয়ে প্রকাশিত নিবন্ধের স্ক্রিনশটছবি: ইন্টারন্যাশনাল ক্রাইসিস গ্রুপের (আইসিজি) ওয়েবসাইট…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/6p3czb3ez5",
+          "author": "প্রথম আলো ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2023-11%2F96ef562e-2cfa-4151-b57a-ce77cdb446ff%2FWhatsApp_Image_2023_02_27_at_08_34_41.jpeg?rect=0%2C99%2C1423%2C747&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০৬"
+        },
+        {
+          "headline": "সীমান্ত সড়ক নির্মাণ নিয়ে কেন এত আলোচনা, ব্যয় কত",
+          "excerpt": "কেএনএফের সশস্ত্র হামলা সীমান্ত সড়ক নির্মাণ নিয়ে কেন এত আলোচনা, ব্যয় কতরাঙামাটি, খাগড়াছড়ি ও বান্দরবান পার্বত্য জেলার সীমান্তবর্তী ও অভ্যন্তরীণ জনপদকে সড়ক যোগাযোগের আওতায় আনতে তিন পর্যায়ে ১ হাজার ৩৬ কিলোমিটার সড়ক নির্মাণের পরিকল্পনা নেওয়া হয়েছে। প্রথম পর্যায়ের ৩১৭ কিলোমিটার সড়ক নির্মাণের কাজ শেষ হয়েছে। নিরাপত্তা, যোগাযোগ, কৃষি, বাণিজ্য ও পর্যটনের সম্ভাবনা—সব মিলিয়ে এই সড়ক নানা কারণে গুরুত্বপূর্ণ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/rc0r9kjr79",
+          "author": "সুজন ঘোষ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fn7dnf30e%2FWhatsApp-Image-2026-12-11-at-11.19.29-PM.jpeg?rect=0%2C113%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "আগামী শুষ্ক মৌসুমে গঙ্গার পানি পাওয়া নিয়ে অনিশ্চয়তা",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/vlchwwxv8q",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fh6hssfgv%2FAUDIO-NEWS-THUMB-UPMORNING.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "মলয় কাকু",
+          "excerpt": "এক.মার্চ মাসের ঝিরঝিরে হাওয়াভরা বিকেলে আমাদের একতলা বাসার ছাদে বসে তিন বন্ধু আড্ডা দিচ্ছিলাম। একটা পাঁচটনি ট্রাক এসে থামল পাশের বাসার সামনে। সেই আশির দশকে মফস্‌সলের পাড়ার রাস্তায় ট্রাক তো দূরের কথা, মোটরসাইকেলও দেখা যেত না। গাড়ির শব্দে আমরা ছাদের কিনারে এসে দাঁড়ালাম। পাশের বাসাটা ছোট চাচার। তিনি এখানে থাকেন না, বাসা ভাড়া দেওয়া থাকে। ডিসেম্বর মাসে ভাড়াটে চলে গেছে। এত দিন খালি ছিল। বোঝা গেল নতুন…",
+          "source": "Prothom Alo",
+          "link": "https://www.bondhushava.com/writings/w0pv45bzfm",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fvromx7wj%2FWorried-Letter-and-Heart-Pendant.jpg?rect=0%2C163%2C1448%2C760&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-05%2Feb8b952a-4710-4bb3-a408-066b4bbbd9a8%2FFinal_Bondhushava_OG_watermark_01.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "ইউটিউব দেখে ধানের জমিতে কমলা চাষ, ৪০ শতকে বছরে লাভ ৬ লাখ টাকা",
+          "excerpt": "মোস্তাফিজুর রহমান ময়মনসিংহগাছে ঝুলছে কমলা। গত বুধবার বিকেলে ময়মনসিংহের ঈশ্বরগঞ্জ উপজেলার সরিষা ইউনিয়নের লাংগাঈল এলাকায়ছবি: প্রথম আলোগত বুধবার দুপুর সাড়ে ১২টা। ময়মনসিংহের ঈশ্বরগঞ্জের লাংগাঈল এলাকার একটি বাগানে সবুজ পাতার ফাঁকে ফাঁকে ঝুলছে টসটসে কমলা। গাছ থেকে ফল পেড়ে ক্রেটে ভরছেন শ্রমিকেরা। বাজারে পাঠানোর আগে তদারকিতে ব্যস্ত বাগানের মালিক মো. মাহফুজ (২৭)। এই জমিতেই কয়েক বছর আগে ধান হতো।…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/lhhd7y6knp",
+          "author": "মোস্তাফিজুর রহমান",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F3jixb0e5%2FMymen-Orange-1.jpg?rect=0%2C30%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৩০"
+        },
+        {
+          "headline": "এক দশকে দেশের ৩০০ রপ্তানিকারক ব্যবসা থেকে হারিয়ে গেছে",
+          "excerpt": "২০২০-২১ অর্থবছরে প্রথমবার এই খাতের রপ্তানি ১০০ কোটি মার্কিন ডলার ছাড়ায়।সর্বশেষ ২০২৫-২৬ অর্থবছরে রপ্তানি হয় ৯৮ কোটি ডলারের প্রক্রিয়াজাত খাদ্যপণ্য।ব্যবসায়ীদের অভিযোগ, ১ কোটি টাকার সম্পদ বন্ধক রাখলে ব্যাংক ৬০-৭০ লাখ টাকার বেশি ঋণ দেয় না।শুভংকর কর্মকার ঢাকাচট্টগ্রাম বন্দরে পণ্যবোঝাই কনটেইনারফাইল ছবিঢাকার মধ্য বাড্ডার আরএমপি ম্যানুফ্যাকচারার নামের একটি খাদ্য প্রক্রিয়াজাত কারখানায় করোনা মহামারির আগেও…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/industry/6166atyq64",
+          "author": "শুভংকর কর্মকার",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2024-07%2F5f6542ca-a03b-4ac9-8424-e9dfe80e44b2%2FCHITTAGONG_PORT_SOWRAV5035003.JPG?rect=0%2C32%2C450%2C236&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৩০"
+        },
+        {
+          "headline": "স্নাতকদের গোল্ডেন ভিসা দেবে আরব আমিরাত, যোগ্যতা কী",
+          "excerpt": "তথ্যসূত্র: ইকনোমিক টাইমসফাইল ছবিসংযুক্ত আরব আমিরাতে (ইউএই) বিশ্বের শীর্ষ ১০০ বিশ্ববিদ্যালয় থেকে স্নাতক সম্পন্ন করা শিক্ষার্থীদের জন্য গোল্ডেন ভিসার সুযোগ চালু হয়েছে। ১০ বছর মেয়াদি এ ভিসার মাধ্যমে যোগ্য প্রার্থীরা স্পনসরশিপ ছাড়াই দেশটিতে বসবাস ও কাজ করতে পারবেন।আবেদনের যোগ্যতা\n\nপ্রার্থীকে সংযুক্ত আরব আমিরাতের শিক্ষা মন্ত্রণালয় স্বীকৃত বিশ্বের শীর্ষ ১০০ বিশ্ববিদ্যালয়ের কোনো একটি থেকে স্নাতক…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/education/higher-education/l0tf22eecd",
+          "author": "তথ্যসূত্র:",
+          "image": "https://media.prothomalo.com/prothomalo%2Fimport%2Fmedia%2F2018%2F01%2F10%2F224fbec2968788fe208d0832d607bd19-5a56372229c8b.jpg?rect=0%2C0%2C620%2C326&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:২৪"
+        },
+        {
+          "headline": "৩৬ হাজার শিক্ষকের পদোন্নতির পর ৫০ হাজার সহকারী শিক্ষক নিয়োগের উদ্যোগ",
+          "excerpt": "গোলাম রব্বানী ঢাকাপ্রথম আলো ফাইল ছবিদীর্ঘদিনের আইনি জট খোলার পর দেশের সরকারি প্রাথমিক বিদ্যালয়গুলোয় প্রধান শিক্ষক পদে পদোন্নতির কার্যক্রমে গতি এসেছে। সারা দেশে একযোগে জ্যেষ্ঠতার তালিকা (গ্রেডেশন) হালনাগাদ ও যাচাই–বাছাইয়ের কাজ পরিচালনা করছে প্রাথমিক শিক্ষা অধিদপ্তর (ডিপিই)।অধিদপ্তরের নতুন মহাপরিচালক মো. আনোয়ারুল ইসলাম জানিয়েছেন, পদোন্নতির কাজে অহেতুক সময়ক্ষেপণের কোনো সুযোগ নেই। প্রশাসনিক কাজগুলো…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/chakri/chakri-news/64v1m0syip",
+          "author": "গোলাম রব্বানী",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2023-03%2F4c3b53ed-ec9c-4bec-9df9-753a9ad9fe42%2F2.jpeg?rect=0%2C0%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:২২"
+        },
+        {
+          "headline": "‘নার্সসহ নারী ও কন্যাশিশুর সুরক্ষা, মর্যাদা ও ন্যায়বিচার নিশ্চিতকরণ’",
+          "excerpt": "‘১৬ দিনব্যাপী আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ পক্ষ’ উপলক্ষে কোওয়াটার ইন্টারন্যাশনালের প্রোনার্স প্রকল্প ও প্রথম আলোর উদ্যোগে ‘নার্সসহ নারী ও কন্যাশিশুর সুরক্ষা, মর্যাদা ও ন্যায়বিচার নিশ্চিতকরণ’ শীর্ষক গোলটেবিল বৈঠক অনুষ্ঠিত হয় ৮ ডিসেম্বর ২০২৬ ঢাকার প্রথম আলো কার্যালয়ে।‘নার্সসহ নারী ও কন্যাশিশুর সুরক্ষা, মর্যাদা ও ন্যায়বিচার নিশ্চিতকরণ’ শীর্ষক গোলটেবিল বৈঠকে অংশগ্রহণকারীরাছবি: প্রথম আলোডা.…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/roundtable/ktbboaq2pf",
+          "author": "প্রথম আলো ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fqnc0w855%2FGroup-Photo.JPG?rect=0%2C212%2C6720%2C3528&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F18c58c05-9e66-46f3-8946-4437460f8f90%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "রূপকথার রাজকন্যা নাকি পুতুল? প্যাস্টেল গাউনে ফ্রেমবন্দী সাদিয়া আয়মান",
+          "excerpt": "সময়ের জনপ্রিয় মুখ সাদিয়া আয়মান। মিষ্টি হাসি ও সাবলীল অভিনয়ে দর্শকদের মনে জায়গা করে নিয়েছেন তিনি। অভিনয়ের পাশাপাশি ফ্যাশন সচেতনতার জন্যও অনুরাগীদের নজর কাড়েন এই অভিনেত্রী। সাধারণত ছিমছাম সাজপোশাকেই দেখা যায় তাঁকে। তবে সম্প্রতি সামাজিক যোগাযোগমাধ্যমে শেয়ার করা কয়েকটি ছবিতে একেবারে ভিন্ন রূপে ধরা দিয়েছেন সাদিয়া। প্যাস্টেল রঙের ঝলমলে গাউনে তাঁকে দেখাচ্ছে যেন মিষ্টি এক পুতুলের মতো।বিজ্ঞাপনএবারের সাজে…",
+          "source": "Prothom Alo",
+          "link": "https://www.haal.fashion/celeb/look/y0e8fd4gph",
+          "author": "হাল ফ্যাশন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fbyyspsd2%2Fherowide-10.jpg?rect=0%2C0%2C1300%2C683&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2023-10%2Fdf4c7d13-96dc-4875-b8bf-5aac7b6aa475%2FHaalfashion_gpi_sample3.png&overlay_position=bottom&overlay_opacity=1&w=1200&h=627&auto=format%2Ccompress&ogImage=true&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "সৌজন্য বজায় রেখেও নিজের সিদ্ধান্তে দৃঢ় থাকতে হবে যে রাশির জাতককে",
+          "excerpt": "অধিকাংশ ক্ষেত্রে আপনিই আপনার ভাগ্যনিয়ন্ত্রক। গ্রহ-নক্ষত্রের প্রভাব জীবনে ভূমিকা রাখলেও আপনার সিদ্ধান্ত ও কর্মই চূড়ান্ত পরিণতি নির্ধারণ করে। সাহস, ধৈর্য ও সঠিক মানসিকতা আপনাকে যেকোনো পরিস্থিতিতে এগিয়ে নিয়ে যেতে পারে। প্রতি শনিবার ‘এ সপ্তাহের রাশিফল’ লিখছেন জ্যোতিষী চিন্ময় বড়ুয়াজ্যোতিষী চিন্ময় বড়ুয়াছবি: চিন্ময় বড়ুয়ার সৌজন্যেএ সপ্তাহের রাশিফল (১২ ডিসেম্বর–১৮ ডিসেম্বর ২০২৬)মেষ রাশিমেষ রাশিঅলংকরণ:…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/lifestyle/horoscope/f3g9f86sdp",
+          "author": "জীবনযাপন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-06-26%2Fouay8n4w%2FHoroscopeThumbChinmoy-Barua.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "ইউরোপ কি তৃতীয় বিশ্বযুদ্ধের দোরগোড়ায়",
+          "excerpt": "মতামত ইউরোপ কি তৃতীয় বিশ্বযুদ্ধের দোরগোড়ায়লেখা: জন রিসড্রোন হামলার পর ফিনল্যান্ড উপসাগরে একটি রুশ পণ্যবাহী জাহাজে আগুন ধরে যায়ছবি: রয়টার্সআপনি রূপক হিসেবে যেকোনো একটি বেছে নিতে পারেন, ‘দিগন্ত অন্ধকার হয়ে আসছে’, ‘ঝড়ের কালো মেঘ ঘনিয়ে আসছে’ কিংবা প্রথম বিশ্বযুদ্ধের আগে স্যার এডওয়ার্ড গ্রের সেই স্মরণীয় উপলব্ধি, ‘ইউরোপজুড়ে একে একে সব বাতি নিভে যাচ্ছে। আমাদের জীবদ্দশায় আর সেগুলো জ্বলে উঠতে দেখব না।’…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/column/350n1lbd0i",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fpnvo8wtw%2Frussianfleet.jpg?rect=0%2C139%2C1500%2C788&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "বটগাছের নিচে দুই ঘণ্টার হাটে হাওরের তাজা মাছের জমজমাট বেচাকেনা",
+          "excerpt": "নিজস্ব প্রতিবেদক মৌলভীবাজারহাইল হাওরে বটগাছের নিচে মাছের হাট। গতকাল সকালে মৌলভীবাজারের শ্রীমঙ্গল উপজেলার কালাপুর ইউনিয়নের বরুণা বাজারেছবি: প্রথম আলোহেমন্তের সকাল, তবু শীত বেশ জেঁকে বসেছে। খোলা মাঠের এক প্রান্তে বিশাল এক বটগাছের নিচে জড়ো হয়েছেন একদল মানুষ। কেউ দাঁড়িয়ে, কেউ চেয়ারে বসা, কেউ এলোমেলো হাঁটছেন। গাছের আশপাশে ছড়িয়ে-ছিটিয়ে রাখা বাঁশ-বেতের ডালা আর প্লাস্টিকের ক্রেট। সবাই এসেছেন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/jv4oh8zkey",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fz1drmf8u%2FM.Bazar-Fish-1.jpg?rect=0%2C49%2C2000%2C1050&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "চা-বাগানে হেমন্তের সকাল",
+          "excerpt": "ঘন কুয়াশার চাদর সরিয়ে সকালের সূর্য আভা ছড়ায়। চা-গাছে ভরা ছোট-বড় টিলার ফাঁকে বড় হ্রদে ফুটে উঠে অজস্র লাল শাপলা। ঘুম থেকে জেগে চা-শ্রমিকদের ব্যস্ততাও বেড়ে যায়। মাঠে চরানো গবাদিপশু আর সাদা বকের মিতালি গড়ে ওঠে। নতুন কুঁড়ি গজাতে শ্রমিকেরা বয়স্ক চা-গাছ ছাঁটানোর কাজে নামেন। কেউ কেউ নার্সারিতে চারা গাছে পানি ছিটানোর কাজ শুরু করেন। মৌলভীবাজারের জুড়ী উপজেলার ধামাই চা-বাগান থেকে গতকাল শুক্রবার সকালে তোলা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/photo/bangladesh/37pj4rycii",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-12%2F7yzsurx0%2F3FogMoulovibazarIMG20261211074132.jpg?rect=0%2C459%2C4080%2C2142&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F18c58c05-9e66-46f3-8946-4437460f8f90%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:৩৫"
+        },
+        {
+          "headline": "ইয়াং-মিলস ফিল্ড সমীকরণের সমাধান",
+          "excerpt": "আবদুল গাফফার সবকিছু যন্ত্রের হাতে চলে যাবে—এমন আশঙ্কাই ছিল কল্পবিজ্ঞানের লেখকদের। কৃত্রিম বুদ্ধিমত্তার জয়জয়কারের এই যুগে সেই আশঙ্কা কি সত্যি হতে চলেছে! শিল্পকলা থেকে বিজ্ঞান, সবকিছুতেই এখন ছড়ি ঘোরাচ্ছে কৃত্রিম বুদ্ধিমত্তা। এদের দেহ নেই; কিন্তু কথা বলতে পারে, লিখতে পারে, কাজ করতে পারে। এদের চেতনা নেই; কিন্তু গণিতের কঠিন কঠিন সব সমস্যার সমাধান করে ফেলতে পারে অতি সহজে। এদের মগজ নেই; কিন্তু মেমোরি…",
+          "source": "Prothom Alo",
+          "link": "https://www.bigganchinta.com/math/tey8xcocl6",
+          "author": "আবদুল গাফফার",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-10%2F4d5nwbjw%2Fo.png?rect=0%2C10%2C527%2C277&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-04%2F18d6c66d-0fdc-4405-936e-afd304acc074%2Fbigganchinta.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "শীতেও ত্বক থাকুক কোমল ও উজ্জ্বল, পাতে রাখুন এই ৮ খাবার",
+          "excerpt": "শীতের শুষ্ক আবহাওয়া ত্বককে রুক্ষ ও নিস্তেজ করে ফেলে। এ সময় ত্বকের স্বাভাবিক আর্দ্রতা ধরে রাখা বেশ কঠিন হয়ে পড়ে। তবে শীতের এই দুই-তিন মাস খাদ্যতালিকায় কিছু খাবার নিয়মিত রাখলে ত্বকের শুষ্কতা অনেকটাই কমানো সম্ভব। ত্বকের লাবণ্য ধরে রাখার পাশাপাশি এসব খাবার শরীরের সুস্থতার জন্যও উপকারী। কোন খাবার কেন প্রয়োজন, কীভাবে খাবেন—চলুন জেনে নেওয়া যাক।বিজ্ঞাপন১. পর্যাপ্ত পানিপর্যাপ্ত পানি ছাড়াও খেতে হবে…",
+          "source": "Prothom Alo",
+          "link": "https://www.haal.fashion/lifestyle/well-being/1vuhxn89f6",
+          "author": "হাল ফ্যাশন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F5yue796s%2Fcare-2.jpg?overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2023-10%2Fdf4c7d13-96dc-4875-b8bf-5aac7b6aa475%2FHaalfashion_gpi_sample3.png&overlay_position=bottom&overlay_opacity=1&w=1200&h=627&auto=format%2Ccompress&ogImage=true&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "ডলফিন ও তিমি লেজ ওপর-নিচে নাড়ে, অন্য মাছ কেন ডানে-বাঁয়ে",
+          "excerpt": "আসহাবিল ইয়ামিন তিমি লেজ ওপর-নিচে দোলায়, কিন্তু রুই, কাতলা বা হাঙরের মতো মাছের লেজ নড়ে ডানে-বাঁয়েপ্রতীকী ছবিকখনো কি খেয়াল করেছ, সাগরে সাঁতার কাটার সময় ডলফিন আর তিমি লেজ ওপর-নিচে দোলায়, কিন্তু রুই, কাতলা বা হাঙরের মতো মাছের লেজ নড়ে ডানে-বাঁয়ে? দেখতে সবাই পানির বাসিন্দা হলেও লেজ নাড়ানোর এই ধরন কিন্তু এক নয়। কিন্তু এমনটা কেন?আসলে ডলফিন আর তিমি মাছই নয়। এরা স্তন্যপায়ী প্রাণী। আর লেজ…",
+          "source": "Prothom Alo",
+          "link": "https://www.kishoralo.com/feature/4rmry2ffs7",
+          "author": "আসহাবিল ইয়ামিন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-08%2F1svmowdh%2FGeminiGeneratedImagewltu4pwltu4pwltu.jpeg?rect=0%2C25%2C1344%2C706&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-06%2Fbe2d99ee-c039-4acf-a6fb-2356c69a08a6%2FKIA_OG_watermark_final.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "অতিথি পাখি ড্রোন",
+          "excerpt": "কার্টুন: এআইআগে কবুতর পাঠানো হতো তথ্য দেওয়ার জন্য, আর এখন নাকি পাঠানো হবে তথ্য নিতে।ঘটনা খোলসা করি। আমাদের এলাকার বড় ভাই কিম, নামের মতোই উত্তর কোরিয়ার প্রধানমন্ত্রীর মতো দেখতে। আজকাল ওনার কাজকারবারও কিমের মতো হয়ে যাচ্ছে। বলছি পুরো ঘটনা।নামে বড় ভাই হলেও ঠিক বয়সে বিয়ে করতে পারলে আমার সমবয়সী ছেলেপুলে থাকত। কিন্তু ঠিক বয়সটা নাকি তার জন্য আসেনি এখনো। তাই উনিশ শ খাট্টা আমল থেকে চেষ্টা চালিয়েই…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/fun/1phak6evef",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-10%2F31reingf%2Fotithi.jpg.jpeg?rect=0%2C87%2C1244%2C653&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-05%2Fba39cddb-a11d-47f9-971c-1458e27d6b8e%2Faktuthamun_OG_watermark.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        }
+      ],
+      "Tech": [
+        {
+          "headline": "মহাকাশে ভেসে বেড়ানো গ্রহাণু থেকে নমুনা সংগ্রহ করল চীন",
+          "excerpt": "প্রযুক্তি ডেস্ক কামোওআলেওয়া গ্রহাণু থেকে নমুনা সংগ্রহ করছে তিয়ানওয়েন–২ মহাকাশযানপৃথিবীর কাছাকাছি থাকা কামোওআলেওয়া নামের একটি গ্রহাণু থেকে সফলভাবে নমুনা সংগ্রহ করে নিজেদের মহাকাশ অনুসন্ধান কর্মসূচিতে বড় মাইলফলক অর্জন করেছে চীন। এই সাফল্যের মাধ্যমে গ্রহাণু থেকে সফলভাবে নমুনা সংগ্রহ করা তৃতীয় দেশে পরিণত হলো চীন। এর আগে জাপান ও যুক্তরাষ্ট্র মহাকাশে ভেসে বেড়ানো গ্রহাণু থেকে নমুনা সংগ্রহ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/technology/science/5kaonmgm96",
+          "author": "প্রযুক্তি ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fwquz54jz%2FPic.png?rect=0%2C18%2C715%2C375&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:১৮"
+        },
+        {
+          "headline": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+          "excerpt": "With those high prices and lack of insurance coverage, many Americans have turned to sources of compounded GLP-1 drugs (off-brand, non-FDA-approved versions). Sources of compounded GLP-1 include Hims & Hers, whose CEO, Andrew Dudum, was also among the top 10 highest-paid CEOs, making more than $96 million last year.\nFor the analysis, Stat reporters focused on healthcare companies—including those…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+          "author": "Beth Mole",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
+          "time": "ভোর ৪:৪৪"
+        },
+        {
+          "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "excerpt": "Stevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.Now Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.SynthID is a Google-developed watermarking approach that can indicate if an…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "author": "Stevie Bonifield",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+          "time": "ভোর ৫:১৩"
+        },
+        {
+          "headline": "Discord is ditching Electron for a new Rust-based client",
+          "excerpt": "Skip to content\n\n  \n\n\n\n            \n  \n  \n  \n    \n      \n        \n    \n  \n  \n    Rust Belt\n  \n\n      \n\n      \n\n      \n        Discord Phoenix promises faster load times and a smaller memory footprint.\n      \n\n              \n          \n\n    \n              \n          \n        \n        \n          \n  \n\n\n\n  \n\n  \n      \n    \n    \n                      \n                      \n          Discord has…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+          "author": "Nick Indge",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
+          "time": "ভোর ৪:২৪"
+        },
+        {
+          "headline": "Wine 12.0-rc2 Released With 29 Fixes For The Week",
+          "excerpt": "Following last week's Wine 12.0-rc1 that kicked off the feature freeze and began the release dance toward Wine 12.0 stable in January, out today is Wine 12.0-rc2 as the newest weekly release candidate.\n\nWine 12.0-rc2 pulls in 29 fixes for the week. Among the fixes are for apps like Photoshop CC and Microsoft Word 2016 to games like Street Fighter X Mega Man, Need for Speed: Hot Pursuit 2, and…",
+          "source": "Phoronix",
+          "link": "https://www.phoronix.com/news/Wine-12.0-rc2",
+          "author": "Written by Michael Larabel in WINE on 11 December 2026 at 06:25 PM EST. Add A Comment",
+          "image": "",
+          "time": "ভোর ৫:২৫"
+        }
+      ],
+      "Entertainment": [
+        {
+          "headline": "৩০টি ব্যাংক ঋণ দিতে রাজি হয়নি, তিনি এখন ৫৩০ কোটি টাকার মালিক",
+          "excerpt": "বিনোদন ডেস্ক আরতি গিল। ইনস্টাগ্রাম থেকেটেলিভিশনের জনপ্রিয় ব্যবসাভিত্তিক রিয়েলিটি শো ‘শার্ক ট্যাংক ইন্ডিয়া’র নতুন মৌসুমে দেখা যাবে আরতি গিলকে। উদ্যোক্তা হিসেবে তাঁর পরিচিতি অবশ্য এই অনুষ্ঠানে আসার অনেক আগে থেকেই। ভারতের সুস্থতাবিষয়ক ব্র্যান্ড ‘ওজিভা’র সহপ্রতিষ্ঠাতা তিনি। পাশাপাশি বিনিয়োগ প্রতিষ্ঠান জিআইজিএ ক্যাপিটাল নিয়েও কাজ করছেন। তবে আরতির সাফল্যের পেছনের গল্পটা মোটেও সহজ ছিল না। ব্যবসা শুরু…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/bollywood/hbiskdzxo2",
+          "author": "বিনোদন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-04%2Fdf9z1m8t%2FAarti-Gill-co-founder-of-OZiva-and-GIGA-Capital.jpeg.webp?rect=0%2C0%2C1066%2C560&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "বিরতি শেষে ব্যস্ত ফারিণ",
+          "excerpt": "ছোট পর্দা থেকে ওটিটি, এরপর সিনেমা—অভিনয়ে নিজের জায়গা তৈরি করেছেন তাসনিয়া ফারিণ। আট মাসের বিরতি কাটিয়ে ফিরেছেন নতুন সিরিজ, পুরোনো জুটির নতুন কাজ ও গান নিয়ে। বিস্তারিত জানাচ্ছেন মনজুর কাদের।ঢাকাপ্রথম আলোর জ্যেষ্ঠ প্রতিবেদকতাসনিয়া ফারিণছবি : সংগৃহীতক্যামেলিয়া হয়ে নতুন রূপে‘ডাকাতিয়া বাঁশি’র ঘোষণায় বিয়ের সাজে পিস্তল হাতে দেখা গিয়েছিল ফারিণকে। তাঁর চারপাশে বন্দুক উঁচিয়ে দাঁড়িয়ে ছিলেন তিন ভাই। সেই ছবি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/tv/bx5di0m2wd",
+          "author": "মনজুর কাদের",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F2hn6mtbh%2F531d1fdf-0e8a-4a2f-95d0-f437656c423f.jpg?rect=0%2C0%2C1068%2C561&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১৫"
+        },
+        {
+          "headline": "রাশমিকাকে পেছন ফেলে তিন হাজার কোটি টাকা আয়! চমকে দিলেন এই নায়িকা",
+          "excerpt": "বিনোদন ডেস্ক সাই পল্লবী। অভিনেত্রীর ইনস্টাগ্রাম থেকেগত বছর হিন্দি আর তেলেগু সিনেমায় বৈচিত্র্যময় চরিত্রে চমকে দিয়েছিলেন রাশমিকা মান্দানা। তাঁর অভিনীত সিনেমাগুলো বক্স অফিসে ঝড় তুলেছিল। তবে এবার বছরটা খুব একটা ভালো যায়নি, তাঁর বদলে আয়ের শীর্ষে আরেক দক্ষিণি তারকা। তিনি আর কেউ নন, সাই পল্লবী। তিন সিনেমায় তিন রকম অভিজ্ঞতা ২০২৬ সালে সাই পল্লবীর মুক্তি পাওয়া তিনটি সিনেমা হলো ‘এক দিন’, ‘রামায়ণ’ ও ‘ওম’।…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/bollywood/i1xxbjyyrt",
+          "author": "বিনোদন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-05-09%2Fi27w3avc%2Fsaipallavi.senthamarai1742830746359544735295152387321082105351.jpg?rect=0%2C30%2C1440%2C756&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "অপূর্ব–নীহার জাদু, নতুন মুখ থেকে কোটি কোটি ভিউয়ের জুটি",
+          "excerpt": "বিনোদন ডেস্ক ‘মেঘবালিকা’ নাটকে অভিনয় করেছেন অপূর্ব-নাজনীন নীহাছবি : পরিচালকের সৌজন্যেজিয়াউল ফারুক অপূর্ব ও নাজনীন নীহা ছোট পর্দার আলোচিত জুটি। তাঁদের প্রথম আলোচিত কাজ ‘মন দুয়ারী’। এরপর ‘মেঘবালিকা’, ‘মায়াপাখি’, ‘পথে হলো দেরি’সহ একাধিক নাটকে একসঙ্গে অভিনয় করেছেন তাঁরা। প্রতিবারই আলোচনায় এসেছে তাঁদের পর্দার রসায়ন। সবশেষ ৩ ডিসেম্বর মুক্তি পেয়েছে জাকারিয়া সৌখিন পরিচালিত এই জুটির নতুন নাটক ‘দূরের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/tv/5q1l55ybvi",
+          "author": "বিনোদন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-06%2Fdr5se9qk%2FMeghbalika.jpg?rect=0%2C0%2C1448%2C760&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "অপহৃত তিনজনকে বিনাশর্তে ফেরত দিতে রাজি হয়েছে কেএনএফ- দাবি সরকারগঠিত কমিটি সদস্যের",
+          "excerpt": "বৃহস্পতিবার সারাদিন যা যা হলো:\n      বাংলাদেশের\nপার্বত্য চট্টগ্রামের বিজিবির একজন সদস্য ও দুই বেসামরিক ব্যক্তিকে বিনা শর্তে\nফেরত দিতে কেএনএফ রাজি হয়েছে বলে জানিয়েছেন সরকার গঠিত কমিটির সদস্য অধ্যাপক\nথানজামা লুসাই।\n    \n      বাংলাদেশে পশ্চিমা\nলঘুচাপের প্রভাবে ঢাকাসহ আট বিভাগে মাঝারি থেকে ভারী বৃষ্টির পূর্বাভাস দিয়েছে দেশটির আবহাওয়া অধিদফতর।\n    \n      ইসরায়েলের পার্লামেন্টে নতুন সরকার গঠনের…",
+          "source": "BBC Bangla Sport",
+          "link": "https://www.bbc.co.uk/bengali/live/cm04wyz54w47t?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/097a/live/2374bfb0-f479-11f1-a177-cdd300155b36.jpg",
+          "time": ""
+        },
+        {
+          "headline": "বুমরাকে প্রথম বলেই ছক্কা মেরে রাতারাতি তারকা, আইপিএল নিলামের আগে আবার জেগেছেন ফ্রেজার–ম্যাগার্ক",
+          "excerpt": "খেলা ডেস্ক জেইক ফ্রেজার-ম্যাগার্কমেলবোর্ন রেনেগেডসযশপ্রীত বুমরার প্রথম বলেই ছক্কা মারার কীর্তি আছে মাত্র তিনজন ব্যাটসম্যানের। প্রথমজন লোকেশ রাহুল। সর্বশেষ বৈভব সূর্যবংশী। মাঝে ২২ বছর বয়সী এক অস্ট্রেলিয়ান তরুণ। দিল্লির অরুণ জেটলি স্টেডিয়ামে বুমরার একটি অফ-কাটারকে সোজা পাঠিয়েছিলেন সাইটস্ক্রিনের ওপর দিয়ে। সেই ছক্কার পর অনেক কিছুই বদলে গেছে। বদলেছে জেইক ফ্রেজার-ম্যাগার্কের জীবনও।এখন চেন্নাইয়ে তাঁকে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/cricket/ezcm0x5h3q",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Ffddydho3%2Fjfm-web.webp?rect=0%2C0%2C950%2C499&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৩০"
+        },
+        {
+          "headline": "২৪ বছরেই শেষ ফুটবল ক্যারিয়ার, এখন ফুটবলারদের শেখান টাকাপয়সার হিসাব",
+          "excerpt": "খেলা ডেস্ক স্ত্রীর সঙ্গে সাবেক চেলসি ডিফেন্ডার জ্যাক ওয়েকলি।জ্যাক ওয়েকলির ইনস্টাগ্রামএকটা ফুটবল মাঠ। বলের পেছনে ছুটছেন এক তরুণ। তাঁর পাশেই খেলছেন মার্ক গেহি, ক্যালাম হাডসন-ওডোই ও বিলি গিলমোর। একই একাডেমি, একই স্বপ্ন—একদিন সবাই বড় ফুটবলার হবেন। কিন্তু ফুটবলে সবার গল্পের শেষটা এক রকম হয় না।জ্যাক ওয়েকলির গল্পটা যেমন একটু অন্য রকম। চেলসির একাডেমিতে বেড়ে ওঠা এই ইংলিশ তরুণের বড় ফুটবলার হওয়ার স্বপ্ন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/football/e5tyqwcrxu",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fl35uac3t%2Fjackwakelyy2021-06-10T192247.000Z0.jpg?rect=0%2C226%2C1440%2C756&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "পৃথিবীর সবচেয়ে বড় স্টেডিয়াম বানাচ্ছে ভিয়েতনাম, উদ্বোধনে খেলতে পারে ইউনাইটেড-পিএসজি",
+          "excerpt": "খেলা ডেস্ক প্রকল্পের কাজ শেষে দেখতে যেমন লাগবে ভিয়েতনামের ভিনফাস্ট ত্রং ডং স্টেডিয়াম। ছবিটি গ্রাফিকসে বানানোভিইসি ওয়েবসাইট‘একটা স্টেডিয়াম এত বড় হতে পারে!’ভিয়েতনাম যে স্টেডিয়াম বানাতে যাচ্ছে, সেটির পরিকল্পনা শুনলে এমন বিস্ময় জাগতেই পারে।স্টেডিয়ামটির নাম ভিনফাস্ট ত্রং ডং। ধারণক্ষমতা ১ লাখ ৩৫ হাজার। শুধু আকারেই নয়, নকশা ও প্রযুক্তিতেও চমকে দেওয়ার মতো কিছু পরিকল্পনা আছে। ভিয়েতনামের রাজধানী হ্যানয়ের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/football/lyieaaxfpx",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Flj3nv8fn%2F1920.avif?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "আজ টিভিতে যা দেখবেন (১২ ডিসেম্বর ২০২৬)",
+          "excerpt": "খেলা ডেস্ক বাংলাদেশ–দক্ষিণ আফ্রিকা দ্বিতীয় টি–টুয়েন্টি আজ। ভোরে আছে বাংলাদেশের মেয়েদের ম্যাচ। চলছে পার্থ টেস্ট, আছে ইউরোপীয় ফুটবল।২য় নারী টি–টুয়েন্টিবাংলাদেশ–নিউজিল্যান্ডসকাল ৬টা, সনি স্পোর্টস ৫পার্থ টেস্ট: ৪র্থ দিনঅস্ট্রেলিয়া–নিউজিল্যান্ডসকাল ৮–২০ মি., ইউরোস্পোর্ট ও ট্যাপম্যাড২য় টি–টুয়েন্টিবাংলাদেশ–দক্ষিণ আফ্রিকারাত ১০টা, টি স্পোর্টস ও নাগরিকঅ–১৯ নারী এশিয়া কাপআমিরাত–নেপালবেলা ১১টা, টি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/m19ngudxso",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F173k4he1%2FWhatsApp-Image-2025-09-07-at-18.46.345cffd0da.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2Foj267urd%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+          "excerpt": "Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.The 37-year-old claimed the vacant WBA 'super' title in front of 74,075 increasingly frustrated fans at the Principality Stadium in the early hours of Saturday as a fight a decade in the…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+          "author": "Kal Sajad",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4840/live/6dbc4020-f5dc-11f1-ad62-0be69b23788b.jpg",
+          "time": "সকাল ১০:৩২"
+        },
+        {
+          "headline": "Tigresses falter again as New Zealand seal T20I series",
+          "excerpt": "Bangladesh women’s cricket team’s batting woes continued as they failed to put up a fight and lost the second T20I against hosts New Zealand by 65 runs in Nelson today, conceding the three-match series 2-0 with a game to spare.Electing to field, the Tigresses watched New Zealand post a challenging 169 for three in 20 overs before managing only 104 for seven in reply.The White Ferns got off to a…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/tigresses-falter-again-new-zealand-seal-t20i-series-4358831",
+          "author": "Star Sports Desk",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Tigresses-NZ.jpg",
+          "time": "সকাল ১০:৫৬"
+        },
+        {
+          "headline": "Littler sweeps past Kist to start Worlds title defence",
+          "excerpt": "Luke Littler started his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist. The 19-year-old is bidding to join the legendary Phil Taylor as the only player to win the tournament in three successive years - and he could not have wished for a better start.There was very little jeopardy for the number one seed, with only a break of throw in the third set…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+          "author": "Callum Matthews",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/88c9/live/ec26b3b0-f5ae-11f1-a91f-914b36730f79.jpg",
+          "time": "ভোর ৪:৫২"
+        },
+        {
+          "headline": "Might still be at Liverpool had we not won Premier League in first season: Slot",
+          "excerpt": "Published : 12 December 2026\n            \n          \n          •\n                Updated : 12 December 2026, 10:43\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tAgencies \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tLiverpool manager Arne Slot. Photo: Reuters\n\t\t\t\t\t\t\n\t\t\t\t\t\nArne Slot believes he might still have been in charge of Liverpool had they not won…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/might-still-be-liverpool-had-we-not-won-premier-league-first-season-slot-4358821",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/images/2025/12/04/2025-12-03t212234z_1087893241_up1elc31ndlap_rtrmadp_3_soccer-england-liv-sun.jpg",
+          "time": "সকাল ১০:৪৩"
+        },
+        {
+          "headline": "Rashford could return as struggling Man United face bottom club Palace",
+          "excerpt": "Published : 12 December 2026\n            \n          \n          •\n                Updated : 12 December 2026, 10:13\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tManchester United's Matheus Cunha and Marcus Rashford with fitness coach Sebastiano Pochettino during training. Photo: Reuters\n\t\t\t\t\t\t\n\t\t\t\t\t\nManchester United could…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/rashford-could-return-struggling-man-united-face-bottom-club-palace-4358731",
+          "author": "Reuters, Manchester",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/2026-12-07T130507Z_1691461125_UP1EMC710CH4B_RTRMADP_3_SOCCER-CHAMPIONS-MUN-RBL-PREVIEW.JPG",
+          "time": "সকাল ১০:১৩"
+        },
+        {
+          "headline": "From Counter-Strike to chess supremacy",
+          "excerpt": "Published : 12 December 2026\n            \n          \n          •\n                Updated : 12 December 2026, 09:30\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tAgencies \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Facebook\n\t\t\t\t\t\t\n\t\t\t\t\t\nAt 12, Javokhir Sindarov had already achieved what most chess players spend a lifetime chasing. Eight years…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/more-sports/chess/news/counter-strike-chess-supremacy-4358726",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Javokhir%20Sindarov.jpg",
+          "time": "সকাল ৯:৩০"
+        },
+        {
+          "headline": "What to watch on TV today (12 Dec, 2026)",
+          "excerpt": "Saturday,\n\t\t\t\t\t\tDecember 12, 2026\n\t\t\t\t\n\n\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n    \n            \n  Main navigation\n  \n\n        \n              \n              \n        News\n                  \n                        \n              \n        Politics\n              \n          \n        Governance\n              \n          \n        Crime and Justice\n              \n          \n        Accidents and…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-12-dec-2026-4358806",
+          "author": "Star Sports Desk",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/What%20to%20watch_1.png",
+          "time": "সকাল ৯:২২"
+        },
+        {
+          "headline": "‘Special moment’: Rodrygo edges closer to Real return after first group training",
+          "excerpt": "Published : 12 December 2026\n            \n          \n          •\n                Updated : 12 December 2026, 08:46\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tAgencies \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tReal Madrid's Rodrygo during training. Photo: Instagram \n\t\t\t\t\t\t\n\t\t\t\t\t\nReal Madrid forward Rodrygo Goes took a significant step towards his…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/special-moment-rodrygo-edges-closer-real-return-after-first-group-training-4358736",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Hoje%20vivi%20um%20momento%20muito%20especial-%20meu%20primeiro%20treino%20com%20o%20grupo%21%20%F0%9F%A4%8DUma%20felicidade%20enorme%20e%20u.jpg",
+          "time": "সকাল ৮:৪৬"
+        },
+        {
+          "headline": "Al Nassr weigh lucrative deal for Cristiano Jr: A step closer to playing alongside father?",
+          "excerpt": "Published : 12 December 2026\n            \n          \n          •\n                Updated : 12 December 2026, 08:12\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tAgencies \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Reuters\n\t\t\t\t\t\t\n\t\t\t\t\t\nCristiano Ronaldo's eldest son could be a step closer to fulfilling his dream of playing an official match…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/al-nassr-weigh-lucrative-deal-cristiano-jr-step-closer-playing-alongside-father-4358761",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/photo-collage.png%20%2878%29.png",
+          "time": "সকাল ৮:১২"
+        },
+        {
+          "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "excerpt": "ByJennifer McKiernanPolitical reporterEwan SomervillePolitical reporterPhil KempPolitical correspondent and Toby MannAndy Burnham has published the details of 54 events and meetings involving figures from Manchester City football club, when he was mayor of Greater Manchester.The prime minister had promised to publish details of all his dealings with the club, whose Abu Dhabi owners were major…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "author": "Jennifer McKiernan, Ewan Somerville, Phil Kemp, Toby Mann",
+          "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+          "time": "সকাল ৯:০৭"
+        },
+        {
+          "headline": "Netflix wins US broadcasting rights for World Cup",
+          "excerpt": "Published : 12 December 2026\n            \n          \n          •\n                Updated : 12 December 2026, 07:00\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\nNetflix has won the broadcasting rights in the United States for the next two FIFA World Cup tournaments in a deal reported Friday to be valued at up to $4…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/netflix-wins-us-broadcasting-rights-world-cup-4358721",
+          "author": "AFP, New York",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/photo-collage.png%20%2877%29.png",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "Former France World Cup winner Lloris announces retirement",
+          "excerpt": "Published : 12 December 2026\n            \n          \n          •\n                Updated : 12 December 2026, 06:03\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tFrance's goalkeeper Hugo Lloris smiles as he holds the trophy as he celebrates with teammates upon their arrival at the Roissy-Charles de Gaulle airport on the…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/former-france-world-cup-winner-lloris-announces-retirement-4358706",
+          "author": "AFP, Los Angeles",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/AFP__20261211__E2AE4G3__v1__HighRes__FilesFblFraUsLloris.jpg",
+          "time": "সকাল ৬:০৩"
+        },
+        {
+          "headline": "Man City & Liverpool eye Kayode - Saturday's gossip",
+          "excerpt": "Brentford defender Michael Kayode is a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa.Manchester City and Liverpool are stepping up their interest in Brentford's Italy right-back Michael Kayode, 22. (Teamtalk), externalManchester City striker Erling Haaland, 26, has signalled…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5efe/live/b9f255d0-f5ad-11f1-a11e-7d1d67700488.png",
+          "time": "ভোর ৪:১১"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2026-12-11T08:55:13.478Z",
     "file": "runs/2026-12-11-0855.html",
     "counts": {
