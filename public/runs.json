@@ -1,5 +1,835 @@
 [
   {
+    "dt": "2026-12-16T23:46:34.313Z",
+    "file": "runs/2026-12-16-2346.html",
+    "counts": {
+      "Local": 5,
+      "International": 27,
+      "Tech": 41,
+      "Sports": 17
+    },
+    "grouped": {
+      "Local": [
+        {
+          "headline": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
+          "excerpt": "প্রথম আলো ডেস্ক বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির ও ভারতের পররাষ্ট্রমন্ত্রী এস জয়শঙ্করভারতের পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণে হতাহতের ঘটনায় শোক জানিয়েছে বাংলাদেশ। বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির বুধবার ভারতের পররাষ্ট্রমন্ত্রী এস জয়শঙ্করকে শোক বার্তা পাঠিয়েছেন।শোকবার্তায় হুমায়ুন কবির বলেন, আসানসোলে খনি বিস্ফোরণে প্রাণহানির খবরে তিনি গভীরভাবে শোকাহত। বাংলাদেশ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/docgm4pps9",
+          "author": "প্রথম আলো ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2F2834cwd5%2F6.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৩:২৫"
+        },
+        {
+          "headline": "রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’",
+          "excerpt": "জাবির সাবেক ছাত্রদল নেতা খুন রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’নিজস্ব প্রতিবেদক ঢাকাআবদুল্লাহ আল এহতাশিমুল পিয়াসছবি: পুলিশের কাছ থেকে পাওয়ারাজধানীর মোহাম্মদপুরে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) সাবেক ছাত্রদল নেতা আবদুল্লাহ আল এহতাশিমুল হক পিয়াস হত্যাকাণ্ডের দায় স্বীকার করে আদালতে জবানবন্দি দিয়েছেন তাঁর রুমমেট সাজ্জাদ হোসেন। বুধবার ঢাকার…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-15%2Fuodwnuml%2FPias.jpeg?rect=0%2C13%2C1024%2C538&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:৪২"
+        },
+        {
+          "headline": "যুক্তরাষ্ট্রফেরত বন্ধুর সঙ্গে ছাত্রাবাসে গিয়ে আট দিন জিম্মি, ১২ লাখ টাকা নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+          "excerpt": "মোহাম্মদপুরের গ্রাফিক আর্টস ইনস্টিটিউট যুক্তরাষ্ট্রফেরত বন্ধুর সঙ্গে ছাত্রাবাসে গিয়ে আট দিন জিম্মি, ১২ লাখ টাকা নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধেনিজস্ব প্রতিবেদক ঢাকামেহেদী হাসান ও আতেফ ভূঁইয়া, এই দুজনকে বুধবার রাতে মোহাম্মদপুরের গ্রাফিক আর্টস ইনস্টিটিউটের ছাত্রাবাস থেকে উদ্ধার করেছে পুলিশছবি: ভুক্তভোগীর পরিবারের সৌজন্যেযুক্তরাষ্ট্র থেকে দেশে ফেরা এক বন্ধুর সঙ্গে মোহাম্মদপুরের গ্রাফিক আর্টস…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/crime/etcgg8xfw0",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2Feeki83hh%2FAtef-Police-01.jpeg?rect=0%2C14%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:০০"
+        },
+        {
+          "headline": "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন",
+          "excerpt": "প্রতিনিধি কলকাতামহান বিজয় দিবস উপলক্ষে আয়োজিত দিনব্যাপী আলোকচিত্র প্রদর্শনীর ফিতা কেটে উদ্বোধন করছেন উপহাইকমিশনার মো. খালেদ। এ সময় উপহাইকমিশনের কর্মকর্তা-কর্মচারী ও অন্যরা উপস্থিত ছিলেন। বুধবার কলকাতায় বাংলাদেশ উপহাইকমিশন প্রাঙ্গণেছবি: বাংলাদেশ উপহাইকমিশন, কলকাতাভারতের কলকাতায় বাংলাদেশ উপহাইকমিশনে যথাযথ মর্যাদা ও ভাবগম্ভীর পরিবেশে মহান বিজয় দিবস উদ্‌যাপন করা হয়েছে। বুধবার সকালে জাতীয় পতাকা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/gmvwaz13b4",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2Flqvcsfay%2FIND16.jpg?rect=0%2C113%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১:৪৯"
+        },
+        {
+          "headline": "গুলশান থেকে শীর্ষ সন্ত্রাসী হান্নান গ্রেপ্তার",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাস্পেশাল রেসপন্স ব্যাটালিয়নের (এসআরবি) লোগোছবি: এসআরবির ফেসবুক থেকেরাজধানীর গুলশান থেকে স্বরাষ্ট্র মন্ত্রণালয়ের তালিকাভুক্ত শীর্ষ সন্ত্রাসী কামরুল হাসান হান্নান ওরফে ছোট হান্নান ও তাঁর এক সহযোগীকে গ্রেপ্তার করেছে স্পেশাল রেসপন্স ব্যাটালিয়ন (এসআরবি)।বুধবার রাত ১১টার দিকে গুলশানের ক্যাপিটাল ক্লাব এলাকা থেকে তাঁদের গ্রেপ্তার করা হয়েছে। এসআরবির আইন ও গণমাধ্যম শাখার পরিচালক উইং…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/crime/p97euypudx",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-14%2Fzxgnwq5y%2FSRB.jpg?rect=0%2C45%2C900%2C473&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১:৩৮"
+        }
+      ],
+      "International": [
+        {
+          "headline": "US to end temporary legal status for Sudan despite humanitarian disaster",
+          "excerpt": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme’s original intent.The United States is set to terminate Temporary Protected Status (TPS) for Sudanese nationals amid a wider rollback of the immigration programme under President Donald Trump.The US Citizenship and Immigration Services (USCIS) posted an alert on Wednesday announcing the end of nearly…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+          "author": "Hoda Sherif",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22f25244561-1797452370.jpg?resize=1920%2C1440",
+          "time": "ভোর ৪:৩৮"
+        },
+        {
+          "headline": "বিজয় দিবসে 'মানচিত্র' পোস্ট নিয়ে কী বলছেন হাসনাত আব্দুল্লাহ ও নাসীরুদ্দীন পাটওয়ারী?",
+          "excerpt": "ছবির উৎস, Facebook: Hasnat Abdullah/Muhammad Nasiruddin Patwaryছবির ক্যাপশান, হাসনাত আব্দুল্লাহ (বাম দিকে) ও নাসীরুদ্দীন পাটওয়ারী (ডান দিকে) Author, মরিয়ম সুলতানা Role,  বিবিসি নিউজ বাংলাPublished ৬ ঘন্টা আগেপড়ার সময়: ৬ মিনিটবাংলাদেশের বিজয় দিবস উপলক্ষ্যে জাতীয় নাগরিক পার্টির (এনসিপি) শীর্ষ পর্যায়ের দুই নেতা হাসনাত আব্দুল্লাহ ও নাসীরুদ্দীন পাটওয়ারী তাদের ফেসবুকে পোস্টে এমন একটি ছবি যুক্ত…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/crvg2972jl4eo?at_medium=RSS&at_campaign=rss",
+          "author": "মরিয়ম সুলতানা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/b93a/live/52c71a00-f961-11f1-a11e-7d1d67700488.jpg",
+          "time": "রাত ১১:০৮"
+        },
+        {
+          "headline": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+          "excerpt": "NewsFeedWaste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to the Costa Brava landfill. The blockade comes amid protests over a government decision to refer an explosives-smuggling case linked to the group to the Judicial Council.Published On 16 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797460271.jpg?resize=1920%2C1080&quality=80",
+          "time": "ভোর ৪:৩২"
+        },
+        {
+          "headline": "Google agrees to $1bn settlement over AI use in schools",
+          "excerpt": "US regulator hails Google’s $1bn AI settlement as a victory for parental control over children’s tech interactions.Google will pay $1bn and give parents and educators the power to switch off artificial intelligence (AI) features for children as part of a new settlement between the Silicon Valley tech giant and the United States Federal Trade Commission (FTC).The agreement, announced on…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+          "author": "Andy Hirschfeld",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22fafe-1797454590.jpg?resize=1920%2C1440",
+          "time": "রাত ৩:৪৮"
+        },
+        {
+          "headline": "Pentagon approves first conscientious objector discharge of the Iran war",
+          "excerpt": "A United States Air Force officer has become the country’s first known service member to be granted an honourable discharge as a conscientious objector over the US-Israel war on Iran.On Wednesday, the Center on Conscience and War, a US-based advocacy group, announced the discharge, which went into effect the day before.Recommended Stories list of 3 itemslist 1 of 3US airman dies after setting…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+          "author": "Umar Farooq",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image2-1-1-1797450490.jpg?resize=1200%2C630",
+          "time": "রাত ৩:০৪"
+        },
+        {
+          "headline": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+          "excerpt": "The US Supreme Court has agreed to hear the Justice Department’s bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.The United States Supreme Court has granted a request by President Donald Trump’s administration to review whether he should be shielded from an $83.3m defamation verdict previously won by writer E Jean Carroll.The justices took up the Department…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22e452a2a0-1797448786.jpg?resize=1920%2C1440",
+          "time": "রাত ২:৫৯"
+        },
+        {
+          "headline": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+          "excerpt": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.Israel was the world’s second-worst jailer of journalists this year, the Committee to Protect Journalists (CPJ) said in a new survey.At least 37 journalists, all Palestinians who were arrested after Israel launched its genocidal war against Palestinians in Gaza in October 2023, were…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2299460726-1-1797453916.jpg?resize=1200%2C630",
+          "time": "রাত ২:৫০"
+        },
+        {
+          "headline": "Alaska says no criminality in same-name US Senate race investigation",
+          "excerpt": "Critics accuse Democrats of recruiting candidate with same name as Republican; state officials say there is no evidence laws were broken.Authorities in the US state of Alaska have found no criminal activity in a case involving two United States Senate candidates with the same name.The announcement on Wednesday came weeks after Democrat Mary Peltola was named the victor in the November 3 US…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22e88f-1797449871.jpg?resize=1920%2C1440",
+          "time": "রাত ২:৩৫"
+        },
+        {
+          "headline": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "excerpt": "An Israeli artillery strike on a United Nations facility in southern Syria has killed four Nepalese peacekeepers and wounded 15 others.The Israeli military described Wednesday’s strike as accidental.Recommended Stories list of 4 itemslist 1 of 4Seven killed in Gaza on Nakba Day as Israel says it targets Hamas memberlist 2 of 4Israel strikes Lebanon in first attack under new Eisenkot…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2014-08-28T120000Z_2127640487_GM1EA8S1F1901_RTRMADP_3_SYRIA-CRISIS-BORDER-FIGHTING-1797455802.jpg?resize=1920%2C1440",
+          "time": "রাত ২:০৮"
+        },
+        {
+          "headline": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+          "excerpt": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a ‘just and lasting peace’.Pope Leo XIV has raised the ongoing humanitarian crisis in Gaza and settler violence in the occupied West Bank in a phone call with Israel’s president.The pope also urged President Isaac Herzog during the call on Wednesday to resume efforts at diplomatic dialogue and work towards…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22dcf274aca-1797446898.jpg?resize=1920%2C1440",
+          "time": "রাত ২:০৪"
+        },
+        {
+          "headline": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+          "excerpt": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.A short film about Hind Rajab, the five-year-old girl killed by Israeli forces in January 2024 amid Israel’s ongoing genocidal war against Palestinians in Gaza, has been shortlisted for an Academy Award.The Academy of Motion Picture Arts and Sciences announced on Tuesday that, Close Your…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22a4cf359c-1797432527.jpg?resize=1920%2C1440",
+          "time": "রাত ১:৫৩"
+        },
+        {
+          "headline": "New York AG probes Nvidia board on CEO’s affair",
+          "excerpt": "AG Letitia James is investigating what Nvidia’s board and leaders knew about Jensen Huang’s extramarital affairs.New York Attorney General Letitia James is investigating what Nvidia’s board and top executives knew of CEO Jensen Huang’s extramarital affairs, according to multiple local media outlets in the United States.James launched the investigation last month, US news outlets reported on…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a537f-1796887423.jpg?resize=1920%2C1440",
+          "time": "রাত ১:২৪"
+        },
+        {
+          "headline": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+          "excerpt": "NewsFeedNewborn Palestinian conjoined twins, Aser and Ayham Dabban, died in Gaza on Wednesday after Israeli restrictions on medical evacuations delayed their transfer abroad for separation surgery. Fuel shortages also threaten to shut down four major hospitals.Published On 16 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797447189.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১২:৫৩"
+        },
+        {
+          "headline": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+          "excerpt": "United States President Donald Trump is facing an encroaching deadline to respond to a bill passed by Congress that could compel the release of more documents related to disgraced financier and convicted sex offender Jeffrey Epstein.Both the House of Representatives and the Senate passed the legislation, dubbed the Epstein Files Transparency Act II, in early December.Recommended Stories list of…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+          "author": "Joseph Stepansky",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22d078bdd39-1797443704.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:৪৬"
+        },
+        {
+          "headline": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+          "excerpt": "London, United Kingdom – British people concerned about the dangers of artificial intelligence are disappointed that UK Prime Minister Andy Burnham’s so-called 10-year “Plan for Britain” will heavily feature AI.The document will outline Burnham’s vision for the country over the next decade and treat AI as “foundational to the whole economy and every public service”, the government has…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+          "author": "Camille Nedelec",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b22d05136-1797443665.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:৩১"
+        },
+        {
+          "headline": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+          "excerpt": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for ‘training exercises’.As United States President Donald Trump continues to weigh military action in Cuba, the Pentagon has not denied reports that it is looking to increase the number of troops at the US military base in Guantanamo Bay.Citing multiple US officials, several US news outlets reported on…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+          "author": "Evan Semones",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b22d26d04-1797444205.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:৩০"
+        },
+        {
+          "headline": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+          "excerpt": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain’s 2-0 win over Mamelodi Sundowns of South Africa.Paris Saint-Germain beat South Africans Mamelodi Sundowns 2-0 on Wednesday to claim their second successive FIFA Intercontinental Cup.Ferran Torres’s 10th goal of the season since arriving from Barcelona and a late Quentin Ndjantou strike were enough to ensure Luis Enrique’s Champions…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+          "author": "Kevin Hand",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2310209934-1797445545.jpg?resize=1200%2C675",
+          "time": "রাত ১২:২৩"
+        },
+        {
+          "headline": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+          "excerpt": "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts.Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+          "author": "Graham Readfearn",
+          "image": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1c06b990469c99958cd16abbfacd6a65",
+          "time": "ভোর ৫:০৯"
+        },
+        {
+          "headline": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+          "excerpt": "NewsFeedUN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers by Israeli fire in Syria. Twelve other Nepalese peacekeepers were injured in the incident, which Israel says was unintended.Published On 16 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797445434.jpg?resize=1439%2C1080&quality=80",
+          "time": "রাত ১২:২২"
+        },
+        {
+          "headline": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+          "excerpt": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.A pair of conjoined twins have died in Gaza just days after their birth, doctors at al-Shifa Medical Complex said, amid severe shortages of medical supplies due to Israel’s blockade on the Palestinian territory and difficulties evacuating them abroad for treatment.Al-Shifa hospital…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26350397885877-1797442972.jpg?resize=1920%2C1440",
+          "time": "রাত ১১:৫২"
+        },
+        {
+          "headline": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
+          "excerpt": "The Victorian Coalition government will need support from One Nation, the Greens or Labor to pass legislation, with the final makeup of the upper house now decided.The Victorian Electoral Commission declared the results for all eight regions of the Legislative Council on Thursday, after a computerised count of preferences to determine which candidates had reached the required quotas.The Liberals…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
+          "author": "Benita Kolovos",
+          "image": "https://i.guim.co.uk/img/media/8c8c835f7f4cb20444a4a928ad006a2cfbdcc387/460_0_4595_3677/master/4595.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eca9334538770b218bec25946ea67aae",
+          "time": "ভোর ৪:৫০"
+        },
+        {
+          "headline": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
+          "excerpt": "A Swedish court has ordered a teacher to pay 91,000 kronor (£6,700) in fines and damages for taping shut the mouths of some of her six-year-old pupils.The 54-year-old teacher taped the mouths of five children because of the high noise level in the classroom and stuck notes on the foreheads of two other children, the Gothenburg court of appeal said.“The court has no doubt that the noise level in…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/7f6df25c7fd8d29bfc2effa570f717e87e4870ec/518_573_3782_3026/master/3782.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=793b761301486a3d54f5920373bc92d6",
+          "time": "রাত ১১:২৫"
+        },
+        {
+          "headline": "Israel approves new settlement expansion in occupied West Bank",
+          "excerpt": "Israel has approved the construction of thousands of homes in the occupied West Bank and given official status to three “outposts”, the wildcat settlements linked to most extremist violence against Palestinians.The defence minister, Avidgor Lieberman, a settler himself, welcomed the first settlement expansion under Israel’s new government on Wednesday and promised more construction in occupied…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+          "author": "Emma Graham-Harrison",
+          "image": "https://i.guim.co.uk/img/media/55d911f9e8f2de2d60cd7a84dcc83535d444aea3/731_181_6439_5152/master/6439.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ad871f0103ce5b133b543c4080d26186",
+          "time": "রাত ১:৪৫"
+        },
+        {
+          "headline": "Burnham admits he will cut public spending to fund 10-year plan",
+          "excerpt": "Andy Burnham has admitted he will cut public spending to fund his 10-year plan, but described the policy blueprint that will define his premiership as “a chance to restore people’s belief that tomorrow can be better”.On the eve of the publication of what will be officially called the Plan for Britain, the prime minister said he hoped he would remain in office for a decade to see his vision come…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
+          "author": "Jessica Elgot, Peter Walker, Pippa Crerar, Rowena Mason",
+          "image": "https://i.guim.co.uk/img/media/6d8ab8bf1b5b5510dee702656ea48789b30ad824/0_0_4753_3802/master/4753.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe0d717cacc1af716b8d2d747fdb6c79",
+          "time": "ভোর ৪:৩০"
+        },
+        {
+          "headline": "UN faces leadership vacuum as security council deadlock exposes divisions",
+          "excerpt": "The UN will probably be forced to appoint an interim caretaker secretary general for the first time since 1961 after the UN security council was again unable to agree on a successor to António Guterres.Two backroom UN officials are being touted as stopgap replacements for when Guterres retires at the end of the year.In a straw poll of the 15-strong security council on Wednesday, none of the…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
+          "author": "Patrick Wintour",
+          "image": "https://i.guim.co.uk/img/media/e1c5efa5524bab53adc6e4c0a33d79530291308b/0_0_2313_1850/master/2313.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ff47d096d3f237b5a1b6dad3a64805ff",
+          "time": "রাত ৩:৪১"
+        },
+        {
+          "headline": "National Park Service announces visitors can now carry firearms in public federal buildings",
+          "excerpt": "Visitors to US national parks are now allowed to carry firearms inside publicly accessible areas of federal buildings such as visitor centers, the National Park Service announced on Wednesday.The policy change, effective immediately, marks a further expansion of gun rights across the national park system. It follows a legal opinion issued earlier this year by the US Department of Justice’s…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
+          "author": "Marina Dunbar",
+          "image": "https://i.guim.co.uk/img/media/655f4c4d239190eecaae2e331f12f6281161040d/600_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=787723aefa7eb0d13a2d02e6830cfc74",
+          "time": "ভোর ৫:২০"
+        },
+        {
+          "headline": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+          "excerpt": "The family of the San Francisco educator killed by an off-duty US Customs and Border Protection (CBP) agent has released a statement saying she struggled with “psychological challenges” and that the agent should have “de-escalated” the conflict that led to her death.Olivia Kim Quinn, a paraeducator at a local high school and mother of two, was fatally shot by the agent on Friday night. The…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+          "author": "Sam Levin",
+          "image": "https://i.guim.co.uk/img/media/6b16082d20375ccd4d4f61c70768cab05d9691fd/484_0_4501_3602/master/4501.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d3cf070a092c5aca2571bb0c272df89d",
+          "time": "ভোর ৪:৫৪"
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+          "excerpt": "Edition USIndia won by 96 runsPlayer Of The Match, IND179 (122)Cricinfo's MVP, INDReportIndia scored only 125 runs in the last 16 overs but their 397 total eventually proved to be enough despite Wellalage's 94Rohit Sharma brought up his 37th ODI century  •  BCCIIndia 397 for 8 (Rohit 179, Kishan 64, Gill 52, Shanaka 2-41) beat Sri Lanka 301 (Wellalage 94, Hasaranga 58, Siraj 3-83) by 96…",
+          "source": "ESPN Cricinfo",
+          "link": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
+          "author": "Sidharth Monga",
+          "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/426700/426710.6.jpg",
+          "time": "রাত ১২:১৫"
+        },
+        {
+          "headline": "After slow revolution, England run the Bullring",
+          "excerpt": "England's series opener in South Africa begins exactly a year on from the third Ashes Test in Australia.Defeat in the City of Churches was the death of Bazball, even if the funeral was an elongated affair.England tried to resist change, resulting in a slow revolution, with the moving parts coming together in Johannesburg on Thursday.Joe Root and Stephen Fleming were confirmed as captain and…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
+          "author": "Stephan Shemilt",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c104/live/38b25cf0-f971-11f1-bfa6-13e94cc62d08.jpg",
+          "time": "রাত ১১:৩০"
+        },
+        {
+          "headline": "991 and counting: Ronaldo within single digits of 1,000-goal landmark",
+          "excerpt": "Published : 17 December 2026\n            \n          \n          •\n                Updated : 17 December 2026, 03:42\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tStar Sports Desk \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tAl Nassr's Cristiano Ronaldo celebrates scoring their fourth goal with Mohamed Simakan. Photo: Reuters \n\t\t\t\t\t\t\n\t\t\t\t\t\nCristiano Ronaldo…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/991-and-counting-ronaldo-within-single-digits-1000-goal-landmark-4362971",
+          "author": "Star Sports Desk",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/2026-12-16T203302Z_423245891_UP1EMCG1DIE97_RTRMADP_3_SOCCER-SAUDI-FEI-NSR.JPG",
+          "time": "রাত ৩:৪২"
+        },
+        {
+          "headline": "Solid start for Humphries as flu-hit Barney beats Hayter",
+          "excerpt": "Humphries, the 2024 world champion and nine-time major winner, is largely seen as Littler's biggest challenger but slipped to fourth in the PDC Order of Merit just before Alexandra Palace to drop into The Nuke's side of the draw.Both men have to get there first, but 'Cool Hand' started in style with a 96.76 average in a largely untroubled victory over Bates - who challenged briefly in the second…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+          "author": "Paul Higham",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/508e/live/40d9e2d0-f9a4-11f1-b7be-616b41f0c6e2.jpg",
+          "time": "ভোর ৫:২২"
+        },
+        {
+          "headline": "Argentina among six co-hosts handed automatic 2030 World Cup qualification",
+          "excerpt": "FIFA said on Wednesday that all six hosts will qualify automatically for the 2030 World Cup, including the three South American nations who are hosting one match each.The 2030 edition will be primarily hosted by Spain, Portugal and Morocco, with one-off games being played in Argentina, Paraguay and Uruguay to celebrate the centenary of the World Cup.There had been some doubt that the three South…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/argentina-among-six-co-hosts-handed-automatic-2030-world-cup-qualification-4362961",
+          "author": "AFP, Paris",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/photo-collage.png%20-%202026-12-17T031512.214.png",
+          "time": "রাত ৩:১৬"
+        },
+        {
+          "headline": "Hearn considering offers for Matchroom Sport",
+          "excerpt": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".His father Barry founded the company in 1982 and, after starting out in snooker, expanded into the event ownership and promotion of other sports including boxing, darts and pool.A number of stars are also managed by Matchroom Talent Agency, with…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
+          "author": "Mandeep Sanghera",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8021/live/8a1b0200-f9a2-11f1-94ce-3539d1d2b8f1.jpg",
+          "time": "ভোর ৪:৫২"
+        },
+        {
+          "headline": "Rohit's 179 helps India thrash Sri Lanka to level ODI series",
+          "excerpt": "Published : 17 December 2026\n            \n          \n          •\n                Updated : 17 December 2026, 02:59\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Facebook\n\t\t\t\t\t\t\n\t\t\t\t\t\nOpener Rohit Sharma hit 179 to lead India to a dominant 96-run win over Sri Lanka in the second one-day international and level the series…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/rohits-179-helps-india-thrash-sri-lanka-level-odi-series-4362951",
+          "author": "AFP, Bengaluru",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/939708974_1694463282091440_3890429055140904783_n.jpeg",
+          "time": "রাত ২:৫৯"
+        },
+        {
+          "headline": "Women's Football League set to roll without pre-season prep",
+          "excerpt": "Published : 17 December 2026\n            \n          \n          •\n                Updated : 17 December 2026, 01:52\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tSports Reporter \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\nThe eighth Women's Football League (WFL) is scheduled to kick off on December 26, just two days after the completion of player…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/womens-football-league-set-roll-without-pre-season-prep-4362871",
+          "author": "Sports Reporter",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Bangladesh_Women%27s_Football_League_Logo_0.png",
+          "time": "রাত ১:৫২"
+        },
+        {
+          "headline": "Fixing rot eating into Bangladesh football",
+          "excerpt": "Financial distress leaves clubs and players vulnerable to manipulation\n      \n  \n\n                  \n              Published : 17 December 2026\n            \n          \n          •\n                Updated : 17 December 2026, 00:10\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tA\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tAnisur…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/fixing-rot-eating-bangladesh-football-4362626",
+          "author": "Anisur Rahman",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/WhatsApp%20Image%202026-12-16%20at%209.20.37%20PM.jpeg",
+          "time": "রাত ১২:১০"
+        },
+        {
+          "headline": "Welsh teams 'not a serious option' to join Prem",
+          "excerpt": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.Ospreys, Cardiff, Scarlets and Dragons currently play in the United Rugby Championship (URC), alongside teams from Scotland, Ireland, Italy and South Africa.However, with the Prem seeking to expand to 12 teams for the 2029-30 season and the Welsh Rugby Union (WRU) attempting…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
+          "author": "Mike Henson",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6f1d/live/795e8210-f976-11f1-be5f-ddde268a644a.jpg",
+          "time": "রাত ১২:২৮"
+        },
+        {
+          "headline": "Man Utd target Schlotterbeck move - Thursday's gossip",
+          "excerpt": "Manchester United are targeting a move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal have yet to start contract talks with Kai Havertz and Martin Odegaard, and Chelsea renew interest in Roma midfielder Manu Kone. Manchester United are interested in Germany centre-back Nico Schlotterbeck and Borussia Dortmund want about £60m for the 27-year-old, who is open to a move to Old Trafford.…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png",
+          "time": "ভোর ৫:২৪"
+        },
+        {
+          "headline": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+          "excerpt": "Pape Thiaw says he took his Senegal side off the pitch during the 2025 Africa Cup of Nations (Afcon) final because of both \"injustice\" and the need to protect his players from crowd trouble inside the stadium.Some Teranga Lions players and staff left the field after host nation Morocco were awarded a penalty in second-half stoppage time following a video assistant referee (VAR) review.That…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg",
+          "time": "রাত ১১:৫৭"
+        },
+        {
+          "headline": "Arsenal agree deal to appoint Cushing as manager",
+          "excerpt": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.Arsenal, sixth in the Women's Super League table and 12 points behind leaders Chelsea, were keen to appoint Renee Slegers' successor by the New Year.Slegers and Arsenal parted ways last month with assistant coach Melissa Clarke-Reed put in charge on an interim basis.Englishman Cushing, whose contract with…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+          "author": "Jo Currie",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+          "time": "রাত ১১:২২"
+        },
+        {
+          "headline": "India to tour Ireland for first time in 21 years",
+          "excerpt": "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.Amol Muzumdar's side will play three one-day international matches followed by three T20s in July with venues to be confirmed at a later date.It will be a first visit to Ireland for India - presently ranked third in the world in both white-ball formats - since 2006 when they won both…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo?at_medium=RSS&at_campaign=rss",
+          "author": "Jonathan Bradley",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c485/live/485581a0-f971-11f1-bfa6-13e94cc62d08.jpg",
+          "time": "রাত ১২:১২"
+        },
+        {
+          "headline": "New Cardiff deal as Thomas targets Wales recall",
+          "excerpt": "Cardiff centre Ben Thomas has signed a new contract as he targets a Wales recall.Thomas, who has made 118 Cardiff appearances and won 19 Test caps, has agreed new terms to stay at the Arms Park and is hoping to be called up by Wales in 2027.The 28-year-old missed the Nations Championships in November because of a calf injury.Having been a regular fixture in the Welsh set-up in recent years,…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy4dyw15zwo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dde0/live/aed830d0-f980-11f1-be5f-ddde268a644a.jpg",
+          "time": "রাত ১:৩০"
+        },
+        {
+          "headline": "Watford owner Pozzo in talks to sell Championship club",
+          "excerpt": "Image source, Getty ImagesImage caption, Gino Pozzo has been Watford's owner since 2012ByKris HollandBBC Sport EnglandUpdated 5 hours agoWatford owner Gino Pozzo is in advanced talks about a takeover that would see his family's 14-year ownership of the Championship club come to an end.A Japanese consortium is reported to be interested in taking a controlling stake in the Hornets, with media…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+          "author": "Kris Holland",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png",
+          "time": "রাত ১১:৫৯"
+        },
+        {
+          "headline": "Larne and Coleraine ease into last four - report & highlights",
+          "excerpt": "Image source, Pacemaker PressImage caption, Simpson scored Larne's first goalLarne and Coleraine will meet in the BetMcLean Cup semi-finals after securing comfortable 4-0 victories over Limavady United and Carrick Rangers on Wednesday evening. Larne defeated Limavady thanks to goals from James Simpson, Kevin O'Hara, Benji Magee and Montel Gibson. Coleraine, who were knocked out of last year's…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwkgmjg2mlk5o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d229/live/de464f80-f991-11f1-ba92-a32f1d1e953b.jpg",
+          "time": "রাত ৩:৫০"
+        }
+      ],
+      "Tech": [
+        {
+          "headline": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+          "excerpt": "Reviews site RTINGS recently uncovered references to its benchmarks within some TVs’ firmware, raising questions about whether manufacturers are tweaking code to make their devices perform better on the site’s tests without actually improving real-world performance.\nIn a video this week, RTINGS noted that its members had previously complained about TV judder, especially with content filmed at 25…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+          "author": "Scharon Harding",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
+          "time": "রাত ১:৪৬"
+        },
+        {
+          "headline": "This compact 45W power bank with two built-in cables is down to $30",
+          "excerpt": "Sheena Vasani writes about tech news, reviews gadgets, and helps readers save money by highlighting deals and product recommendations for The Verge.Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+          "author": "Sheena Vasani",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "time": "রাত ২:৩০"
+        },
+        {
+          "headline": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+          "excerpt": "I’ve recently embarked on some adventures with scary-smart, data-hungry AI agents—and a novel alternative offered by a startup.I set up Meta’s Muse, but I only had time to ask one thing—“How would I buy a Bengal kitten?”—before I got distracted by other tasks. Over the next few days, the agent became completely consumed with the idea, and began pestering me daily with “relevant” updates.It…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+          "author": "Will Knight",
+          "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/191:100/w_1280,c_limit/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+          "time": "রাত ২:৪৫"
+        },
+        {
+          "headline": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+          "excerpt": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "author": "Anna Washenko",
+          "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg",
+          "time": "রাত ৩:৪৩"
+        },
+        {
+          "headline": "Gemini agent is widely rolling out in 4 countries for free",
+          "excerpt": "Following the announcement on Monday, the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users.\n\n\n\nOnce rolled out, you’ll find a new “Agent” tab in the Gemini side panel on Android, iOS, Mac, Windows, and the web. You can set the Gemini app to immediately open the agent on launch.\n\n\n\nUnlike other one-topic conversations in the app, the Gemini…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "ভোর ৫:২৩"
+        },
+        {
+          "headline": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+          "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to…",
+          "source": "The Hacker News",
+          "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+          "author": "The Hacker News",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
+          "time": "রাত ১:২৬"
+        },
+        {
+          "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "excerpt": "Making use of tech tools\nAnthropic described how its Threat Intelligence team initially investigated an account for its Claude AI service that had been automatically flagged for usage policy violations in September 2026. After banning the 3.5-month-old account, they discovered at least a dozen Claude accounts being used to build and maintain software for tracking recruits, draft recruitment…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+          "author": "Jeremy Hsu",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+          "time": "রাত ১২:৪৭"
+        },
+        {
+          "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "excerpt": "Skip to main contentAccording to Bloomberg, Apple store employees say the Vision Pro ‘feels like a dead product.’﻿According to Bloomberg, Apple store employees say the Vision Pro ‘feels like a dead product.’﻿by  Stevie BonifieldDec 16, 2026, 8:21 PM UTCPhoto: Vjeran Pavic / The VergeStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "author": "Stevie Bonifield",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "রাত ২:২১"
+        },
+        {
+          "headline": "The risks of giving ChatGPT access to your computer",
+          "excerpt": "ChatGPT's new Skydive upgrade offers some genuinely valuable features, but not without some alarming…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+          "author": "Jack Peachey",
+          "image": "https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg",
+          "time": "রাত ৩:০০"
+        },
+        {
+          "headline": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
+          "excerpt": "Google rolled out Android 17 QPR3 Beta 6 today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle.\n\n\n\nProactive Assistance is a new Quick Settings Tile alongside Camera access, Location, and Mic access under Privacy. This should correspond to the existing on/off toggle, though the settings page (as seen on QPR2 below) has been missing in the last few QPR3…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Proactive-Assistance-on-Pixel-11.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "ভোর ৪:৫৮"
+        },
+        {
+          "headline": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+          "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in…",
+          "source": "The Hacker News",
+          "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "author": "The Hacker News",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+          "time": "রাত ১২:৪৯"
+        },
+        {
+          "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "excerpt": "In late November, lawmakers sent a letter to FTC chair Andrew Ferguson and the Department of Justice Acting Assistant Attorney General Stanley Woodward, Jr. They warned that Google’s bid to force AI on kids could “expose students to technology that appears more and more likely to have serious negative impacts on young learners.”\nNot only would Google “essentially shut down their access to the…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "author": "Ashley Belanger",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+          "time": "রাত ১১:৪৯"
+        },
+        {
+          "headline": "Alexa is coming to the Amazon Photos app",
+          "excerpt": "Andrew Liszewski is a senior reporter who’s been covering and reviewing the latest gadgets and tech since 2006, but has loved all things electronic since he was a kid.One of the most useful features of Amazon’s recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+          "author": "Andrew Liszewski",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,10.75060072016,100,78.498798559681",
+          "time": "রাত ২:০৬"
+        },
+        {
+          "headline": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+          "excerpt": "You’ll have to choose between the company’s two assistants.\n            \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                   …",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+          "author": "Karissa Bell",
+          "image": "https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg",
+          "time": "রাত ২:৪৬"
+        },
+        {
+          "headline": "Android 17 QPR3 Beta 6 rolling out for Pixel",
+          "excerpt": "Following last week’s patch, Google is rolling out Android 17 QPR3 Beta 6 to Pixel devices today.\n\n\n\nFeaturing the December 2026 security patch, this update addresses four issues:\n\n\n\n\nThe on-screen keyboard obscures the inline reply text field in the notification shade when active media playback controls are visible. (Issue #505016667, Issue #506002245, Issue #530396287)\n\n\n\nReplying to messages…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-3.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ৩:১৩"
+        },
+        {
+          "headline": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+          "excerpt": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the…",
+          "source": "The Hacker News",
+          "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+          "author": "The Hacker News",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
+          "time": "রাত ১১:০০"
+        },
+        {
+          "headline": "Avengers: Doomsday is the quintessential Marvel disappointment",
+          "excerpt": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team’s run on a book might temporarily take things in fascinating new directions, it’s never too long before publishers try to…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+          "author": "Charles Pulliam-Moore",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.6618056609735%2C7.0143745936492%2C90.708889898756%2C92.985625406351&w=1200",
+          "time": "রাত ১:৪৫"
+        },
+        {
+          "headline": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
+          "excerpt": "That’s 30 hours of listening for subscribers, in addition to access to the platform’s Unlimited Listening…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+          "author": "Lawrence Bonk",
+          "image": "https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg",
+          "time": "রাত ১:৩৩"
+        },
+        {
+          "headline": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+          "excerpt": "After announcing Gemini 4 Live on December 2, Google is replacing it with a new audio model called Gemini Live 1. There’s also Gemini Live Duplex 1 today as Google’s “first full-duplex model that can see, listen, and talk at the same time.”\n\n\n\nGemini Live 1 and Gemini Live Duplex 1 “share an upgraded foundation from [Google’s] Gemini 4 Live model.” However, there is a new naming scheme that’s…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-1-cover.webp?resize=1200,628",
+          "time": "রাত ২:৪৩"
+        },
+        {
+          "headline": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+          "excerpt": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe access issue has been mitigated, and the maintainers do not believe users need to take any action.\n\nThe project's own checks have turned up no tampered artifacts…",
+          "source": "The Hacker News",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+          "author": "The Hacker News",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
+          "time": "রাত ১০:৫৬"
+        },
+        {
+          "headline": "I tested several cases for the Switch 2 and these are the best",
+          "excerpt": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of cases on the Nintendo Switch 2 since it launched in 2025, including thin shells that snap onto the…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+          "author": "Cameron Faulkner",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "রাত ১২:৩১"
+        },
+        {
+          "headline": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+          "excerpt": "It will also let parents and schools use its search engine without Gemini and overviews.\n            \n\n    \n                \n                \n                \n                Google is settling an FTC lawsuit by paying out $1 billion and letting parents and schools have more choice when it comes to its AI tools, as reported by Reuters. As a matter of fact, the company has pledged to create a…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+          "author": "Lawrence Bonk",
+          "image": "https://www.engadget.com/img/gallery/google-has-agreed-to-pay-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/l-intro-1797444291.jpg",
+          "time": "রাত ১২:০৬"
+        },
+        {
+          "headline": "YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely",
+          "excerpt": "A new tag on AI-generated songs is starting to appear, marking the first time it’s been possible to identify them.\n\n\n\nFor the past year or two, my wife and I have come across songs on YouTube Music that sound good at first, but then quickly feel like we’ve heard them somewhere before. Most of these types of songs seem to be AI-generated and sound similar because they use the exact same “singer”…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/",
+          "author": "Nicholas Sutrich",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-music-ai-label.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ২:২৫"
+        },
+        {
+          "headline": "You can talk to Muse on Meta’s AI smart glasses now",
+          "excerpt": "Stevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name. Meta says you can use it on compatible glasses for things like setting a sale reminder for…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "author": "Stevie Bonifield",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "রাত ১২:৩০"
+        },
+        {
+          "headline": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+          "excerpt": "It appears he may have had at least two other affairs that he didn't disclose to…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+          "author": "Igor Bonifacic",
+          "image": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/l-intro-1797443993.jpg",
+          "time": "রাত ১২:০২"
+        },
+        {
+          "headline": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
+          "excerpt": "The latest Google Home release notes (December 16, 2026) are all about Gemini for Home, including a new concise response style.\n\n\n\nGoogle is adding a new “concise response style” so that Gemini “keeps its responses brief and to the point.” This is in contrast to the existing “Default” option, which remains available, in a new “Response style and voice” menu in the Gemini for Home voice assistant…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/12/Gemini-for-Home-Nest-Display-1.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ২:১২"
+        },
+        {
+          "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+          "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "author": "Lauren Feiner",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "time": "রাত ১২:২০"
+        },
+        {
+          "headline": "5 Costco electronics with deep discounts for December 2026",
+          "excerpt": "The retailer has some good deals on a bunch of great products.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                    Arina P…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/",
+          "author": "Max Miller",
+          "image": "https://www.engadget.com/img/gallery/5-costco-electronics-with-deep-discounts-for-december-2026/l-intro-1797394504.jpg",
+          "time": "রাত ১১:৪৫"
+        },
+        {
+          "headline": "Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more",
+          "excerpt": "Reg. $1+/FREE+\n\nThe Google holiday deals continue with Pixel 11 Pro up to $520 off and Pixel Watch 5 $170 off, but we also have a fresh batch of Google Play deals to scope out today as well. Highlights include Buster: Carrot Town Chronicles, Seabeard, Frame Agent: Art History Game, Dungeon of the Endless: Apogee, Chloe Puzzle Game Pro, Rogue Gambit: Chess Roguelike, and more. You’ll also want to…",
+          "source": "9to5Google",
+          "link": "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
+          "author": "Justin Kahn",
+          "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/12/Google-Play-collage-263580.webp?resize=1200,628",
+          "time": "রাত ১:৫২"
+        },
+        {
+          "headline": "Even Apple can’t make ‘health age’ a good idea",
+          "excerpt": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they’re going to change your life. This is the last Optimizer for 2026. We’ll be back with a special CES issue on January 8th. Opt in for Optimizer here.Last week, a coworker sent me an X post outlining a Meta patent. The idea was to use smart…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+          "author": "Victoria Song",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0%2C9.756192857701%2C100%2C80.487614284598&w=1200",
+          "time": "রাত ১২:০০"
+        },
+        {
+          "headline": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+          "excerpt": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.\n            \n                \n                \n                Adobe Photoshop is getting a new toggle that should please creatives who hate dealing with AI, according to a report by TechCrunch. This toggle completely disables all generative AI features. It's rolling out now, so look for \"Enable generative AI…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+          "author": "Lawrence Bonk",
+          "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg",
+          "time": "রাত ১১:১০"
+        },
+        {
+          "headline": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
+          "excerpt": "Muse has been a big hit for Meta, and the fuzzy little companion is now available on lots of different Ray-Ban and Oakley Meta glasses.\n\n\n\nMuse is now starting to roll out for US owners of Meta Glasses (Adventurer, Nova, Fury, Kylie, Capri), Ray-Ban Meta (Gen 3), Ray-Ban Meta (Gen 2), Ray-Ban Meta Audio, Oakley Meta HSTN, and Oakley Meta Vanguard. Strangely absent from the list are Meta Ray-Ban…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
+          "author": "Nicholas Sutrich",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Muse-standing-behind-Ray-Ban-audio-glasses.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১:৪৯"
+        },
+        {
+          "headline": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+          "excerpt": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro, Octobuddy’s suction mount, and Amazon’s new Alexa Photo Frame.To…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+          "author": "Verge Staff",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "রাত ১১:২৬"
+        },
+        {
+          "headline": "The Moto Watch Ultra fills a OnePlus-sized gap in Wear OS smartwatches, sort of",
+          "excerpt": "The “wild west” days of Wear OS are over, but that’s also led to fewer options on the market. With the death of OnePlus earlier this year also went one of the best Wear OS smartwatch lineups, and the Moto Watch Ultra mostly fills the gap. \n\n\n\nThe big names in Wear OS right now are Google’s Pixel Watch and Samsung’s Galaxy Watch, and they serve most customers very well. But the loss of OnePlus in…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/",
+          "author": "Ben Schoon",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/moto-watch-ultra-2.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১:৩০"
+        },
+        {
+          "headline": "RayNeo’s 33g display smart glasses work like a smartwatch, and that’s exactly what I love about them",
+          "excerpt": "RayNeo iO AI glasses sport a monochrome display in each lens, a smartwatch-like rotating dial, gesture control, support for all major AI agents, and even have 2-3-day battery life.\n\n\n\nLate yesterday morning, I asked RayNeo’s AI agent to transcribe a meeting for me straight from my RayNeo iO glasses. The recording started instantly without me needing to reach for my phone or another device. I…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
+          "author": "Nicholas Sutrich",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rayneo-io-wearing-01.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১২:৫৭"
+        },
+        {
+          "headline": "Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore",
+          "excerpt": "Misheard commands, novel-length responses, and sudden lapses in understanding with Gemini for Home have me considering a replacement for my Google Nest Hubs.\n\n\n\nI was one of the users who was excited for the move from Google Assistant to Gemini. My initial expectation was a smarter, more capable voice assistant that could elevate the sort of commands Google Assistant could actually handle.\n\n\n\nIt…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/",
+          "author": "Andrew Romero",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/google-home-speaker-nest-hub-1.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১২:১৫"
+        },
+        {
+          "headline": "Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers",
+          "excerpt": "Google is rolling out new Immersive Audio Overviews in beta for Gemini Notebook. It comes as users have made over 250 million audio generations.\n\n\n\nImmersive Audio Overviews join the two existing options. In the Studio, you’ll now see:\n\n\n\n\nDeep Dive: A lively conversation between two hosts, unpacking and connecting topics in your sources\n\n\n\nBrief: A bite-sized overview to help you grasp the core…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Notebook-Immersive-Audio-Overviews.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১২:০৬"
+        },
+        {
+          "headline": "Deals: Google Pixel Buds Pro 2 up to $134 off, Galaxy Buds 4 Pro, new Echo Show 16 $155 off, more",
+          "excerpt": "Alongside the $100 or more off all Pixel Watch 5 models, up to $450 off Google Pixel 11 series phones, and the ongoing all-time low on the 2026 Google Home Speaker, we also spotted a chance to score Google Pixel Buds Pro 2 back at Black Friday pricing (or even deeper deals on open-box units: Hazel at $103 off and the Peony at $134 off). Those offers join Samsung Galaxy Buds 4 Pro back at the…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/",
+          "author": "Justin Kahn",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-16.webp?resize=1200,628",
+          "time": "রাত ১১:০২"
+        },
+        {
+          "headline": "Google Phone app finally brings back Contacts bottom bar tab [U]",
+          "excerpt": "Last year’s Material 3 Expressive redesign of the Phone by Google app removed the Contacts tab, but it’s now coming back.\n\n\n\nUpdate 12/16: The restored bottom bar tab for Contacts is now widely rolled out to stable users with version 249 of the Google Phone app. If you’re not seeing it yet, Force stop from the App info menu.\n\n\n\n\n\n\n\nUpdate 10/19: As of today, Phone by Google beta users on version…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/16/google-phone-contacts-tab/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Phone-cover.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১১:০০"
+        },
+        {
+          "headline": "Polo, a Wayland compositor for MATE, moves to the official GitHub",
+          "excerpt": "Polo, a community-built Wayland compositor for the MATE desktop, is now being developed under the MATE umbrella.\n\n\n\nCreated by Kerem Söke, Polo wants to keep MATE under Wayland working as ‘closely as possible’ to how it does on X11. This avoids duct-taping add-ons and compromises to force things to semi-work through compositors like Wayfire et al.\n\n\n\nThis week, the Polo source code moved from…",
+          "source": "omg! ubuntu",
+          "link": "https://www.omgubuntu.co.uk/2026/12/polo-mate-wayland-compositor-official-github",
+          "author": "Joey Sneddon",
+          "image": "",
+          "time": "রাত ১১:১৬"
+        },
+        {
+          "headline": "X.Org Server 26.1 Released As First Major Version In Five Years",
+          "excerpt": "For devoted X11 fans, following today's XWayland 26.1 release, there is now X.Org Server 26.1 as the first major release of the xorg-server in five years.\n\nAlan Coopersmith of Oracle, who oversees the X11 stack and other components on Solaris, has been leading the effort to get xorg-server 26.1 shipped. This X.Org Server 26.1 release follows many other X.Org components seeing maintenance…",
+          "source": "Phoronix",
+          "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
+          "author": "Written by Michael Larabel in X.Org on 16 December 2026 at 12:52 PM EST. 30 Comments",
+          "image": "",
+          "time": "রাত ১১:৫২"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2026-12-16T16:43:58.697Z",
     "file": "runs/2026-12-16-1643.html",
     "counts": {

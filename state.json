@@ -1,11 +1,6 @@
 {
   "Prothom Alo": {
     "seen_urls": [
-      "https://www.prothomalo.com/bangladesh/district/lugxszddbk",
-      "https://www.prothomalo.com/education/admission/w4onptq8tn",
-      "https://www.prothomalo.com/video/international/o9x2qwalyz",
-      "https://www.prothomalo.com/chakri/chakri-news/w1o7lcjyr9",
-      "https://www.prothomalo.com/bangladesh/district/7lz92cbq3l",
       "https://www.haal.fashion/arrangement/event/rr0rrpj2sy",
       "https://www.prothomalo.com/video/entertainment/n0gwzw1a3f",
       "https://www.prothomalo.com/entertainment/dhallywood/78trytwk7k",
@@ -500,7 +495,12 @@
       "https://www.prothomalo.com/world/india/mo473e315a",
       "https://www.bondhushava.com/activities/j07uq8lhx0",
       "https://www.prothomalo.com/politics/evl0t5p67r",
-      "https://www.prothomalo.com/bangladesh/district/cbgqdbi2gn"
+      "https://www.prothomalo.com/bangladesh/district/cbgqdbi2gn",
+      "https://www.prothomalo.com/bangladesh/docgm4pps9",
+      "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb",
+      "https://www.prothomalo.com/bangladesh/crime/etcgg8xfw0",
+      "https://www.prothomalo.com/bangladesh/gmvwaz13b4",
+      "https://www.prothomalo.com/bangladesh/crime/p97euypudx"
     ]
   },
   "Banglanews24": {
@@ -966,7 +966,8 @@
       "https://www.bbc.com/bengali/articles/cmp3e8wl5vp7o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/bengali/live/cw24ej6l6109t?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/bengali/live/c6x29wldx19pt?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.com/bengali/articles/cm0ev0y5y97ro?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.com/bengali/articles/cm0ev0y5y97ro?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.com/bengali/articles/crvg2972jl4eo?at_medium=RSS&at_campaign=rss"
     ]
   },
   "BBC Bangla Entertainment": {
@@ -1125,24 +1126,6 @@
   },
   "Al Jazeera": {
     "seen_urls": [
-      "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
-      "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-      "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-      "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
-      "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
-      "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-      "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
-      "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-      "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss",
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-      "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
-      "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
-      "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
       "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
       "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
       "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
@@ -1624,19 +1607,29 @@
       "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
       "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
       "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
-      "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss"
+      "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+      "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+      "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+      "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss"
     ]
   },
   "The Guardian World": {
     "seen_urls": [
-      "https://www.theguardian.com/uk-news/2026/nov/18/shabana-mahmood-fast-track-training-police-leadership",
-      "https://www.theguardian.com/education/2026/nov/18/ofqual-urges-life-altering-penalties-for-students-who-use-tech-to",
-      "https://www.theguardian.com/uk-news/2026/nov/17/hundreds-protest-nathan-cofnas-de-oriel-college-oxford-jason-arday",
-      "https://www.theguardian.com/us-news/2026/nov/18/man-accused-of-destroying-us-military-plane-at-shannon-airport-in-ireland",
-      "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
-      "https://www.theguardian.com/us-news/2026/nov/17/new-orleans-boat-crash-rescue",
-      "https://www.theguardian.com/technology/2026/nov/17/california-waymo-banned-freeways",
-      "https://www.theguardian.com/world/2026/nov/18/us-sanctions-icj-judges-myanmar-genocide-ruling-israel-gaza-court",
       "https://www.theguardian.com/world/live/2026/nov/18/apec-summit-live-updates-xi-putin-trump-world-leaders-gather-in-china",
       "https://www.theguardian.com/australia-news/2026/nov/19/bca-policy-energy-companies-members-climate-concerns",
       "https://www.theguardian.com/environment/2026/nov/18/phantom-forests-in-australian-arid-outback-used-to-create-carbon-credits-meant-to-offset-emissions-report-claims",
@@ -2128,7 +2121,15 @@
       "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
       "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "https://www.theguardian.com/us-news/2026/dec/16/young-park-new-mexico-man-killed",
-      "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
+      "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+      "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+      "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
+      "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+      "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
+      "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
+      "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
+      "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues"
     ]
   },
   "ESPN Cricinfo": {
@@ -2310,7 +2311,8 @@
       "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
       "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
       "https://www.cricinfo.com/ci/content/story/1567273.html?ex_cid=OTC-RSS",
-      "https://www.cricinfo.com/ci/content/story/1567268.html?ex_cid=OTC-RSS"
+      "https://www.cricinfo.com/ci/content/story/1567268.html?ex_cid=OTC-RSS",
+      "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS"
     ]
   },
   "ESPN": {
@@ -2348,17 +2350,6 @@
   },
   "BBC Sport": {
     "seen_urls": [
-      "https://www.bbc.co.uk/sport/football/articles/ck9d7qxxl7w8o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/football/articles/cjx2rqpr7l9lo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/cricket/articles/cqlym8r7jvd5o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/rugby-union/articles/c6n4kq78yj93o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/football/articles/c5pv9kkwn3y3o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/motorsport/articles/crd9100xkgp9o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/boxing/articles/cmvg2v0rlzeko?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/football/articles/cre3d9j5k4n8o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/football/articles/cj7523r0vrp0o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/rugby-union/articles/cq4gn2zwmvy7o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/ckp80denz7qyo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/sport/football/articles/c94gn2mmjr4eo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/sport/american-football/videos/cq07411l0xygo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/sport/motorsport/videos/cr930y14v3n4o?at_medium=RSS&at_campaign=rss",
@@ -2847,16 +2838,22 @@
       "https://www.bbc.co.uk/sport/motorsport/articles/cq9vwxgyvgrwo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/sport/rugby-union/articles/cr3eglljlvkdo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/sport/rugby-union/articles/cr3eglljlvkdo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy4dyw15zwo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/sport/football/articles/cwkgmjg2mlk5o?at_medium=RSS&at_campaign=rss"
     ]
   },
   "The Daily Star Sports": {
     "seen_urls": [
-      "https://www.thedailystar.net/sports/cricket/news/four-reasons-behind-tigers-mirpur-test-debacle-4312676",
-      "https://www.thedailystar.net/sports/cricket/news/fakhar-shines-when-it-matters-most-pakistan-end-nine-year-trophy-drought-4312671",
-      "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-01-november-2026-4312631",
-      "https://www.thedailystar.net/sports/football/news/the-theatre-daydreams-has-no-exit-4312626",
-      "https://www.thedailystar.net/sports/football/news/indias-u-23-move-priorities-beyond-saff-4313451",
       "https://www.thedailystar.net/sports/cricket/news/2027-world-cup-co-hosts-namibia-secure-historic-odi-series-win-over-ireland-4313421",
       "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-02-november-2026-4313416",
       "https://www.thedailystar.net/sports/football/news/one-goal-one-assist-messi-magic-seals-miamis-comeback-win-4313411",
@@ -3351,7 +3348,12 @@
       "https://www.thedailystar.net/sports/cricket/news/nahid-rana-picked-record-rs-15cr-rajasthan-royals-4362486",
       "https://www.thedailystar.net/sports/football/news/messi-comparisons-underline-cherkis-potential-4362471",
       "https://www.thedailystar.net/sports/football/news/fifa-rejects-calls-independent-investigation-aborted-investment-plan-4362466",
-      "https://www.thedailystar.net/sports/cricket/news/bangladesh-spinner-afia-reported-suspect-bowling-action-4362461"
+      "https://www.thedailystar.net/sports/cricket/news/bangladesh-spinner-afia-reported-suspect-bowling-action-4362461",
+      "https://www.thedailystar.net/sports/football/news/991-and-counting-ronaldo-within-single-digits-1000-goal-landmark-4362971",
+      "https://www.thedailystar.net/sports/football/news/argentina-among-six-co-hosts-handed-automatic-2030-world-cup-qualification-4362961",
+      "https://www.thedailystar.net/sports/cricket/news/rohits-179-helps-india-thrash-sri-lanka-level-odi-series-4362951",
+      "https://www.thedailystar.net/sports/football/news/womens-football-league-set-roll-without-pre-season-prep-4362871",
+      "https://www.thedailystar.net/sports/football/news/fixing-rot-eating-bangladesh-football-4362626"
     ]
   },
   "The Daily Star Entertainment": {
@@ -3868,7 +3870,8 @@
       "https://www.omgubuntu.co.uk/2026/12/zorin-os-18-2-released",
       "https://www.omgubuntu.co.uk/2026/12/upgrade-to-ubuntu-2610",
       "https://www.omgubuntu.co.uk/2026/12/ubuntu-uprade-2604-to-2610-enabled",
-      "https://www.omgubuntu.co.uk/2026/12/virtualbox-7-2-24-future-in-doubt"
+      "https://www.omgubuntu.co.uk/2026/12/virtualbox-7-2-24-future-in-doubt",
+      "https://www.omgubuntu.co.uk/2026/12/polo-mate-wayland-compositor-official-github"
     ]
   },
   "It's FOSS": {
@@ -4457,7 +4460,8 @@
       "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
       "https://www.phoronix.com/news/XWayland-26.1-Released",
       "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
-      "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization"
+      "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
+      "https://www.phoronix.com/news/X.Org-Server-26.1"
     ]
   },
   "TechShohor": {
@@ -4465,9 +4469,6 @@
   },
   "Ars Technica": {
     "seen_urls": [
-      "https://arstechnica.com/space/2026/09/artemis-ii-commander-and-pilot-become-nasas-first-astronaut-emeriti/",
-      "https://arstechnica.com/health/2026/09/boy-developed-toasted-skin-condition-from-using-a-laptop-every-day/",
-      "https://arstechnica.com/tech-policy/2026/09/linkedin-beats-browsergate-lawsuits-over-scanning-users-chrome-extensions/",
       "https://arstechnica.com/science/2026/09/random-rewards-enrich-classic-game-theory-contests/",
       "https://arstechnica.com/health/2026/09/bouncy-castle-launches-horrifying-mrsa-outbreak-striking-48-kids-in-ireland/",
       "https://arstechnica.com/science/2026/09/court-rejects-governments-energy-emergency-that-kept-coal-plant-open/",
@@ -4964,7 +4965,10 @@
       "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
       "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
       "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+      "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
     ]
   },
   "TechCrunch": {
@@ -5473,15 +5477,6 @@
   },
   "The Verge": {
     "seen_urls": [
-      "https://www.theverge.com/entertainment/1017460/fielded-some-kind-of-animal-interview",
-      "https://www.theverge.com/gadgets/1017768/lg-c6-oled-tv-early-black-friday-2026-deal-sale",
-      "https://www.theverge.com/tech/1018169/what-to-expect-apple-pro-and-tell-event-touchscreen-macbook-pro",
-      "https://www.theverge.com/report/1018131/apple-macbook-touchscreen-stylus-pencil-lenovo-laptop-analysis",
-      "https://www.theverge.com/entertainment/1017888/possible-love-lee-chang-dong-director-interview",
-      "https://www.theverge.com/entertainment/1017740/wildwood-stop-motion-interview-laika",
-      "https://www.theverge.com/tech/1018121/cod-4-claude-duet-wildwood-installer",
-      "https://www.theverge.com/ai-artificial-intelligence/1018217/reddit-opensource-ai-ban",
-      "https://www.theverge.com/column/1017983/google-ai-search-online-publishing",
       "https://www.theverge.com/tech/1018233/ifixit-iphone-duo-teardown-repairability-hinge",
       "https://www.theverge.com/entertainment/1018300/scott-walker-the-drift-music-album-review",
       "https://www.theverge.com/gadgets/1018962/samsung-p9-256gb-microsd-express-card-switch-2-deal-sale",
@@ -5972,12 +5967,20 @@
       "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
       "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
       "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+      "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
     ]
   },
   "Wired": {
     "seen_urls": [
-      "https://www.wired.com/gallery/best-pet-cameras/",
       "https://www.wired.com/story/unique-apps-to-try-on-the-iphone-duo/",
       "https://www.wired.com/story/joybird-semi-annual-sale-2026/",
       "https://www.wired.com/story/oil-spills-wreak-havoc-on-the-bottom-of-the-ocean-even-a-decade-later/",
@@ -6476,19 +6479,12 @@
       "https://www.wired.com/review/lectric-xp-lite-3/",
       "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "https://www.wired.com/story/best-laptop-deals-december-2026/",
-      "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/"
+      "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+      "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
     ]
   },
   "Engadget": {
     "seen_urls": [
-      "https://www.engadget.com/2315689/whoop-humans-is-a-social-network-designed-for-fitness-enthusiasts/",
-      "https://www.engadget.com/2315638/byd-wheel-assembly-error-great-tang-electric-suv/",
-      "https://www.engadget.com/2316687/some-physical-copies-of-gta-vi-can-allegedly-be-redeemed-without-opening-the-box/",
-      "https://www.engadget.com/2316384/google-now-lets-people-connect-gemini-to-their-bank-accounts/",
-      "https://www.engadget.com/2316342/meta-quest-3-disney-plus-3d-movies-hands-on/",
-      "https://www.engadget.com/2316137/you-can-now-tempt-fate-and-give-your-banking-information-to-chatgpt/",
-      "https://www.engadget.com/2316029/microsoft-services-are-returning-after-an-outage-took-down-outlook-teams-and-more/",
-      "https://www.engadget.com/2312688/when-dedicated-graphics-card-worth-it/",
       "https://www.engadget.com/2312648/reasons-why-tv-soundbar-audio-delay/",
       "https://www.engadget.com/2312464/why-some-usb-ports-yellow-less-common/",
       "https://www.engadget.com/2312222/how-to-clear-cache-samsung-tv/",
@@ -6980,25 +6976,19 @@
       "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
       "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
       "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
-      "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/"
+      "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/",
+      "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+      "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+      "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+      "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+      "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+      "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+      "https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/",
+      "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/"
     ]
   },
   "9to5Google": {
     "seen_urls": [
-      "https://9to5google.com/2026/10/07/google-starts-rolling-out-its-upgraded-pixel-screen-savers-to-the-pixel-9/",
-      "https://9to5google.com/2026/10/07/google-home-fixes-color-smart-light-bug/",
-      "https://9to5google.com/2026/10/07/samsung-galaxy-tab-s12ultra-launch-deals-now-live-up-to-650-off/",
-      "https://9to5google.com/2026/10/08/gemini-agent-google-cloud/",
-      "https://9to5google.com/2026/10/09/pixelated-120-the-definitive-pixel-tier-list/",
-      "https://9to5google.com/2026/10/09/next-gen-google-tv-streamer/",
-      "https://9to5google.com/2026/10/09/star-wars-galactic-racer-free-amazon-luna/",
-      "https://9to5google.com/2026/10/09/google-officially-teases-fitbit-edge-tracker-confirms-october-12-launch/",
-      "https://9to5google.com/2026/10/09/googlebook-app-situation-messy/",
-      "https://9to5google.com/2026/10/09/android-17-qpr2-beta-7-pixel/",
-      "https://9to5google.com/2026/10/09/googlebook-glowbar-disco-app/",
-      "https://9to5google.com/2026/10/09/deals-galaxy-s26-ultra-lenovo-ideapad-2k-pc-anker/",
-      "https://9to5google.com/2026/10/09/pixel-watch-4-update-adds-ai-face-generator/",
-      "https://9to5google.com/2026/10/10/googlebook-android-sync-updates-samsung-support-rolling-out/",
       "https://9to5google.com/2026/10/11/android-gboard-rambler-port/",
       "https://9to5google.com/2026/10/12/october-2026-google-system-updates/",
       "https://9to5toys.com/2026/10/12/todays-highlight-google-play-deals-26/",
@@ -7484,7 +7474,21 @@
       "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/",
       "https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/",
       "https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/",
-      "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/"
+      "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/",
+      "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
+      "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/",
+      "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/",
+      "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
+      "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
+      "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
+      "https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/",
+      "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
+      "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/",
+      "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+      "https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/",
+      "https://9to5google.com/2026/12/16/google-phone-contacts-tab/"
     ]
   },
   "The Hacker News": {
@@ -7912,7 +7916,11 @@
       "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "https://thehackernews.com/2026/12/rebuild-planet.html",
       "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+      "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
     ]
   }
 }
