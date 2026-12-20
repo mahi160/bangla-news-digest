@@ -1,5 +1,1225 @@
 [
   {
+    "dt": "2026-12-20T16:52:38.996Z",
+    "file": "runs/2026-12-20-1652.html",
+    "counts": {
+      "Local": 53,
+      "International": 36,
+      "Entertainment": 4,
+      "Tech": 24,
+      "Sports": 16
+    },
+    "grouped": {
+      "Local": [
+        {
+          "headline": "থাইল্যান্ডের জনবসতিহীন দ্বীপ থেকে ৮১ বাংলাদেশি উদ্ধার ও অন্যান্য খবর",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/3dg288pkwp",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fxtvvih4l%2FAUDIO-NEWS-THUMB-UP.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:৩১"
+        },
+        {
+          "headline": "থাইল্যান্ডের জনবসতিহীন দ্বীপ থেকে ৮১ বাংলাদেশি উদ্ধার",
+          "excerpt": "এএফপি ব্যাংককথাইল্যান্ডের ক্রাবি প্রদেশের একটি দ্বীপের কাছে রোহিঙ্গা শরণার্থীবাহী নৌকা টেনে নিয়ে যাচ্ছে দেশটির নৌবাহিনীর উদ্ধারকারী দল। ১ এপ্রিল ২০১৮ফাইল ছবি: এএফপিথাইল্যান্ডের আন্দামান উপকূলের একটি জনবসতিহীন দ্বীপ থেকে দুই দিনে ৮১ বাংলাদেশিসহ ১২২ অভিবাসীকে উদ্ধার করা হয়েছে। বাংলাদেশি বাদে উদ্ধার হওয়া অন্যরা মিয়ানমারের নাগরিক। থাইল্যান্ডের পুলিশ আজ রোববার জানিয়েছে, অভিবাসী উদ্ধারের ঘটনায় মানব…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/h8eo5gc0xh",
+          "author": "এএফপি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fdyrebl68%2Farrying-Rohingya-refugees.jpg?rect=0%2C19%2C1024%2C538&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:০৩"
+        },
+        {
+          "headline": "ঘর থেকে ‘উধাও’ নবজাতকের লাশ পাওয়া গেল ডোবায়",
+          "excerpt": "প্রতিনিধি মতলব দক্ষিণ, চাঁদপুরনবজাতকপ্র্রতীকী ছবিশৌচাগারে যাওয়ার আগে এক মাসের মেয়ে মহিমাকে খাটে শুইয়ে রেখে গিয়েছিলেন মা। ফিরে এসে দেখেন, ঘরের দরজা খোলা, খাটে নেই সন্তান। এরপর তিন দিন ধরে চলে খোঁজাখুঁজি। তিন দিন পর বাড়ির পাশের ডোবা থেকে উদ্ধার হলো নবজাতকের লাশ। পুলিশ বলছে, সন্দেহ হওয়ায় নবজাতকের মা ও সৎদাদিকে জিজ্ঞাসাবাদ করা হয়েছিল। তাঁদের দেওয়া তথ্যের ভিত্তিতে আজ রোববার রাত আটটার দিকে বাড়ির পাশে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/swhqhckb32",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-11-07%2Fa2fh0hm7%2Fchild.png?rect=0%2C68%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:২৬"
+        },
+        {
+          "headline": "ইস্ট ওয়েস্ট ইউনিভার্সিটিতে আন্তর্জাতিক সম্মেলন অনুষ্ঠিত",
+          "excerpt": "বিজ্ঞপ্তি ‘বিল্ডিং রেজিলিয়েন্ট সাপ্লাই চেইনস’ শীর্ষক আন্তর্জাতিক সম্মেলনে বক্তব্য দেন বিশ্ববিদ্যালয়ের ট্রাস্টি বোর্ডের সভাপতি ও বাংলাদেশ ব্যাংকের সাবেক গভর্নর মোহাম্মদ ফরাসউদ্দিনছবি: ইস্ট ওয়েস্ট ইউনিভার্সিটির সৌজন্যেইস্ট ওয়েস্ট ইউনিভার্সিটির ব্যবসায় প্রশাসন বিভাগের উদ্যোগে দুই দিনব্যাপী ‘বিল্ডিং রেজিলিয়েন্ট সাপ্লাই চেইনস’ শীর্ষক আন্তর্জাতিক সম্মেলন অনুষ্ঠিত হয়েছে। গত শুক্রবার…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/education/a26ntg6riy",
+          "author": "বিজ্ঞপ্তি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fk6wvyy7s%2FDr.-Farashuddin-Speaking.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:১৭"
+        },
+        {
+          "headline": "১৮ বছর বয়সীদের বাধ্যতামূলক সামরিক প্রশিক্ষণ দেওয়ার পরিকল্পনা সরকারের আছে: আইজিপি",
+          "excerpt": "সংবাদদাতা রংপুরপুলিশ মহাপরিদর্শক (আইজিপি) আলী হোসেন ফকিরফাইল ছবি: পুলিশ সদর দপ্তরের সৌজন্যে১৮ বছর বয়সী সব নারী-পুরুষকে বাধ্যতামূলক সামরিক প্রশিক্ষণ দেওয়ার পরিকল্পনা সরকারের রয়েছে বলে জানিয়েছেন পুলিশ মহাপরিদর্শক (আইজিপি) আলী হোসেন ফকির। গতকাল শনিবার বেলা দুইটার দিকে রংপুর পুলিশ লাইনস স্কুল অ্যান্ড কলেজ মাঠে আয়োজিত এক সুধী সমাবেশে তিনি এ কথা বলেন।আইজিপি আলী হোসেন ফকির বলেন, ‘অচিরেই দেখবেন, সকল ১৮…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/w2sz1mh4w3",
+          "author": "সংবাদদাতা",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-15%2Faqzz5nq2%2Figp.jpeg?rect=0%2C18%2C1044%2C548&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:১৫"
+        },
+        {
+          "headline": "হোয়াটসঅ্যাপ বার্তার সূত্র ধরে অভিনেতা জাহের আলভীর বিরুদ্ধে চার্জশিট",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/entertainment/qpuy3fazrw",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fshcnalug%2FSHOWBIZ-THUMB.png?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:১৫"
+        },
+        {
+          "headline": "নিরীক্ষা আপত্তি নিষ্পত্তি, টাকা মঞ্জুরও হয়েছে, তবু অবসরের ভাতা পাচ্ছেন না",
+          "excerpt": "প্রতিনিধি গাইবান্ধাগাইবান্ধা জেলার মানচিত্র নিরীক্ষা আপত্তি নিষ্পত্তি হয়েছে। মন্ত্রণালয়ও টাকা মঞ্জুর করেছে। এ-সংক্রান্ত সরকারি আদেশও সংশ্লিষ্ট দপ্তরে পাঠানো হয়েছে; কিন্তু টাকা ছাড়ের প্রক্রিয়া সম্পন্ন না হওয়ায় অবসর সুবিধার একাংশ বুঝে পাচ্ছেন না খাদ্য বিভাগের সাবেক কর্মকর্তা মো.আবদুল জলিল মণ্ডল।আবদুল জলিল মণ্ডল বলেন, টাকা মঞ্জুরের পর প্রায় চার মাস পেরিয়ে গেছে। কিন্তু এখনো তিনি টাকা পাননি। তবে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/vc0le622m8",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo%2Fimport%2Fmedia%2F2013%2F11%2F14%2F5284f4e23a88e-gaibandha.jpg?rect=0%2C0%2C600%2C315&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:১১"
+        },
+        {
+          "headline": "মধ্যরাতে বাসায় ‘অভিযান’, পুলিশে দেওয়া কি বৈধ",
+          "excerpt": "বার্তাকক্ষ মধ্যরাতে বাসায় ‘অভিযান’, পুলিশে দেওয়া কি বৈধ0পরবর্তী ভিডিওভিডিও থেকে আরও দেখুনপুলিশঅভিযান",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/838u1n66yh",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fmq8u8pid%2FWEB.jpg?rect=0%2C57%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:০৮"
+        },
+        {
+          "headline": "বিজিবিতে কর্মরত সেনা কর্মকর্তাদের বিশেষ নির্বাহী ম্যাজিস্ট্রেটের ক্ষমতা দিল সরকার",
+          "excerpt": "বিশেষ প্রতিবেদক ঢাকাবর্ডার গার্ড বাংলাদেশের (বিজিবি) টহলফাইল ছবি: প্রথম আলোবর্ডার গার্ড বাংলাদেশে (বিজিবি) প্রেষণে কর্মরত সেনাবাহিনীর ক্যাপ্টেন ও তদূর্ধ্ব পদমর্যাদার কমিশন্ড কর্মকর্তাদের বিশেষ নির্বাহী ম্যাজিস্ট্রেটের (স্পেশাল এক্সিকিউটিভ ম্যাজিস্ট্রেট) ক্ষমতা দিয়েছে সরকার। আজ জনপ্রশাসন মন্ত্রণালয় থেকে এ-সংক্রান্ত প্রজ্ঞাপন জারি করা হয়।আজ ২০ ডিসেম্বর থেকে আগামী বছরের ১৯ জুন পর্যন্ত এই ক্ষমতা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/unwqdm35yw",
+          "author": "বিশেষ প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-22%2Flm6b0qrp%2FBGB.avif?rect=0%2C44%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:০১"
+        },
+        {
+          "headline": "বাংলাদেশ-যুক্তরাষ্ট্রের অংশীদারত্ব বিস্তৃত \nও বহুমাত্রিক: মাহদী আমিন",
+          "excerpt": "ইউল্যাবে ফুলব্রাইট প্রোগ্রামের প্রতিষ্ঠাবার্ষিকী বাংলাদেশ-যুক্তরাষ্ট্রের অংশীদারত্ব বিস্তৃত \nও বহুমাত্রিক: মাহদী আমিনবাসস ঢাকাপ্রধানমন্ত্রীর উপদেষ্টা মাহদী আমিনফাইল ছবিবাংলাদেশ ও যুক্তরাষ্ট্রের মধ্যকার অংশীদারত্ব এখন আরও বিস্তৃত ও বহুমাত্রিক বলে জানিয়েছেন প্রধানমন্ত্রীর শিক্ষা, প্রাথমিক ও গণশিক্ষাবিষয়ক উপদেষ্টা এবং তাঁর কার্যালয়ের মুখপাত্র মাহদী আমিন। তিনি বলেছেন, দুই দেশের সম্পর্কের সবচেয়ে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/4bs8bsvme2",
+          "author": "বাসস",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-10-12%2F5krpkyh9%2Fmahadiamin-1.JPG?rect=0%2C507%2C6720%2C3528&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৫৭"
+        },
+        {
+          "headline": "আগুন-ধ্বংসের স্মৃতি নিয়ে প্রদর্শনী ‘আলো: ২’",
+          "excerpt": "প্রথম আলো কার্যালয়ে হামলা, লুটপাট ও অগ্নিসংযোগের এক বছর পূর্তিতে ‘আলো: ২’ শীর্ষক শিল্প-প্রদর্শনীর আয়োজন করা হয়েছে। আলোকচিত্র ও স্থাপনাশিল্পের মাধ্যমে প্রদর্শনীতে আগুন, ধ্বংস, স্মৃতি ও প্রতিবাদের নানা অভিব্যক্তি তুলে ধরা হয়েছে। গতকাল শনিবার শুরু হওয়া এ প্রদর্শনী চলবে ২৬ ডিসেম্বর পর্যন্ত।মীর হোসেন ১ / ১০দেয়ালজুড়ে আঁকা শিল্পকর্ম দেখার জন্য মোমবাতি জ্বালানো হয়েছে।২ / ১০দেয়ালে সাজানো চিত্রকর্ম দেখছেন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/photo/bangladesh/peobxfocqt",
+          "author": "মীর হোসেন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fsfgq4h1c%2F01.jpg?rect=0%2C422%2C5950%2C3124&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F18c58c05-9e66-46f3-8946-4437460f8f90%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৫৬"
+        },
+        {
+          "headline": "নাঈম–শাবনাজের মেয়ের বিয়ে সম্পন্ন, পাত্র কে?",
+          "excerpt": "0পরবর্তী ভিডিওভিডিও থেকে আরও দেখুনবিয়েনাঈম-শাবনাজ",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/entertainment/kxj54hqx7l",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fq2u0y7lb%2FWEB.jpg?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৫৫"
+        },
+        {
+          "headline": "গোপালগঞ্জে শনিবার সংঘর্ষের পর ৭ বাস–ট্রাকে আগুন দেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা",
+          "excerpt": "প্রতিনিধি গোপালগঞ্জ ও বরগুনাগোপালগঞ্জের মুকসুদপুরের বরইতলায় গতকাল শনিবার সংঘর্ষের পর পুড়িয়ে দেওয়া বাস ও ট্রাক। রোববার দুপুরে বরইতলার ‘মেগা ফুড ভিলেজ’ রেস্তোরাঁর সামনেছবি: প্রথম আলোমহাসড়ক অবরোধকে কেন্দ্র করে গোপালগঞ্জের মুকসুদপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের পর সাতটি বাস–ট্রাকে আগুন দেওয়া হয়। এর মধ্যে ঢাকা–বরগুনা পথে চলাচল করা বাসও…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/owdtblku2v",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F2xk7mv5t%2FGopalganj-1.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৫৩"
+        },
+        {
+          "headline": "প্রথমবার শিম্পাঞ্জির শরীরে সফলভাবে পেসমেকার প্রতিস্থাপন",
+          "excerpt": "সিএনএন ৩৫ বছর বয়সী শিম্পাঞ্জি রজারছবি: সেভ দ্য শিম্পসযুক্তরাষ্ট্রের ফ্লোরিডার একটি অভয়ারণ্যে থাকা ৩৫ বছর বয়সী শিম্পাঞ্জি রজার ইতিহাস গড়েছে। বিশ্বে প্রথম কোনো শিম্পাঞ্জির শরীরে বসানো হয়েছে পেসমেকার। পশুচিকিৎসকেরা এই অস্ত্রোপচার করেছেন। চিকিৎসাপ্রযুক্তির সাম্প্রতিক অগ্রগতি আর একদল নিবেদিত পরিচর্যাকারীর কারণে এটা সম্ভব হয়েছে। এই উদ্যোগ ভবিষ্যতে অন্য শিম্পাঞ্জির জীবন বাঁচাতেও পথ দেখাতে…",
+          "source": "Prothom Alo",
+          "link": "https://www.bondhushava.com/feature/y0wnzeskz1",
+          "author": "সিএনএন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F2hmxtafb%2FChimpanzee-rozar.avif?rect=0%2C135%2C1202%2C631&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-06-18%2Fjupf28nh%2FFinalBondhushavaOGwatermark01.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৪৮"
+        },
+        {
+          "headline": "সংঘর্ষে অংশ নেওয়া ব্যক্তিদের গুলিতেও কেউ কেউ নিহত হতে পারে, সন্দেহ সরকারের: স্বরাষ্ট্রমন্ত্রী",
+          "excerpt": "0পরবর্তী ভিডিওভিডিও থেকে আরও দেখুননিহতসালাহউদ্দিন আহমেদস্বরাষ্ট্রমন্ত্রীসংঘর্ষগুলি",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/o4ip4y1dr7",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F3q2lu8zd%2FWEB.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৩৮"
+        },
+        {
+          "headline": "বন্ধুত্বের তথ্য প্রকাশ না করায় কানাডার প্রধানমন্ত্রীকে ১০০ ডলার জরিমানা",
+          "excerpt": "মোহাম্মদ সাকিবুর রহমান খান কানাডা থেকেকানাডার প্রধানমন্ত্রী মার্ক কার্নিছবি: রয়টার্সকানাডার প্রধানমন্ত্রী মার্ক কার্নিকে ১০০ কানাডীয় ডলার জরিমানা করেছে দেশটির কনফ্লিক্ট অব ইন্টারেস্ট অ্যান্ড এথিকস কমিশনারস এর দপ্তর। টেলিস্যাটের (Telesat) প্রধান নির্বাহী কর্মকর্তা ড্যানিয়েল গোল্ডবার্গের সঙ্গে দীর্ঘদিনের বন্ধুত্বের তথ্য নির্ধারিত সময়ে গোপনীয় প্রতিবেদনে উল্লেখ না করায় এ জরিমানা করা হয়েছে। ১৫…",
+          "source": "Prothom Alo",
+          "link": "https://nagorik.prothomalo.com/durporobash/ayw1vhshky",
+          "author": "মোহাম্মদ সাকিবুর রহমান খান",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-16%2F5g234z5a%2Fmarkcarneyreuters.jpg?rect=0%2C0%2C1440%2C756&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৩৭"
+        },
+        {
+          "headline": "রূপালি নদীর বয়ে চলা লুকে অনন্যা পাণ্ডে, ঐতিহ্যবাহী নকশায় ফিউচারিস্টিক প্যাটার্ন",
+          "excerpt": "বিয়ের পোশাক মানেই লাল–সোনালির চেনা জৌলুশ—এমন ধারণা বদলে দিলেন বলিউড অভিনেত্রী অনন্যা পান্ডে। সম্প্রতি মুম্বাইয়ে ব্লেন্ডার্স প্রাইড ফ্যাশন ট্যুর ২০২৬–এ ডিজাইনার মাসাবা গুপ্তার শোর সমাপনী পর্বে র‍্যাম্পে হাঁটেন অনন্যা। ‘ফরএভার ব্লেন্ডিং, ফরএভার বিকামিং’ থিমের এ আয়োজনে তাঁর লুকটি ছিল সন্ধ্যার অন্যতম আকর্ষণ।গতানুগতিক উৎসবের রঙের বাইরে গিয়ে ডিজাইনার মাসাবা বেছে নিয়েছেন ঝলমলে রুপালি–ধূসর মেটালিক কালার…",
+          "source": "Prothom Alo",
+          "link": "https://www.haal.fashion/celeb/look/zsnvvzcqzn",
+          "author": "হাল ফ্যাশন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fza1m02bh%2Fherowide-14.jpg?rect=0%2C0%2C1300%2C683&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2023-10%2Fdf4c7d13-96dc-4875-b8bf-5aac7b6aa475%2FHaalfashion_gpi_sample3.png&overlay_position=bottom&overlay_opacity=1&w=1200&h=627&auto=format%2Ccompress&ogImage=true&overlay_width_pct=1",
+          "time": "রাত ৯:২৯"
+        },
+        {
+          "headline": "কলেজ অধ্যক্ষের কক্ষে অগ্নিসংযোগ, উপজেলা পরিষদে পেট্রলবোমা নিক্ষেপ, ককটেল বিস্ফোরণ—ছয় জেলায় নাশকতা",
+          "excerpt": "বিশাল বাংলা ডেস্ক নাটোর সদর উপজেলার হয়বতপুর এলাকায় অবস্থিত বেগম খালেদা জিয়া মহাবিদ্যালয়ের অধ্যক্ষের কক্ষে আগুন দেয় দুর্বৃত্তরা। গতকাল শনিবার মধ্যরাতেছবি: সংগৃহীতনাটোরে কলেজ অধ্যক্ষের কক্ষে আগুন দিয়েছে দুর্বৃত্তরা। পেট্রলবোমা নিক্ষেপ করা হয়েছে বরিশালের আগৈলঝাড়া উপজেলা পরিষদ ভবনে। বিপুল পরিমাণ বিস্ফোরক ও বোমা তৈরির সরঞ্জাম উদ্ধার করা হয়েছে গাজীপুরে। এ ছাড়া গোপালগঞ্জ ও মাদারীপুরে সড়কে গাছ ফেলে ও…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/ofthwbzhgd",
+          "author": "বিশাল বাংলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fd83hyn6t%2Fnatore-fire.jpg?rect=0%2C96%2C1169%2C614&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:২৪"
+        },
+        {
+          "headline": "কাল থেকে বাড়ছে পুলিশ ক্লিয়ারেন্সের খরচ, গুনতে হবে কত টাকা, আবেদন কীভাবে",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাছবি: পুলিশের ওয়েবসাইট থেকে নেওয়াবিদেশে চাকরি, উচ্চশিক্ষা কিংবা স্থায়ীভাবে বসবাসের জন্য যাঁদের পুলিশ ক্লিয়ারেন্স সনদ প্রয়োজন, তাঁদের আগামীকাল সোমবার থেকে বাড়তি টাকা গুনতে হবে। এই সনদের আবেদন ফির সঙ্গে যুক্ত হচ্ছে ১৫ শতাংশ মূল্য সংযোজন কর (মূসক) বা ভ্যাট।বর্তমানে পুলিশ ক্লিয়ারেন্স সনদের জন্য আবেদন ফি ১ হাজার ৫০০ টাকা। এর সঙ্গে ২২৫ টাকা ভ্যাট যুক্ত হবে। ফলে আগামীকাল থেকে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/alolq6pjcc",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Froeea8ly%2Fuimage-10.jpg?rect=0%2C80%2C1130%2C593&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:২০"
+        },
+        {
+          "headline": "ট্রাম্প-সির চতুর্থ বৈঠক: ১০ জানুয়ারির পর কোন পথে যুক্তরাষ্ট্র-চীন?",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/international/wya46sxc1u",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fzkiqle4h%2FWEB.jpg?rect=0%2C56%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:১৯"
+        },
+        {
+          "headline": "যশোরের সীমান্ত দিয়ে আসা ৬টি আগ্নেয়াস্ত্র ঢাকায় জব্দ, ‘ডিলার’সহ গ্রেপ্তার ৩",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাঅবৈধ আগ্নেয়াস্ত্র জব্দের ঘটনায় গ্রেপ্তার তিনজনের মধ্যে দুজনছবি: এসআরবির সৌজন্যেভারত থেকে যশোরের সীমান্ত দিয়ে ঢাকায় আনা অবৈধ ছয়টি আগ্নেয়াস্ত্র জব্দ করেছে স্পেশাল রেসপন্স ব্যাটালিয়ন (এসআরবি)। এ ঘটনায় অবৈধ অস্ত্রের ডিলার ও ক্যারিয়ারসহ (পরিবহনকারী) তিনজনকে গ্রেপ্তার করা হয়েছে বলে জানিয়েছে বাহিনীটি। আজ রোববার সকাল সাড়ে আটটার দিকে সাভারের আশুলিয়ার কুমকুমারী পূর্ব পাড়া এলাকার…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/crime/4njydftip2",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fvzrr7rwg%2FSRB-01.jpg?rect=0%2C233%2C3388%2C1779&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:১৫"
+        },
+        {
+          "headline": "যে সকালে কাগজ আসেনি",
+          "excerpt": "২০২৫ সালের ১৮ ডিসেম্বর প্রায় সারারাত ধরে প্রথম আলোর অফিসে আগুন জ্বলেছে। লুটপাট হয়েছে। সম্পত্তি ধ্বংস করা হয়েছে।ফাইল ছবি: প্রথম আলোছোটবেলায় প্রথম আলোর ওপর আমার একটা বেশ বড় রকমের রাগ ছিল। পত্রিকাটা যাঁরা বানান, তাঁরা খেলার পাতার উল্টো পিঠে কেন অন্য খবর ছাপেন? তখন ক্রিকেটারদের ছবি কেটে রাখার শখ ছিল আমার। একটা পুরোনো খাতায় আঠা দিয়ে ছবিগুলো সাঁটতাম। মুশকিল হতো, কোনো দিন ছবির উল্টো পিঠে…",
+          "source": "Prothom Alo",
+          "link": "https://nagorik.prothomalo.com/ayojon/z74ums1kzu",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-10-06%2Fozkr4rgl%2Fprothomaloll.jpg?rect=0%2C3%2C749%2C393&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:০৪"
+        },
+        {
+          "headline": "জাতীয় বিশ্ববিদ্যালয়: ‘অ্যাপ্লায়েড আইসিটি’ কোর্সের পাঠ্যসূচির ৭০ থেকে ৮০ শতাংশ ব্যবহারিকনির্ভর",
+          "excerpt": "বিশেষ প্রতিবেদক ঢাকাছবি: বিজ্ঞপ্তিজাতীয় বিশ্ববিদ্যালয়ের স্নাতক (সম্মান) দ্বিতীয় বর্ষের শিক্ষার্থীদের জন্য চালু করা ‘অ্যাপ্লায়েড আইসিটি’ কোর্সের নতুন পাঠ্যসূচির (সিলেবাস) ৭০ থেকে ৮০ শতাংশ ব্যবহারিক শিক্ষানির্ভর। প্রচলিত মুখস্থনির্ভর ও তাত্ত্বিক পাঠদানের পরিবর্তে শিক্ষার্থীরা যাতে হাতে–কলমে শিখতে পারেন, সে লক্ষ্যেই এভাবে পাঠ্যসূচি প্রণয়ন করা হয়েছে বলে জানিয়েছে বিশ্ববিদ্যালয় কর্তৃপক্ষ। কোর্সটির…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/education/higher-education/4yvsg83tg7",
+          "author": "বিশেষ প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fblp8gwgv%2F1.jpeg?rect=12%2C0%2C1368%2C718&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:০৩"
+        },
+        {
+          "headline": "বাফেটের পর গেটস, জাকারবার্গও সন্তানদের সব সম্পদ দিয়ে যাবেন না, কেন",
+          "excerpt": "বাণিজ্য ডেস্ক বিল গেটস, ওয়ারেন বাফেট ও মার্ক জাকারবার্গফাইল ছবিশুধু ওয়ারেন বাফেট নন, বিল গেটস ও মার্ক জাকারবার্গের মতো ধনীরা সম্পদের বড় অংশ দাতব্য কাজে দিয়ে যাচ্ছেন। বিশ্বজুড়ে সম্পদের কেন্দ্রীভবন বাড়ছে। এর মধ্যে উত্তরাধিকার ও সম্পদ ব্যবস্থাপনা নিয়ে তাঁদের এই ভিন্ন চিন্তা নতুন আলোচনার জন্ম দিয়েছে। যুক্তরাষ্ট্রের ফরচুন সাময়িকীর প্রতিবেদনে বলা হয়েছে, সন্তানদের আর্থিকভাবে স্বাবলম্বী রাখা, পারিবারিক…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/world-business/59qqketrmk",
+          "author": "বাণিজ্য ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fxaktale8%2Fuimage.jpg?rect=0%2C96%2C1396%2C733&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:০০"
+        },
+        {
+          "headline": "সর্বত্র দোকানের কারণে সৈকতে হাঁটা দায়",
+          "excerpt": "বছরের শেষের দিকে পতেঙ্গা সমুদ্রসৈকতে পর্যটকদের ভিড় বাড়ে কয়েক গুণ। তাই এ সময় এখানে পর্যটকদের নিরাপত্তার পাশাপাশি সুযোগ-সুবিধা বাড়ার কথা। কিন্তু এখানে হয় তার উল্টোটা। সৈকতজুড়ে বসানো হচ্ছে বিভিন্ন দোকানপাট। বালুচরে সারিবদ্ধভাবে টেবিল দিয়ে বসানো হচ্ছে দোকান। ওপরে বাঁশ দিয়ে নির্মিত দোকানের জন্য দেখা যায় না সৈকত। এরপর আছে নানা অস্থায়ী দোকান। এতে প্রাকৃতিক সৌন্দর্য উপভোগ তো দূরের কথা, সৈকতে চলাচলে নানা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/photo/bangladesh/6clpvdory8",
+          "author": "সৌরভ দাশ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F2ieyh486%2F3.-ChittagongPatenga-Beachhardshiptourists20122026.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F18c58c05-9e66-46f3-8946-4437460f8f90%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:৫৮"
+        },
+        {
+          "headline": "আজমেরী ওসমানের সহযোগী সনেট গ্রেপ্তার, আত্মগোপনে ছিলেন পীরের আস্তানায়",
+          "excerpt": "প্রতিনিধি নারায়ণগঞ্জগ্রেপ্তার সনেট (বাঁয়ে) ও হাসিবুল ইসলাম।  রোববার দুপুরে পুলিশ সুপারের কার্যালয়েছবি: প্রথম আলোনারায়ণগঞ্জে বিভিন্ন স্থানে অগ্নিসংযোগ ও পেট্রলবোমা হামলার ঘটনায় জড়িত থাকার অভিযোগে শীর্ষ সন্ত্রাসী হিসেবে পরিচিত মো. সনেটকে খুঁজছিল পুলিশ। গ্রেপ্তার এড়াতে আশ্রয় নিয়েছিলেন বরিশালের বাবুগঞ্জে এক পীরের আস্তানায়। সেখানে আত্মগোপনে ছিলেন তিনি। গতকাল শনিবার সকালে সেখান থেকে সনেটসহ দুজনকে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/0s7gqw051y",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fmzvx7ywu%2Fnarayangonjdh078020261220img-20261220-wa0027.jpg?rect=0%2C0%2C1400%2C735&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:৩৯"
+        },
+        {
+          "headline": "২৭ কেজি বিস্ফোরক পাউডারসহ বোমা তৈরির সরঞ্জাম উদ্ধার",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/yxtfsqmrdf",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fvvufknub%2FWB.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:৩০"
+        },
+        {
+          "headline": "থার্মেক্স স্পিনিংয়ের সম্পত্তি নিলাম স্থগিত করল ব্যাংক",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাথার্মেক্স গ্রুপছবি: থার্মেক্স গ্রুপের ওয়েবসাইটথার্মেক্স গ্রুপের প্রতিষ্ঠান থার্মেক্স স্পিনিং লিমিটেডের সম্পত্তির নিলাম স্থগিত করেছে রাষ্ট্রীয় মালিকানাধীন জনতা ব্যাংক। প্রতিষ্ঠানটির ঋণ পুনঃ তফসিল করতে এককালীন অর্থ জমা করায় ঋণের বিপরীতে বন্ধকি সম্পত্তির এই নিলাম স্থগিত করা হয়। জনতা ব্যাংক সূত্রে এই তথ্য জানা গেছে।সংশ্লিষ্ট সূত্রে জানা যায়, জনতা ব্যাংকের করপোরেট শাখা তাদের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/bank/tmhs8a3og0",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fshuc4hk1%2FTharmax-group.jpg?rect=0%2C49%2C700%2C368&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:২৯"
+        },
+        {
+          "headline": "আন্তবিশ্ববিদ্যালয় ফুটবল: ফাইনালে ড্যাফোডিল ও ফারইস্ট",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/sports/rorjrdorqk",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fluxdrqkp%2FWEB.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:২০"
+        },
+        {
+          "headline": "চট্টগ্রাম বিশ্ববিদ্যালয়ে পোষ্য কোটা বাতিলের দাবিতে তিন শিক্ষার্থীর আমরণ অনশন",
+          "excerpt": "প্রতিনিধি চট্টগ্রাম বিশ্ববিদ্যালয়চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তি পরীক্ষায় পোষ্য কোটা বাতিলের দাবিতে আমরণ অনশনরত তিন শিক্ষার্থী। আজ বিকেল চারটার দিকে প্রশাসনিক ভবনের সামনেছবি: প্রথম আলোচট্টগ্রাম বিশ্ববিদ্যালয়ে (চবি) পোষ্য কোটা স্থায়ীভাবে বাতিলের দাবিতে আমরণ অনশন শুরু করেছেন তিন শিক্ষার্থী। আজ রোববার বেলা সাড়ে তিনটার দিকে বিশ্ববিদ্যালয়ের প্রশাসনিক ভবনের সামনে তাঁরা এ কর্মসূচি শুরু করেন। অনশনে বসার…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/7702ae24f8",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F2zx5aevg%2FWhatsApp-Image-2026-12-20-at-8.09.18-PM.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:১৩"
+        },
+        {
+          "headline": "শিশুরা শ্বাসতন্ত্র ও ফুসফুসের যেসব সমস্যায় ভোগে",
+          "excerpt": "বিশ্বে বায়ুদূষণে শীর্ষে উঠে এসেছে ঢাকা। বাড়ছে শিশুদের নানা সংক্রামক রোগ, যেমন হুপিং কাশি, হাম। বাংলাদেশে শিশুরা শ্বাসতন্ত্র ও ফুসফুসের নানা সমস্যার সম্মুখীন হয়।অধ্যাপক প্রণব কুমার চৌধুরী সাবেক বিভাগীয় প্রধান, শিশুস্বাস্থ্য বিভাগ, চট্টগ্রাম মেডিকেল কলেজ হাসপাতালবায়ুদূষণের কারণে শিশুরা শ্বাসতন্ত্র ও ফুসফুসের নানা সমস্যার সম্মুখীন হয়ছবি: পেক্সেলসহাঁপানি: বাতাসে থাকা নানা রকম উদ্দীপক, যেমন সিগারেটের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/lifestyle/health/o7bhf770l3",
+          "author": "অধ্যাপক প্রণব কুমার চৌধুরী",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fw7l4nmwj%2Fpexels-cottonbro-6202735.jpg?rect=0%2C145%2C3871%2C2032&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:০২"
+        },
+        {
+          "headline": "টঙ্গীর আলোচিত মাজার বস্তি ভেঙে থানার জন্য ভবন নির্মাণের সিদ্ধান্ত",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাটঙ্গীর মাজার বস্তি। ২৭ নভেম্বর ২০২৬ফাইল ছবি: প্রথম আলোগাজীপুরের টঙ্গীর আলোচিত মাজার বস্তি ভেঙে টঙ্গী পশ্চিম থানার জন্য স্থায়ী ভবন নির্মাণের সিদ্ধান্ত নেওয়া হয়েছে। ইতিমধ্যে রাজধানী উন্নয়ন কর্তৃপক্ষ (রাজউক) থেকে ৪৭ শতাংশ জমিও বরাদ্দ দেওয়া হয়েছে। গাজীপুর মহানগর পুলিশ (জিএমপি) কমিশনার আশিক সাঈদ আজ রোববার দুপুরে বিষয়টি নিশ্চিত করেছেন। তিনি প্রথম আলোকে বলেন, মাজার বস্তি ভেঙে থানা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/5ce9jqva6t",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Fcegg1tf2%2FCapture.PNG?rect=0%2C80%2C881%2C463&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:০২"
+        },
+        {
+          "headline": "‘শীতে কষ্ট হচ্ছিল, কম্বল পেয়ে খুব উপকার হলো’",
+          "excerpt": "প্রথম আলো ট্রাস্টের শীতবস্ত্র বিতরণ ‘শীতে কষ্ট হচ্ছিল, কম্বল পেয়ে খুব উপকার হলো’প্রতিনিধি চুয়াডাঙ্গাপ্রথম আলো ট্রাস্টের উদ্যোগে অসহায় ও দরিদ্র মানুষের মধ্যে শীতের কম্বল বিতরণ। রোববার বিকেলে চুয়াডাঙ্গা পৌর এলাকার রাহেলা খাতুন গার্লস একাডেমি প্রাঙ্গণেছবি: প্রথম আলোচুয়াডাঙ্গার ওপর দিয়ে টানা চার দিন মৃদু শৈত্যপ্রবাহ বয়ে গেছে। এর ফলে হাড়কাঁপানো শীতে কষ্ট পাচ্ছিলেন অসহায় ও দরিদ্র মানুষ। তাঁদের কষ্ট…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/dc20qr9m2h",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fft38x163%2Fchuadanga.jpg?rect=0%2C520%2C4624%2C2428&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:৫২"
+        },
+        {
+          "headline": "রামদা হাতে সাবেক সংসদ সদস্যের মেয়ের ছড়িয়ে পড়া ভিডিও নিয়ে আলোচনা",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/zu3ejxsug4",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fs2ome4i6%2FWEB.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:৫২"
+        },
+        {
+          "headline": "অসুস্থ হেফাজত আমিরকে দেখতে এভারকেয়ারে গেলেন নাহিদ ইসলাম",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাহেফাজতে ইসলাম বাংলাদেশের আমির আল্লামা শাহ মুহিব্বুল্লাহ বাবুনগরীর শারীরিক অবস্থার খোঁজ নিচ্ছেন নাহিদ ইসলাম। এভারকেয়ার হাসপাতাল, ঢাকা। ২০ ডিসেম্বর ২০২৬ছবি: এনসিপির সৌজন্যেরাজধানীর এভারকেয়ার হাসপাতালে চিকিৎসাধীন হেফাজতে ইসলাম বাংলাদেশের আমির আল্লামা শাহ মুহিব্বুল্লাহ বাবুনগরীর শারীরিক অবস্থার খোঁজ নিয়েছেন জাতীয় সংসদের বিরোধীদলীয় চিফ হুইপ ও জাতীয় নাগরিক পার্টির (এনসিপি) আহ্বায়ক…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/politics/76om2hpo2t",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fumzqyfay%2FNahid-Babunagari.jpeg?rect=0%2C23%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:৪৯"
+        },
+        {
+          "headline": "জারাশ নগরী: নবীজির দুই বাণিজ্য সফরের খোঁজে",
+          "excerpt": "সিরাতের ভূমি ১৮ জারাশ নগরী: নবীজির দুই বাণিজ্য সফরের খোঁজেমুহাম্মদ তাজাম্মুল হক ছবি: এআই / প্রথম আলোখাদিজা (রা.) নবীজিকে জারাশের উদ্দেশে দুটি বাণিজ্যিক সফরে নিযুক্ত করেছিলেন।’ (মুস্তাদরাকে হাকিম, হাদিস: ৪৭৮১)আরবি একই বানানে প্রাচীন আরবে দুটি শহরের নাম প্রসিদ্ধ ছিল—একটি জুরাশ, অন্যটি জারাশ। জুরাশ ছিল দক্ষিণে ইয়েমেন অঞ্চলের পুরোনো নগরী, কোরাইশদের দক্ষিণমুখী বাণিজ্য কাফেলার অন্যতম পরিচিত গন্তব্য।…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/religion/islam/qrkz0p87dn",
+          "author": "মুহাম্মদ তাজাম্মুল হক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F64x3qoa6%2FGeminiGeneratedImage3d45e62bd9a0e82a.jpeg?rect=0%2C50%2C2688%2C1411&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:৪০"
+        },
+        {
+          "headline": "ঢাকায় ‘সম্মানজনক’ জীবনযাপনে মাসে খরচ ৭৭ হাজার টাকা, আয় কমলে আগে কমে খাবারের মান",
+          "excerpt": "গবেষণার তথ্য ঢাকায় ‘সম্মানজনক’ জীবনযাপনে মাসে খরচ ৭৭ হাজার টাকা, আয় কমলে আগে কমে খাবারের মানপ্রতিনিধি শাহজালাল বিশ্ববিদ্যালয়ইনফোগ্রাফিক্সকৃত্রিম বুদ্ধিমত্তার সহায়তায় তৈরিবাংলাদেশের আটটি বিভাগীয় শহরের মধ্যে সবচেয়ে ব্যয়বহুল শহর ঢাকা। এখানে একটি পরিবারকে ন্যূনতম সম্মানজনক জীবনযাপন করতে মাসে ৭৭ হাজার ২৯৫ টাকা খরচ করতে হয়। তবে সবচেয়ে কম খরচ করে সম্মানজনক জীবনযাপন সম্ভব ময়মনসিংহ শহরে। এখানে একটি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/c2ko1azus3",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fglwbek9f%2F%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0.png?rect=0%2C0%2C1536%2C806&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:৩১"
+        },
+        {
+          "headline": "ট্রাম্পের দিন শেষ, কে হবেন ডেমোক্র্যাটদের নতুন কান্ডারি",
+          "excerpt": "মতামত  ট্রাম্পের দিন শেষ, কে হবেন ডেমোক্র্যাটদের নতুন কান্ডারি লেখা: স্টিভ ব্লুমফিল্ডজর্জিয়ার সিনেটর জন অসফছবি: রয়টার্সএটি ডেমোক্র্যাটদের জন্য দারুণ সময় হওয়ার কথা ছিল। গত মাসে তাঁরা মধ্যবর্তী নির্বাচনে ভূমিধস জয় পেয়েছেন। দুই বছর পর হোয়াইট হাউস পুনরুদ্ধারে তাঁরাই ফেভারিট, আর ডোনাল্ড ট্রাম্প নিজের অনুমোদনের হার ধসিয়ে দেওয়ার নতুন নতুন উপায় খুঁজে চলেছেন।জেফরি এপস্টিন–সংক্রান্ত আরও নথি প্রকাশ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/column/t5dlvp4kjh",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fv8758209%2Fjonossof.jpg?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:৩০"
+        },
+        {
+          "headline": "৬০ বছর পর মিলল জন লে কারের অপ্রকাশিত গোয়েন্দা উপন্যাস",
+          "excerpt": "দ্য এন্ড অব দ্য লাইন নামের উপন্যাসটি লেখা হয়েছিল ১৯৬৮ সালের ৩ অক্টোবর। অক্সফোর্ড বিশ্ববিদ্যালয়ের বোডলিয়ান লাইব্রেরিতে সংরক্ষিত লেখকের ব্যক্তিগত নথিপত্র থেকে এটি খুঁজে পান গবেষক জোসেফ ওল্ডহ্যাম। তিনি জন লে কারের লেখা টেলিভিশন নাটকের রূপান্তর নিয়ে গবেষণা করছিলেন। সে সময় একই নামের একটি টেলিভিশন নাটক-সংক্রান্ত কাগজপত্রের স্তূপে হঠাৎ তাঁর চোখে পড়ে সম্পূর্ণ পাণ্ডুলিপিটি। নাটকটি ১৯৭০ সালে প্রচারিত…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/onnoalo/books/0598ha50oc",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F5rjgqa8s%2FWhatsApp-Image-2026-12-20-at-6.49.47-PM.jpeg?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:২৭"
+        },
+        {
+          "headline": "ব্যালে ফ্ল্যাটের পর জুতার ফ্যাশনে নতুন লড়াই: রানওয়েতে ওয়েজ, ক্রেতাদের পছন্দ কিটেন হিল",
+          "excerpt": "ফ্যাশনে জুতার প্রবণতা বদলায় পোশাকের মতোই। কখনো স্টিলেটো, কখনো স্নিকার, আবার কখনো ব্যালে ফ্ল্যাট হয়ে ওঠে স্টাইল সচেতনদের পছন্দের অনুষঙ্গ। গত কয়েক মৌসুম ধরে ব্যালে ফ্ল্যাটের জনপ্রিয়তা ছিল চোখে পড়ার মতো। কিন্তু এবার সেই পরিচিত সিলুয়েটের পাশে জায়গা করে নিচ্ছে নতুন দুই প্রতিদ্বন্দ্বী—ওয়েজ হিল ও কিটেন হিল। মজার বিষয় হলো, রানওয়ে আর ক্রেতাদের পছন্দ কিন্তু পুরোপুরি এক পথে হাঁটছে না।বিজ্ঞাপনরানওয়ের নতুন…",
+          "source": "Prothom Alo",
+          "link": "https://www.haal.fashion/fashion/trend/kmorec4dz0",
+          "author": "হাল ফ্যাশন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Ftq3ozhp1%2Fhill-2.jpg?overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2023-10%2Fdf4c7d13-96dc-4875-b8bf-5aac7b6aa475%2FHaalfashion_gpi_sample3.png&overlay_position=bottom&overlay_opacity=1&w=1200&h=627&auto=format%2Ccompress&ogImage=true&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:২৩"
+        },
+        {
+          "headline": "রাউজানের এমপি গিয়াস কাদেরের বাড়িতে গুলি চালান সন্ত্রাসী রায়হান: পুলিশ",
+          "excerpt": "নিজস্ব প্রতিবেদক চট্টগ্রামপুলিশের হাতে গ্রেপ্তার সন্ত্রাসী মো. রায়হান। আজ বিকেলে চট্টগ্রাম জেলা পুলিশ সুপার কার্যালয়েছবি: প্রথম আলোচট্টগ্রামের রাউজান আসনের বিএনপির সংসদ সদস্য (এমপি) গিয়াস উদ্দিন কাদের চৌধুরীর গ্রামের বাড়ি লক্ষ্য করে গুলি চালানোর ঘটনায় সন্ত্রাসী মো. রায়হান জড়িত বলে জানিয়েছে পুলিশ। তিনটি মোটরসাইকেলে করে সহযোগীদের নিয়ে এসে তিনি বাড়িটি লক্ষ্য করে গুলি চালান বলে পুলিশের দাবি।আজ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/hub8rt6z87",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fwuyop7ki%2FWhatsApp-Image-2026-12-20-at-7.06.51-PM.jpeg?rect=0%2C0%2C1262%2C663&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:১৬"
+        },
+        {
+          "headline": "ভালোবাসা আর মায়া থেকেই ২৫ বছর ধরে পতাকা বানাচ্ছেন কামাল",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/3iewdtc8mp",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-15%2Focdo8gcm%2FKBRH1458.JPG?rect=0%2C0%2C3871%2C2032&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:১৫"
+        },
+        {
+          "headline": "ভূমি অফিসের সামনে ককটেল বিস্ফোরণ হেলমেট পরা যুবকের, ছড়িয়ে পড়েছে ভিডিও",
+          "excerpt": "প্রতিনিধি রাউজান, চট্টগ্রামফটিকছড়ি উপজেলা পরিষদ ও ভূমি অফিসের সামনে ককটেল বিস্ফোরণ ঘটনো হয়ছবি: ভিডিও থেকেচট্টগ্রামের ফটিকছড়ি উপজেলা পরিষদের প্রবেশমুখ ও উপজেলা ভূমি অফিসের সামনে ককটেল বিস্ফোরণের ঘটনা ঘটেছে। এ ঘটনার একটি ভিডিও আজ রোববার সকালে সামাজিক যোগাযোগমাধ্যম ফেসবুকে ছড়িয়ে পড়েছে। তবে এ ভিডিও কবে ধারণ করা হয়েছে, তা নিশ্চিত করতে পারেনি পুলিশ।ছড়িয়ে পড়া ভিডিওটি ২৮ সেকেন্ডের। এতে দেখা যায়,…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/c873avwlj5",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F1dehguys%2FWhatsApp-Image-2026-12-20-at-7.05.28-PM.jpeg?rect=0%2C176%2C744%2C391&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:১৪"
+        },
+        {
+          "headline": "এসকেএস ফাউন্ডেশনে ২২৪ পদে চাকরি, সর্বোচ্চ বেতন ১ লাখ ৩৬ হাজার",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাফাইল ছবি: প্রথম আলোবেসরকারি উন্নয়নমূলক সংস্থা এসকেএস ফাউন্ডেশনে ৮ ক্যাটাগরির ২২৪টি পদে নিয়োগ বিজ্ঞপ্তি প্রকাশ করা হয়েছে। আবেদনের শেষ তারিখ ২৭ ডিসেম্বর ২০২৬।চাকরির বিবরণ১. পদের নাম: অ্যাসিস্ট্যান্ট ডিরেক্টর (ফিল্ড অপারেশন)-এমএফপদসংখ্যা: ১বেতন-ভাতাশিক্ষানবিশকালে ১,০০,০০০ টাকা। স্থায়ী হলে ১,৩৬,৩০০ টাকা।২. পদের নাম: অ্যাসিস্ট্যান্ট ডিরেক্টর (এমই)-এমএফপদসংখ্যা:…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/chakri/employment/d46c29ivs6",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2022-05%2F17142843-5a6a-411e-aa45-4ff905762a6e%2FUntitled_3.png?rect=0%2C0%2C461%2C242&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:১১"
+        },
+        {
+          "headline": "বিশ্ব গণিত প্রতিযোগিতায় বাংলাদেশের ২৮ পুরস্কার, স্বর্ণ ও রৌপ্য জিতেছে যারা",
+          "excerpt": "কেউ আগে নির্বাচিত হয়েও প্রতিযোগিতায় অংশ নিতে পারেনি, কেউ কঠিন প্রশ্নের ভয়ে পিছিয়ে যেতে চেয়েছিল, কেউ আবার ডেঙ্গুতে আক্রান্ত হয়ে প্রস্তুতির অনেকটা সময় হারিয়েছে। সব বাধা পেরিয়ে বিশ্বমঞ্চে বাংলাদেশের পতাকা হাতে দাঁড়িয়েছে তারা।তারেক হাসান সরকার ২–৭ ডিসেম্বর থাইল্যান্ডের রাজধানী ব্যাংককে অনুষ্ঠিত হয়েছে ১৭তম ওয়ার্ল্ড ম্যাথমেটিকস টিম চ্যাম্পিয়নশিপ (ডব্লিউএমটিসি)। ২৫টি দেশের প্রায় ৮০০ শিক্ষার্থী অংশ নেয়…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/lifestyle/3x4jxylotd",
+          "author": "তারেক হাসান সরকার",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-19%2Fq3oxiidl%2Ff002b9af-3bde-41a4-aeb7-7f53c9bf9eb3.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:০৮"
+        },
+        {
+          "headline": "গুপ্তচরবৃত্তি ও রাষ্ট্রবিরোধী ষড়যন্ত্রের অভিযোগে গ্রেপ্তার ঝুলন কান্তি ৫ দিনের রিমান্ডে",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকারিমান্ড আবেদনের ওপর শুনানি শেষে ঝুলন কান্তি রায়কে হাজতে নেওয়া হচ্ছে। মেট্রোপলিটন ম্যাজিস্ট্রেট আদালত, ঢাকা। ২০ ডিসেম্বর ২০২৬ছবি: সংগৃহীতবিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততা ও রাষ্ট্রবিরোধী ষড়যন্ত্রে জড়িত থাকার অভিযোগে রাজধানীর শাহবাগ থানায় সন্ত্রাসবিরোধী আইনের করা মামলায় ঝুলন কান্তি রায়কে (৫৫) পাঁচ দিনের রিমান্ডে পাঠানোর আদেশ দিয়েছেন আদালত। তিনি বাংলাদেশ হিন্দু বৌদ্ধ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/pvpfue4bk7",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fjcvuirwg%2FJhulan-Kanti-Remand.jpeg?rect=0%2C24%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:০৭"
+        },
+        {
+          "headline": "পর্দার আড়াল থেকে এবার কী নিয়ে হাজির হচ্ছেন তাসনিয়া ফারিণ?",
+          "excerpt": "মেরিল ক্যাফে লাইভ পর্দার আড়াল থেকে এবার কী নিয়ে হাজির হচ্ছেন তাসনিয়া ফারিণ?0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/cafelive/bobhu93zr9",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fb6n5h1oy%2FWEB.jpg?rect=0%2C57%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:০০"
+        },
+        {
+          "headline": "প্রথম আলো ও ডেইলি স্টারে হামলা ছিল উদারপন্থী চিন্তা ও মুক্তবুদ্ধির চর্চাকে স্তিমিত করার চেষ্টা: সেলিম জাহান",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাপ্রথম আলো কার্যালয়ে হামলা, ভাঙচুর, লুটপাট ও অগ্নিসংযোগের ঘটনার এক বছর পূর্তিতে আয়োজিত ‘আলো: ২’ শীর্ষক শিল্প-প্রদর্শনী দেখছেন অর্থনীতিবিদ ও গবেষক সেলিম জাহান। আজ রোববার রাজধানীর কারওয়ান বাজারেছবি: মীর হোসেনঅর্থনীতিবিদ ও গবেষক সেলিম জাহান বলেছেন, প্রথম আলো ও ডেইলি স্টারের ওপর হামলা শুধু সংবাদপত্রের ওপর আঘাত ছিল না, এটি ছিল মতপ্রকাশের স্বাধীনতার ওপরও আঘাত। এ হামলার মধ্য দিয়ে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/0g9hkqqzuc",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2F4gxjthi7%2FSelim-Jahan-Alo-01.jpeg?rect=0%2C113%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৬:৫৫"
+        },
+        {
+          "headline": "মাদারীপুরে থমথমে অবস্থা, মহাসড়কে যান চলাচল বন্ধ",
+          "excerpt": "বার্তাসংক্ষেপ  মাদারীপুরে থমথমে অবস্থা, মহাসড়কে যান চলাচল বন্ধ0পরবর্তী ভিডিওভিডিও থেকে আরও দেখুনমাদারীপুরবার্তা সংক্ষেপমহাসড়ক",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/gkmfocrx1n",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fj2k3nyyy%2FBS26.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৬:৫২"
+        },
+        {
+          "headline": "আমার শিক্ষকদেরকে আমি ভুলিনি",
+          "excerpt": "রাহিতুল ইসলাম সময়টা ছিল ৫ ডিসেম্বর শনিবার, বিকেল চারটা। শীতের রোদ তখন নরম হয়ে আসছে। যশোরের জয়তী সোসাইটির হলঘরের দরজায় দাঁড়িয়ে আমি অপেক্ষা করছিলাম, ঠিক যেভাবে একদিন ক্লাসরুমের দরজায় দাঁড়িয়ে অপেক্ষা করতাম, স্যার কখন আসবেন।তাঁরা এলেন একে একে। কারও চুলে সময়ের সাদা ছাপ, কারও চোখে ভারী চশমা, কারও পায়ে একটু ধীর লয়। কেউ এলেন শুধু এটুকু শুনে যে তাঁর এক দুষ্টু ছাত্র ডেকেছে। আবার কেউ আজও…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/education/campus/1l8qty2iwc",
+          "author": "রাহিতুল ইসলাম",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fgf0q03ts%2F3.jpeg?rect=0%2C144%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৬:৪৭"
+        },
+        {
+          "headline": "কেন চিত্রনায়িকা মাহিয়া মাহিকে আটক করল পুলিশ",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/entertainment/gzwt4tq7s0",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fcyvaqgrp%2FWEB.jpg?rect=0%2C8%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৬:৩৫"
+        },
+        {
+          "headline": "দুধ জ্বাল দিলে তার ওপর সর পড়ে কেন",
+          "excerpt": "আব্দুল কাইয়ুম সম্পাদক, বিজ্ঞানচিন্তাজ্বাল দিলে সরের অনুপাত বেড়ে যায় এবং দুধের সর হিসেবে দেখা দেয়ছবি: এআইয়ের সাহায্যে তৈরিদুধের মধ্যে থাকে পানি, ক্যালসিয়াম, ভিটামিন, ফ্যাট বা ননি প্রভৃতি। গরুর দুধে ননির অংশ চার শতাংশের কাছাকাছি। বড় অংশই পানি। দুধ জ্বাল দিলে এর পানির অংশ বাষ্পীভূত হয়ে ঘন হতে থাকে। ঘন হওয়ার অর্থ হলো দুধের মধ্যে ননি ও অন্যান্য উপাদানের তুলনামূলক অংশ বেড়ে যাওয়া। বেশ কিছুক্ষণ জ্বাল…",
+          "source": "Prothom Alo",
+          "link": "https://www.bigganchinta.com/cause/9iru75cge1",
+          "author": "আব্দুল কাইয়ুম",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fqomsbavp%2FWhatsApp-Image-2026-12-20-at-6.11.14-PM.jpg?rect=0%2C38%2C2048%2C1075&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-04%2F18d6c66d-0fdc-4405-936e-afd304acc074%2Fbigganchinta.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৬:১৪"
+        },
+        {
+          "headline": "মহাখালীর মাঠে অস্ত্র প্রশিক্ষণ দিয়ে পাঠানো হয় খুনের ‘মিশনে’",
+          "excerpt": "মুছাব্বির হত্যা মামলার অভিযোগপত্র মহাখালীর মাঠে অস্ত্র প্রশিক্ষণ দিয়ে পাঠানো হয় খুনের ‘মিশনে’ইমরান হোসেন ঢাকানিহত আজিজুর রহমান ওরফে মুছাব্বির স্বেচ্ছাসেবক দলের ঢাকা মহানগর উত্তর শাখার সাবেক সাধারণ সম্পাদকছবি: সংগৃহীতমহাখালীর ঘোড়ার মাঠে বসে জিন্নাতকে পিস্তল চালানো শিখিয়েছিলেন বিল্লাল (২৯)। এরপর ঢাকা মহানগর উত্তর স্বেচ্ছাসেবক দলের সাবেক সাধারণ সম্পাদক আজিজুর রহমান মুছাব্বিরকে হত্যার দায়িত্ব দেন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/crime/fu3tutzrjs",
+          "author": "ইমরান হোসেন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-01-08%2F2419amx4%2FAzizur-Shechasebok-01-1.jpg?rect=0%2C0%2C1298%2C681&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৬:১০"
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "England thump South Africa by 218 runs in first Test",
+          "excerpt": "England overcame stubborn resistance by South Africa and won the first Test by 218 runs on the fourth day at the Wanderers Stadium on Sunday.\n  \n\nSouth Africa were bowled out for 332, with Gus Atkinson and Ollie Robinson wrapping up the innings with the second new ball.Atkinson took four for 51 and Robinson claimed three for 69 as England went one up in the three-match series.The last five…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/england-thump-south-africa-218-runs-first-test-4365496",
+          "author": "AFP, Johannesburg",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/2026-12-20T111515Z_1335537943_UP1EMCK0Q23I8_RTRMADP_3_CRICKET-TEST-ZAF-ENG.JPG",
+          "time": "রাত ৮:৪৪"
+        },
+        {
+          "headline": "ফাইনালে ড্যাফোডিলের সঙ্গী ফারইস্ট",
+          "excerpt": "ইস্পাহানি–প্রথম আলো আন্তবিশ্ববিদ্যালয় ফুটবল ফাইনালে ড্যাফোডিলের সঙ্গী ফারইস্টক্রীড়া প্রতিবেদক ঢাকাইস্টার্ন ইউনিভার্সিটির বিপক্ষে ৩–১ গোলের দাপুটে জয়ে ফাইনাল নিশ্চিত করেছে ফারইস্টতানভীর আহাম্মেদঅপেক্ষা এখন ফাইনালের। ইস্পাহানি–প্রথম আলো আন্তবিশ্ববিদ্যালয় ফুটবলের চতুর্থ আসরের ফাইনালে মুখোমুখি হতে যাচ্ছে ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটি ও ফারইস্ট ইন্টারন্যাশনাল ইউনিভার্সিটি। যেটি অনুষ্ঠিত…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/football/vt2ffvtvi5",
+          "author": "ক্রীড়া প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fra1a1fna%2F1000824457.jpg?rect=0%2C0%2C2584%2C1357&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:৩৩"
+        },
+        {
+          "headline": "বার্নাব্যুতে ২০৩০ বিশ্বকাপ ফাইনাল না হলে ফিফার সঙ্গে থাকবে না রিয়াল মাদ্রিদ",
+          "excerpt": "খেলা ডেস্ক রিয়াল মাদ্রিদের মাঠ সান্তিয়াগো বার্নাব্যুরয়টার্স২০৩০ ফিফা বিশ্বকাপ ফাইনালের ভেন্যু নির্ধারণ নিয়ে জটিলতা বাড়ছে। ফিফার প্রাথমিক পরিকল্পনা অনুযায়ী, ফাইনাল আয়োজনের দৌড়ে আছে তিনটি স্টেডিয়াম। রিয়াল মাদ্রিদের সান্তিয়াগো বার্নাব্যু, বার্সেলোনার ক্যাম্প ন্যু এবং মরক্কোর হাসান সেকেন্ড স্টেডিয়াম। তবে স্প্যানিশ সংবাদমাধ্যম এএসের প্রতিবেদন অনুযায়ী, ফিফার কাছে নিজেদের অবস্থান পরিষ্কার করে দিয়েছে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/football/7zkakf9yc1",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-01-23%2F80s4jydo%2Frrr.jpg?rect=0%2C0%2C640%2C336&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৫৮"
+        },
+        {
+          "headline": "বিসিসিআইয়ের ব্যাংক অ্যাকাউন্ট থেকে ৪ লাখ ডলার চুরি, শেষ পর্যন্ত ফেরত দিল ব্যাংক",
+          "excerpt": "খেলা ডেস্ক ভারতের মুম্বাইয়ে বিসিসিআইয়ের অফিসএএফপিবিশ্বের সবচেয়ে ধনী ক্রিকেট বোর্ডের ব্যাংক অ্যাকাউন্টে সাইবার হামলা চালিয়েছে অপরাধীরা। ভারতের ক্রিকেট বোর্ডের (বিসিসিআই) অ্যাকাউন্ট থেকে প্রায় ৩ কোটি ৯২ লাখ রুপি (৪ লাখ ৩৬ হাজার ডলার) সরিয়ে নিয়েছিল তারা। তবে শেষ পর্যন্ত চুরি যাওয়া পুরো অর্থ ফেরত পেয়েছে বিসিসিআই। ভারতের ব্যাংক অব মহারাষ্ট্র সেই অর্থ ফিরিয়ে দিয়েছে বলে জানিয়েছে বোর্ড।ভারতের সংবাদ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/cricket/1mtz3fn9m4",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-05-06%2F1dd1ei6f%2FBCCI-744906a984fdb716910706049c7f1955.webp?rect=0%2C33%2C900%2C473&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:৫৪"
+        },
+        {
+          "headline": "রিশাদ কি ব্যাটিংটাই ভুলে গেলেন",
+          "excerpt": "খেলা ডেস্ক রিশাদ হোসেনফেসবুকটানা দুই ম্যাচেই সুযোগ ছিল। এবারের বিগ ব্যাশে হোবার্ট হারিকেনসের হয়ে খেলা দুই ম্যাচেই রিশাদ হোসেন নেমেছেন আট নম্বরে। দুদিনই আউট হয়েছেন শূন্য রানে। আউটের ধরন দেখেও রিশাদ–ভক্তরা উদ্বিগ্ন হতে পারেন। মনে প্রশ্ন জাগতে পারে, রিশাদ কি ব্যাটিংটাই ভুলে গেলেন!আজ পার্থ স্করসার্চের বিপক্ষে রিশাদ যখন নামেন, তখন ইনিংসের ১৪তম ওভার চলছে। ল্যান্স মরিসের পেসের সামনে প্রথম বলটা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/cricket/9ir3j3dnd9",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fnt4qay9y%2F93603856315203871633604546514619453297427654n.jpg?rect=0%2C0%2C1252%2C657&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৬:৪৫"
+        },
+        {
+          "headline": "England begin Fleming era with statement win in South Africa",
+          "excerpt": "First Test, The Wanderers (day four of five)England 372 (Duckett 94; Nortje 6-75) & 328-8 dec (Root 148*; Nortje 3-85)South Africa 150 (Baker 3-18) & 332 (Ackerman 124, Bavuma 81; Atkinson 4-51, Robinson 3-69)England won by 218 runs, lead three-match series 1-0ScorecardEngland dodged the Johannesburg weather and overcame the resistance of Temba Bavuma to complete a statement win in the first…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+          "author": "Stephan Shemilt",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
+          "time": "রাত ৮:৪২"
+        },
+        {
+          "headline": "The Soumya Sarkar enigma: Three years after his record 169 in Nelson",
+          "excerpt": "On this day | December 20\n\n  \n\n                  \n              Published : 20 December 2026\n            \n          \n          •\n                Updated : 20 December 2026, 22:49\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tStar Sports Desk \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: AFP \n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nOn December 20, 2023, Soumya Sarkar…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/the-soumya-sarkar-enigma-three-years-after-his-record-169-nelson-4365541",
+          "author": "Star Sports Desk",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/prothomalo-english_2023-12_dc40415b-3c63-4e7b-9740-a210f99796d1_Soumya_Sarkar.jpg",
+          "time": "রাত ১০:৪৭"
+        },
+        {
+          "headline": "Scratch golfer Drayton reaches third round on debut",
+          "excerpt": "Jack Drayton's decision to pursue a career in darts over golf continued to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.The 20-year-old, a part-time greenkeeper and scratch golfer from Lancashire, made it two wins from two at the Alexandra Palace with a 3-2 victory over the Swedish world number 40. The Fleetwood Golf Club employee…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+          "author": "Charlotte Coates",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+          "time": "রাত ১০:১৭"
+        },
+        {
+          "headline": "Manchester United's crisis runs deeper than the dugout",
+          "excerpt": "Published : 20 December 2026\n            \n          \n          •\n                Updated : 20 December 2026, 20:22\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tAhmed Abrar Jawad \n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Reuters \n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nMauricio Pochettino’s joining the Red Devils and saying that “something isn’t…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/manchester-uniteds-crisis-runs-deeper-the-dugout-4365471",
+          "author": "Ahmed Abrar Jawad",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/WhatsApp%20Image%202026-12-20%20at%208.17.17%20PM%20%284%29.jpeg",
+          "time": "রাত ৮:২২"
+        },
+        {
+          "headline": "China dominate as Bangladesh finish empty-handed",
+          "excerpt": "China dominated the Bangladesh International Badminton Challenge tournament, winning four of the five titles on offer as the hosts failed to win a single medal in the tournament that concluded at the Shaheed Tajuddin Ahmed Indoor Stadium in Dhaka on Sunday.\n  \n\nChinese shuttlers won the men's and women's singles as well as both doubles titles, while Russia's Rodion Alimov and Alina Davletova…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/more-sports/badminton/news/china-dominate-bangladesh-finish-empty-handed-4365481",
+          "author": "Star Sports Report",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/BBF.jpg",
+          "time": "রাত ৮:৩৪"
+        },
+        {
+          "headline": "Indian cricket team again refuses trophy from Mohsin Naqvi",
+          "excerpt": "An Indian national cricket team refused to receive a trophy from Pakistan's Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge the official.\n  \n\nThe Indian Under-19 women's team beat Sri Lanka by 65 runs, but the prize ceremony was cancelled after the winners objected to the role of Asian Cricket Council (ACC)…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/indian-cricket-team-again-refuses-trophy-mohsin-naqvi-4365451",
+          "author": "AFP, Lahore",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Mohsin%20Naqvi-India.jpg",
+          "time": "সন্ধ্যা ৭:৩৮"
+        },
+        {
+          "headline": "D3 Trophy T20: Full revised fixtures, venue and timings",
+          "excerpt": "The revised schedule for the Clear Men D3 Trophy T20 has been announced following Bangladesh Cricket Board's decision to shift the opening match away from Barishal due to \"unavoidable reasons.\"\n  \n\nUnder the new itinerary, the start of the tournament has been pushed back by a day to December 23, with all league-stage matches set to be staged at the Sher-e-Bangla National Cricket Stadium in…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/d3-trophy-t20-full-revised-fixtures-venue-and-timings-4365431",
+          "author": "Star Sports Desk",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/938056915_122115093981524852_5809426680569748717_n.jpg",
+          "time": "সন্ধ্যা ৭:১২"
+        },
+        {
+          "headline": "Injury-hit Australia 9-0 chasing 351 to beat New Zealand",
+          "excerpt": "Adelaide Test\n\n  \n\n                  \n              Published : 20 December 2026\n            \n          \n          •\n                Updated : 20 December 2026, 18:07\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tIt was a day of attrition for the hosts, who were hampered by injuries to wicketkeeper Alex Carey and strike bowler…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/injury-hit-australia-9-0-chasing-351-beat-new-zealand-4365391",
+          "author": "AFP, Adelaide",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Starc-Cary.JPG",
+          "time": "সন্ধ্যা ৬:০৭"
+        },
+        {
+          "headline": "Has Tribe created selection decision? SA-England player ratings",
+          "excerpt": "Emilio Gay: Took advantage of South Africa's poor bowling on day one to give England an advantage they did not relinquish. His 84 should have been a maiden Test ton. Will be disappointed with his shot to get out in the second innings. 7Ben Duckett: Like Gay, had the smarts to pick off the South African bowling on the first morning. Unlucky to drag on in the second innings. This was his 50th Test…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+          "author": "Stephan Shemilt",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/184a/live/53653d40-fc6b-11f1-b462-6bbda1ac84cb.jpg",
+          "time": "রাত ৯:০৪"
+        },
+        {
+          "headline": "Cacace overcomes spirited Ball to retain world title",
+          "excerpt": "Anthony Cacace overcomes a spirited Nick Ball to retain the WBA super-featherweight title at the O2 in Belfast.READ MORE: Cacace beats Ball in thriller to retain world title",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/boxing/videos/cry44yg2jdkwo?at_medium=RSS&at_campaign=rss",
+          "author": "",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/95dc/live/4ec78b80-fc66-11f1-857b-116d6e26972c.jpg",
+          "time": "বিকাল ৫:৪৫"
+        },
+        {
+          "headline": "'Disappointing and embarrassing' - what now for Bristol City?",
+          "excerpt": "Image source, Getty ImagesImage caption, Bristol City are in the Championship bottom three for the first time in 10 yearsBySophie HurcomBBC Sport EnglandIf the 5-0 defeat by Norwich City was meant to be Bristol City's rock bottom this season, five weeks on they have continued to slump further to newer lows. The 4-1 loss by Cardiff City on Saturday, their eighth defeat at home this season, means…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+          "author": "Sophie Hurcom",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg",
+          "time": "রাত ৮:৩৪"
+        }
+      ],
+      "International": [
+        {
+          "headline": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+          "excerpt": "Gus Atkinson takes ⁠4-51 as ⁠England claim a convincing 218-run win over South Africa ⁠on day four of ​the first Test.England overcame stubborn resistance from hosts South Africa and won the first Test by 218 runs on the fourth day at the Wanderers Stadium on Sunday.South Africa were bowled out for 332, with Gus Atkinson and Ollie Robinson wrapping up the innings with the second new…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+          "author": "By AFP",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2310828661-1797778022_5b96d6-1797778353.jpg?resize=1200%2C630&quality=80",
+          "time": "রাত ৯:৩৮"
+        },
+        {
+          "headline": "ইরানে গাড়ি বিস্ফোরণে বিশেষজ্ঞসহ দুজন নিহত, তেহরান বলছে গুপ্তহত্যা",
+          "excerpt": "আল–জাজিরা ইরানের রাজধানী তেহরানের সড়কে আঁকা যুক্তরাষ্ট্র ও ইসরায়েলের পতাকার ওপর দিয়ে মোটরসাইকেল চালিয়ে যাচ্ছেন এক ব্যক্তি। ১৯ ডিসেম্বর ২০২৬ছবি: রয়টার্সইরানের রাজধানী তেহরানের কাছে একটি গাড়িতে বিস্ফোরণে এক জ্যেষ্ঠ বিশেষজ্ঞ ও তাঁর গাড়িচালক নিহত হয়েছেন। যুক্তরাষ্ট্র ও ইসরায়েলের সঙ্গে ইরানের চলমান যুদ্ধের মধ্যে এ ঘটনাকে পরিকল্পিত গুপ্তহত্যা বলে উল্লেখ করেছে ইরানের সংবাদমাধ্যম। এদিকে ইরানের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/middle-east/0akiud1oe0",
+          "author": "আল–জাজিরা",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fzuujn1im%2FA-man-rides-.jpg?rect=0%2C55%2C770%2C404&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:৩৬"
+        },
+        {
+          "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+          "excerpt": "Romanian President Nicusor Dan has accused Russia of carrying out drone attacks on three commercial vessels in the Black Sea, amid a surge in attacks on merchant ships off the coasts of NATO member states.More than a dozen merchant ships were struck by drones off Romania and Bulgaria in October and November, raising concerns that Russia’s war in Ukraine is increasingly spilling into NATO…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+          "author": "Caolán Magee",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630",
+          "time": "রাত ১০:৪৬"
+        },
+        {
+          "headline": "গোপালগঞ্জ-মাদারীপুরে আটজন নিহতের তথ্য সরকারের, মহাসড়কে যোগাযোগ ব্যাহত",
+          "excerpt": "ছবির উৎস, BADAL SAHAছবির ক্যাপশান, কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মসূচি ঘিরে গোপালগঞ্জের বিভিন্ন সড়ক অবরোধ করে নেতাকর্মীরা Published ৪ ঘন্টা আগেপড়ার সময়: ৫ মিনিটবাংলাদেশের সরকার এখন গোপালগঞ্জ ও মাদারীপুরে শনিবারের সংঘর্ষ ও প্রাণহানির ঘটনায় আটজন নিহত হওয়ার তথ্য দিচ্ছে।  কিন্তু শেষ খবর পাওয়া পর্যন্ত প্রাণহানির ঘটনায় মামলা করা হয়নি বলে স্থানীয়ভাবে জানা যাচ্ছে।এদিকে, এত প্রাণহানির ঘটনা নিয়ে…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/cmx22n43pzq7o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/1439/live/66797860-fc61-11f1-83aa-1be806eb3ef7.jpg",
+          "time": "সন্ধ্যা ৬:১৭"
+        },
+        {
+          "headline": "Jordan executes nine convicted of ‘terrorist’ crimes",
+          "excerpt": "NewsFeedJordan has executed nine people convicted of terrorism-related crimes, including three men behind the deadly Karak church attack and a man convicted of killing a police officer. For grieving families, the executions brought some relief, but cannot bring back their loved ones.Published On 20 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797784692.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১০:৩৯"
+        },
+        {
+          "headline": "বন্ধের পথে পদ্মা ব্যাংক কিন্তু আমানতকারীরা টাকা কীভাবে পাবে",
+          "excerpt": "ছবির উৎস, Getty Imagesছবির ক্যাপশান, বাংলাদেশ ব্যাংক অন্যান্য ব্যাংকের নিয়ন্ত্রক হিসেবে কাজ করেPublished ২ ঘন্টা আগেপড়ার সময়: ৫ মিনিটআর্থিক অনিয়মের বিপর্যস্ত হয়ে পড়া বেসরকারি পদ্মা ব্যাংককে অবসায়নের প্রক্রিয়া শুরু করেছে কেন্দ্রীয় ব্যাংক। চূড়ান্তভাবে কার্যকর হলে এটিই হবে প্রথম কোনো বাণিজ্যিক ব্যাংকের অবসায়নের ঘটনা।\"ব্যাংকটি অবসায়নের সিদ্ধান্ত এখনো চূড়ান্ত হয়নি। তবে রেজুলেশন প্রক্রিয়ার আওতায় আনা…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/cwx22yne85y2o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/89b9/live/c43cb030-fc79-11f1-b462-6bbda1ac84cb.jpg",
+          "time": "রাত ৮:০৩"
+        },
+        {
+          "headline": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+          "excerpt": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.At least four Palestinians have been killed in Gaza as the new Israeli government continues the policies of its predecessor by regularly violating last year’s “ceasefire”.Israeli tanks advanced into the city of Deir el-Balah in Gaza on Sunday, entering the city’s southeast, where many displaced people are living…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27aea7-1797762727.jpg?resize=1920%2C1440",
+          "time": "রাত ১০:১৭"
+        },
+        {
+          "headline": "Fourth baby dies from severe cold in Gaza",
+          "excerpt": "NGOs warn Israel’s obstruction of humanitarian aid into Gaza puts children and families at risk.Another baby in Gaza has died from exposure to extreme cold, medical sources reported, bringing the total number of infants who have succumbed to severe winter temperatures since last month to four.The Gaza Health Ministry said in a statement on Sunday that “a baby girl died as a result of severe…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T075226Z_947804697_RC2IZOAYMVO4_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796218498.jpg?resize=1920%2C1440",
+          "time": "রাত ১০:০২"
+        },
+        {
+          "headline": "Hidden In Plain Sight | True Crime Reports",
+          "excerpt": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.A house fire in Connecticut leads firefighters to a stunning discovery: a severely malnourished 32-year-old man who says he has been hidden away by his father and stepmother for nearly two decades. How did he finally manage to escape?The illustrations in this video have been…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797779200.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৯:৫৮"
+        },
+        {
+          "headline": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+          "excerpt": "NewsFeedIsrael has allegedly provided anti-Hamas militias in Gaza with funds, intelligence, weapons and drones, an investigation by the Reuters news agency reveals. Reuters published a report backed by 70 interviews with civilians, analysts and commanders.Published On 20 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797782195.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৯:৫৭"
+        },
+        {
+          "headline": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+          "excerpt": "United States President Donald Trump has issued South Korea an ultimatum: reach a deal on trade and military costs or Washington will pull out thousands of US troops stationed in the country since the Korean War in the early 1950s.Since returning to power in January last year, Trump has demanded that South Korea shoulder more of the defence burden and narrow the trade deficit, which has exceeded…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+          "author": "Imran-Ullah Khan",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27fa56-1797782102.jpg?resize=1920%2C1440",
+          "time": "রাত ৯:৫৫"
+        },
+        {
+          "headline": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+          "excerpt": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.In one of its final acts under Republican control, the United States Senate confirmed more than 100 of President Donald Trump’s nominees but left several key diplomatic posts unfilled, sidelining Representative Wesley Hunt, Trump’s pick for ambassador to Saudi Arabia, while rejecting his choice for…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+          "author": "Kristen Talman",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27d99b-1797773723.jpg?resize=1920%2C1440",
+          "time": "রাত ৯:৪০"
+        },
+        {
+          "headline": "Cuba warns against US invasion: Will Trump topple its communist government?",
+          "excerpt": "Cuban President Miguel Diaz-Canel has warned that his country is ready should it be attacked, as the United States continues to ramp up its pressure campaign on the Caribbean island.The warning comes as President Donald Trump has alluded to something “very positive and dramatic” in store for Cuba amid reports of increased US military presence in the region.Recommended Stories list of 3 itemslist…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+          "author": "Christine Maguire",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440",
+          "time": "রাত ৯:২৯"
+        },
+        {
+          "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+          "excerpt": "The Bottom LineAnalyst Vali Nasr argues that Trump can’t sign a deal with Iran because it ‘would be politically costly to him at home.’United States President Donald Trump knows the Iran war is roiling the global economy but has no way out, argues Johns Hopkins University Professor Vali Nasr.Nasr tells host Steve Clemons that resuming all-out war would do “a lot of damage” but not achieve…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797779749.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৯:১৬"
+        },
+        {
+          "headline": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+          "excerpt": "NewsFeedMore than 100 people from Bangladesh and Myanmar, including ethnic Rohingya, have been found on an uninhabited island near Thailand’s tourist hotspot of Krabi. Authorities believe they were being held for ransom and have launched an investigation into human trafficking.Published On 20 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/clean-1797778967.jpg?resize=1920%2C1081&quality=80",
+          "time": "রাত ৯:০৩"
+        },
+        {
+          "headline": "Explosion near Tehran kills two in suspected assassination",
+          "excerpt": "Iran’s judiciary orders an inquiry into the blast that killed ‘senior expert’ and his driver.A vehicle has exploded near Iran’s capital, killing two people in what Iranian media have described as a targeted assassination amid the country’s ongoing war with the United States and Israel.The blast on Sunday in Safadasht, 65km (28 miles) west of Tehran, killed a “senior expert” with a…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters-2026-12-19T102126Z_616490111_RC2WAPAJECW4_RTRMADP_3_IRAN-CRISIS-1797777379.jpg?resize=1920%2C1440",
+          "time": "রাত ৮:৫৮"
+        },
+        {
+          "headline": "Nine Months of Lies",
+          "excerpt": "People & PowerWomen exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.On December 10, 2026, Georgia’s parliament voted to ban all surrogacy. But for years, it was one of only a handful of countries where commercial surrogacy was legal. Tbilisi has been a hub for a profitable and unregulated business built on the hopes of would-be parents and the financial desperation…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797778293.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৮:৫১"
+        },
+        {
+          "headline": "Fire kills furniture factory workers in India",
+          "excerpt": "NewsFeedVideo shows thick smoke and flames engulfing a furniture factory in India. According to local media, the fire broke out while workers were asleep inside the building, causing at least nine people to die from suffocation.Published On 20 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/india-factory-fire-horizontal-thumb-1797775384.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৮:০৪"
+        },
+        {
+          "headline": "US border security chief vows to ramp up ICE arrests next year",
+          "excerpt": "NewsFeedUS ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year. Speaking at the Turning Point USA’s ‘AmericaFest’ conference, he said federal agents would conduct more large-scale operations in sanctuary cities.Published On 20 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797773729.jpg?resize=1918%2C1080&quality=80",
+          "time": "সন্ধ্যা ৭:৩৫"
+        },
+        {
+          "headline": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+          "excerpt": "Anthony Albanese and his Labor government end the year bruised and on-the-nose with voters. One year ago, they held an election-winning lead, according to the Guardian Essential poll. But if votes were cast today, Albanese would be packing his bags to leave the Lodge.Albanese and Labor were tracking well in the last poll of 2025, taken shortly before the Bondi terror attack. Soon afterward,…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/17343a55d122207f2e704ceb3b70b6c624398811/651_0_6511_5209/master/6511.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=240298d4c14686499f1c17666c1ad19f",
+          "time": "রাত ৮:০০"
+        },
+        {
+          "headline": "Arsenal vs Manchester United LIVE: Premier League",
+          "excerpt": "Live Match, By Kevin Hand, Rohan Sharma and Manasi PathakPublished On 20 Dec 2026\nHolders and table toppers Arsenal entertain Manchester United in the English Premier League (EPL at Emirates Stadium in London, United Kingdom.\nThe Gunners, who ended their 22-year wait for an EPL title last season, are three points clear of second-placed Manchester City, who have played a game more.\n\n\n Advertisement",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+          "author": "Kevin Hand, Rohan Sharma, Manasi Pathak",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-01-25T170828Z_732421640_UP1EM1P1BM32C_RTRMADP_3_SOCCER-ENGLAND-ARS-MUN-1797717259_4d4681-1797755434.jpg?resize=1200%2C630&quality=80",
+          "time": "সন্ধ্যা ৭:২৪"
+        },
+        {
+          "headline": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+          "excerpt": "The United States has announced that it will initiate deportation proceedings against more than 4,400 Somali nationals who entered the country as refugees but have not yet acquired permanent residency.The move was announced on Friday by President Donald Trump’s administration, citing national security concerns. It followed repeated attacks on the Somali community by Trump, who has called its…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/2025-12-11T124539Z_1493693040_RC2NCIAVCH4B_RTRMADP_3_USA-SOMALIA-DIPLOMACY-1767167777.jpg?resize=1920%2C1440",
+          "time": "সন্ধ্যা ৭:১৩"
+        },
+        {
+          "headline": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "excerpt": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.Russian attacks on the southeastern Ukrainian city of Zaporizhzhia have killed four people and wounded 65, President Volodymyr Zelenskyy said.Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol, mobile communications…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "author": "By AFP and Reuters",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T085710Z_374581822_RC2MAPA9ZFQU_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-1797766949.jpg?resize=1920%2C1440",
+          "time": "সন্ধ্যা ৭:০৫"
+        },
+        {
+          "headline": "India cricket board says funds recovered after bank cyberattack",
+          "excerpt": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.India’s cricket board said it had recovered some 39.2 million rupees ($436,000) stolen from its bank account in a cyberattack, insisting its funds were secure and it had suffered no financial loss.The Board of Control for Cricket in India (BCCI) statement came after India’s Bank of Maharashtra on Saturday…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+          "author": "By AFP",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2015/02/4d54c8307aa04ed7b6462b530682e6c3_18.jpeg?resize=1200%2C675",
+          "time": "সন্ধ্যা ৭:০১"
+        },
+        {
+          "headline": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+          "excerpt": "As he toured towns along the Gaza fence on Friday, Israel’s new Prime Minister Gadi Eisenkot outlined his strategy days before his first meeting with United States President Donald Trump, in which he is expected to discuss a stalled peace plan for the territory.“I am committed to the demilitarisation of the Strip, to the previous government’s commitment, and I committed to Trump. We will not…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+          "author": "Mohammad Mansour",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af03e0795-1794129415.jpg?resize=1920%2C1440",
+          "time": "সন্ধ্যা ৬:৪৬"
+        },
+        {
+          "headline": "Drone attack in Sudan kills 13 civilians, rights group says",
+          "excerpt": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.A drone attack has killed 13 civilians, including four children, in the city of Nyala in Sudan’s South Darfur State, a rights group says.Emergency Lawyers, a Sudanese rights group, said on Sunday that a drone attacked a football pitch in a displacement camp on Saturday in the western…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE6ZU__v1__HighRes__SudanEthiopiaConflict-1797766162.jpg?resize=1920%2C1440",
+          "time": "সন্ধ্যা ৬:৩৩"
+        },
+        {
+          "headline": "Algerian goalkeeper praised for helping collapsed opponent",
+          "excerpt": "NewsFeedAlgerian goalkeeper Farid Chaal has been widely praised for helping a stricken opponent who collapsed on the pitch. Maniema Union’s Exaucia Moanda went down with a head injury during a CAF Confederation Cup game.Published On 20 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/defender-collapsed-horizontal-thumb-1797769662.jpg?resize=1920%2C1080&quality=80",
+          "time": "সন্ধ্যা ৬:৩১"
+        },
+        {
+          "headline": "How severe is Iran’s energy crisis as winter sets in?",
+          "excerpt": "In a sign of Iran’s worsening energy crisis, government working hours have been reduced, universities have switched to online classes and authorities have been forced to announce rationing of gas, as Tehran struggles to address its energy shortfall amid the nine-month United States-Israel war on it.Interior Ministry spokesperson Ali Zeinivand said Iran is facing an additional daily gas shortfall…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+          "author": "Caolán Magee",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b27a20cd10e-1797759500.jpg?resize=1920%2C1440",
+          "time": "সন্ধ্যা ৬:০৮"
+        },
+        {
+          "headline": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+          "excerpt": "One killed, 23 injured in shooting after Hezbollah protest that drew 75,000 supporters to central Beirut.Hezbollah supporters have gathered near government headquarters in central Beirut for a major rally, escalating a protest campaign against the Lebanese government in a growing power struggle.The Iran-aligned group rallied its supporters to reject the government’s decision to refer a case…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T130326Z_1549350119_RC2OBPAZ1V2U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797772048.jpg?resize=1920%2C1440",
+          "time": "বিকাল ৫:২২"
+        },
+        {
+          "headline": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+          "excerpt": "From 1h agoClosing summaryThanks for reading the blog, I’m going to draw it to a close now. The key things to know: \n Hezbollah has held its largest rally yet since Lebanese authorities accelerated efforts to disarm the Shi’ite Muslim group; about 200,000 supporters turned out in Beirut to support the armed group which, while weakened in its two wars with Israel since October 7, still retains…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "author": "Frances Mao",
+          "image": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1112e04762a8845f0f8c8a0b44bb932d",
+          "time": "রাত ৯:৫২"
+        },
+        {
+          "headline": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+          "excerpt": "Thousands of Jaguar owners are being stopped from fully charging their electric cars because of fears that the battery could catch fire.Owners of some types of Jaguar Land Rover’s top-selling I-Pace have been told they need a software update that will reduce the maximum charge of the battery to 90% of its capacity.In the UK about 17,700 I-Paces manufactured between 2019 and 2021 are affected.…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+          "author": "Gwyn Topham",
+          "image": "https://i.guim.co.uk/img/media/1c12e7f9f101279887c037b65652333940838d79/361_0_4731_3787/master/4731.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1288a1b802e4e249daf6d08f21d50d5e",
+          "time": "রাত ৯:৩৩"
+        },
+        {
+          "headline": "Romantic partners offer only modest boost to life satisfaction, study finds",
+          "excerpt": "Bridget Jones was wrong: single people have less reason than they think to envy those in relationships, according to a major piece of research.Having a romantic partner only offers a modest advantage in life satisfaction, and being in even an averagely “meh” relationship can leave people sadder than being single, according to a study of more than 77,000 adults aged 18 to 102.The news is…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
+          "author": "Amelia Hill",
+          "image": "https://i.guim.co.uk/img/media/47a8926dd911851304d36a789b398adbcf2fbb74/27_0_4648_3718/master/4648.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=28717386b492c920ff4ff86c548bc29b",
+          "time": "রাত ৮:০০"
+        },
+        {
+          "headline": "Trump says US report on election fraud and foreign interference submitted",
+          "excerpt": "Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner.“It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details.The post came after…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4db05ad5128016fcb1a69aed56a6fa97",
+          "time": "রাত ১০:১০"
+        },
+        {
+          "headline": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+          "excerpt": "In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports. These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense.In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers. Companies offer “bug bounty”…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=536dba1ae09b5641d33ee51e48424070",
+          "time": "রাত ৮:০০"
+        },
+        {
+          "headline": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments",
+          "excerpt": "A proposed federal ban on five lesser-known psychedelics could hamper efforts to develop new psychiatric treatments and investigate debilitating auditory disorders, scientists have warned.The Drug Enforcement Administration (DEA) in September moved to dump an obscure quintet of psychedelic drugs – 4-OH-DiPT, 5-MeO-AMT, 5-MeO-MiPT, 5-MeO-DET and DiPT – into Schedule I the Controlled Substances…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
+          "author": "Mattha Busby",
+          "image": "https://i.guim.co.uk/img/media/bd9ef530b243f64b45db89de0e0b49830d04a82b/489_0_4079_3264/master/4079.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fd3c537a43d82856c43d68c8975bf492",
+          "time": "সন্ধ্যা ৭:০০"
+        },
+        {
+          "headline": "প্রধানমন্ত্রীর দপ্তরে ঢুকে বিস্মিত আইজেনকট, নেতানিয়াহু এ কী করেছেন",
+          "excerpt": "তথ্যসূত্র: জেরুজালেম পোস্টইসরায়েলের প্রধানমন্ত্রী  গাদি আইজেনকটফাইল ছবি: রয়টার্সইসরায়েলের পার্লামেন্ট নেসেটে দেশটির প্রধানমন্ত্রীর জন্য দপ্তর রয়েছে। আলাদাভাবে প্রধানমন্ত্রীর কার্যালয়ও (পিএমও) রয়েছে। পূর্বসূরি প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহুর কাছ থেকে ক্ষমতা গ্রহণের পর প্রথমবারের মতো এই দুই দপ্তরে গিয়ে বিস্মিত হন নতুন প্রধানমন্ত্রী গাদি আইজেনকট ও তাঁর দলের সদস্যরা। আইজেনকট ও তাঁর দলের সদস্যরা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/middle-east/vwq4ahajkq",
+          "author": "তথ্যসূত্র:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-02%2Fgwa02keb%2Fisrael-1.png?rect=0%2C0%2C717%2C376&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সন্ধ্যা ৭:২৫"
+        }
+      ],
+      "Entertainment": [
+        {
+          "headline": "বিজিবি’তে দায়িত্ব পালন করা সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দিল সরকার",
+          "excerpt": "রোববার সারাদিন যা যা হলো:\n      শনিবারের সংঘর্ষ ও প্রাণহানির ঘটনার\nপরদিন রোববারও রাস্তায় নেমে বিক্ষোভ করছেন বাংলাদেশে কার্যক্রম নিষিদ্ধ থাকা আওয়ামী\nলীগের গোপালগঞ্জ ও মাদারীপুর জেলার নেতাকর্মীরা।\n    \n      গোপালগঞ্জ ও মাদারীপুরে আইনশৃঙ্খলা\nরক্ষাকারী বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ কর্মীদের সংঘর্ষের ঘটনায় পুলিশ\nআটজন নিহত হওয়ার তথ্য পেয়েছে বলে জানিয়েছেন বাংলাদেশের স্বরাষ্ট্রমন্ত্রী…",
+          "source": "BBC Bangla Entertainment",
+          "link": "https://www.bbc.co.uk/bengali/live/cv5y1yy5kk96t?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b4c4/live/1f589d20-fc8f-11f1-b462-6bbda1ac84cb.jpg",
+          "time": ""
+        },
+        {
+          "headline": "শাহরুখকে খোঁচা, বলিউডকে বিদ্রূপ—ফিল্মফেয়ার জিতে আলোচনায় আরিয়ান",
+          "excerpt": "বিনোদন ডেস্ক শাহরুখ খান ও আরিয়ান খানএএফপিশাহরুখ খানের ছেলে হিসেবে জন্ম থেকেই পরিচিতির আলোয় আরিয়ান খান। তবে বাবার পরিচয়ের বাইরে নিজের আলাদা অবস্থান তৈরি করাই ছিল তাঁর লক্ষ্য। অভিনয়ের পথে না হেঁটে পরিচালনায় নাম লিখিয়েছেন তিনি। নেটফ্লিক্সের সিরিজ ‘দ্য ব্যা***ডস অব বলিউড’ দিয়ে পরিচালক হিসেবে অভিষেকের পর এবার পেলেন ফিল্মফেয়ার পুরস্কার। আর পুরস্কার গ্রহণের মঞ্চে দাঁড়িয়ে এমন কিছু কথা বলেছেন, যা নিয়ে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/bollywood/vkxzrvb3b3",
+          "author": "বিনোদন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-09-19%2Fs4s71sjg%2FINDIA-ENTERTAINMENT-CINEMA-BOLLYWOOD-094219.JPG.JPG?rect=0%2C0%2C3871%2C2032&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৯:৪২"
+        },
+        {
+          "headline": "Four decades apart, two films share the title ‘Premik’",
+          "excerpt": "Published : 20 December 2026\n            \n          \n          •\n                Updated : 20 December 2026, 18:45\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tZahid Akbar\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tphotos: Collected\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nThe history of Dhallywood has an interesting coincidence. Two films bearing the same…",
+          "source": "The Daily Star Entertainment",
+          "link": "https://www.thedailystar.net/culture/entertainment/news/four-decades-apart-two-films-share-the-title-premik-4365421",
+          "author": "Zahid Akbar",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/ANIKA%20-%202026-12-20T183946.043.png",
+          "time": "সন্ধ্যা ৬:৪৫"
+        },
+        {
+          "headline": "Shakib Khan finally heads to India to begin shooting for ‘Rajjyo’",
+          "excerpt": "Dhallywood superstar Shakib Khan has travelled to India today to begin shooting for his upcoming film “Rajjyo”, which has been announced for release during the upcoming Eid-ul-Fitr. The film will be shot at various locations across the country.\n  \n\nDirected by Mehedi Hasan Hridoy, the film marks another collaboration between the filmmaker and Shakib Khan, following their previous venture…",
+          "source": "The Daily Star Entertainment",
+          "link": "https://www.thedailystar.net/culture/entertainment/news/shakib-khan-finally-heads-india-begin-shooting-rajjyo-4365401",
+          "author": "Arts & Entertainment Desk",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Shakib%20Khan.jpg",
+          "time": "সন্ধ্যা ৬:১৯"
+        }
+      ],
+      "Tech": [
+        {
+          "headline": "অ্যান্ড্রয়েড স্মার্টফোনের দাম আরও বাড়তে পারে",
+          "excerpt": "প্রযুক্তি ডেস্ক কোয়ালকমের পরবর্তী প্রজন্মের স্ন্যাপড্রাগন প্রসেসরের দাম বাড়তে পারে বলে আভাস পাওয়া গেছেফাইল ছবি: রয়টার্সর‍্যাম বা র‍্যান্ডম অ্যাকসেস মেমোরির অস্বাভাবিক মূল্যবৃদ্ধির কারণে বছরজুড়েই বিভিন্ন প্রতিষ্ঠানের তৈরি স্মার্টফোনের দামে ঊর্ধ্বগতি দেখা গেছে। ফলে ইচ্ছা থাকা সত্ত্বেও নতুন মডেলের স্মার্টফোন কেনা হয়ে ওঠেনি অনেকের। কেউ আবার অপেক্ষায় ছিলেন নতুন বছরে স্মার্টফোনের দাম কমার অপেক্ষায়।…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/technology/x2s2k7jsmb",
+          "author": "প্রযুক্তি ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fqjthdl9r%2FSmartphone.reuters.png?rect=0%2C30%2C636%2C334&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ৮:১৮"
+        },
+        {
+          "headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "excerpt": "El Niño typically influences global average temperature by approximately 0.1 C° to 0.2° C (0.2° F to 0.4° F).\nHowever, the El Niño of 2026–2027 is extraordinary—it’s likely to be the strongest on record. It provided an additional boost to global temperatures, contributing to November’s record-breaking warmth.\nIn addition, unusual atmospheric circulation patterns, particularly over northern…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+          "author": "The Conversation",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-2560x1440.jpg",
+          "time": "সন্ধ্যা ৬:০৫"
+        },
+        {
+          "headline": "Sonos’ original Ace headphones are a great buy at $120 off",
+          "excerpt": "Cameron Faulkner is an editor covering deals and gaming hardware. He joined in 2018, and after a two-year stint at Polygon, he rejoined The Verge in May 2025.The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+          "author": "Cameron Faulkner",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "রাত ৮:০০"
+        },
+        {
+          "headline": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+          "excerpt": "If you’ve got your heart set on an Apple iPhone, it’s worth shopping around for deals, promotions, or other enticements. Many folks don’t have the cash to buy outright from Apple, so I’ll walk you through the best AT&T iPhone deals here. If you’re not sure which model is right for you, read our iPhone buying guide first, then scan my best AT&T plans to see what might suit you best.Jump To:How It…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+          "author": "Simon Hill",
+          "image": "https://media.wired.com/photos/68cb83e86a7338e553645554/191:100/w_1280,c_limit/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
+          "time": "সন্ধ্যা ৬:৩০"
+        },
+        {
+          "headline": "Does your phone keep a history of who you've shared your location with?",
+          "excerpt": "iOS and Android don't log past recipients, but old chats still leave a trail\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                   …",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345446/does-phone-keep-sharing-location-history/",
+          "author": "Mariella Moon",
+          "image": "https://www.engadget.com/img/gallery/does-your-phone-keep-a-history-of-who-youve-shared-your-location-with/l-intro-1796816748.jpg",
+          "time": "রাত ১০:৩০"
+        },
+        {
+          "headline": "The US is supercharging car dependency",
+          "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers’ inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the holidays. See you on January 3rd, 2027.How it startedHours into his second term as…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+          "author": "Andrew Hawkins",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0%2C10.752607989199%2C100%2C78.494784021602&w=1200",
+          "time": "সন্ধ্যা ৭:০০"
+        },
+        {
+          "headline": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+          "excerpt": "Compact digital cameras and film cameras have been enjoying a recent uptick in popularity. It always surprises me when I see a twentysomething pull out what looks like an old-school Nikon Coolpix instead of a smartphone to snap a selfie.Chalk it up to a rejection of modern computational photography, which tries to make every image perfect—and now injects AI-generated pixels to do so. Also,…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+          "author": "Julian Chokkattu",
+          "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/191:100/w_1280,c_limit/DSC_0722.jpg",
+          "time": "সন্ধ্যা ৬:০০"
+        },
+        {
+          "headline": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
+          "excerpt": "Some Galaxy phones are struggling to work with Android's car companion…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
+          "author": "Antony Terence",
+          "image": "https://www.engadget.com/img/gallery/a-samsung-one-ui-9-issue-that-broke-android-auto-has-been-fixed/l-intro-1796982162.jpg",
+          "time": "রাত ১০:১৫"
+        },
+        {
+          "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "excerpt": "OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.In a casually worded X post, OpenAI scientist Dan Roberts said the…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "author": "Robert Hart",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "বিকাল ৫:৫৯"
+        },
+        {
+          "headline": "How portable power stations have changed from 2016 vs. 2026",
+          "excerpt": "Portable power stations have evolved since 2016, now offering wireless controls and…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2339681/portable-power-station-how-changed-2016-vs-2026/",
+          "author": "Jonny Evans",
+          "image": "https://www.engadget.com/img/gallery/how-portable-power-stations-have-changed-from-2016-vs-2026/l-intro-1796749502.jpg",
+          "time": "রাত ১০:০০"
+        },
+        {
+          "headline": "Which discs does the Xbox Series X support? Here's what you need to know",
+          "excerpt": "If your Xbox Series X has a disc drive, you can enjoy strong backward compatibility and a range of media…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345417/which-discs-xbox-series-x-support/",
+          "author": "Ben Stegner",
+          "image": "https://www.engadget.com/img/gallery/which-discs-does-the-xbox-series-x-support-heres-what-you-need-to-know/l-intro-1797024016.jpg",
+          "time": "রাত ৯:৪৫"
+        },
+        {
+          "headline": "How to clear your browser cache on Google Chrome and what happens when you do?",
+          "excerpt": "Try this if Chrome is feeling sluggish.\n            \n\n    \n                \n                \n                \n                Have you ever noticed that a website is typically much faster to load the fifth time you visit compared to the first? That's due to your browser's built-in cache. The cache in Google Chrome is quite good at its job, holding onto relevant data to speed up repeat visits to…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/",
+          "author": "Lawrence Bonk",
+          "image": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-on-google-chrome-and-what-happens-when-you-do/l-intro-1797025017.jpg",
+          "time": "রাত ৯:৩০"
+        },
+        {
+          "headline": "These Ring devices will stop getting security updates after 2027",
+          "excerpt": "Make sure you have a plan to replace your Ring devices once they stop working.\n            \n\n    \n                \n                \n                \n                Your Ring device comes with an expiration date, and it may be sooner than you think. Hundreds of millions of home security systems depend on the company's surveillance tech, but a little-known stipulation in the Amazon subsidiary's…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/",
+          "author": "Alec Hively",
+          "image": "https://www.engadget.com/img/gallery/these-ring-devices-will-stop-getting-security-updates-after-2027/l-intro-1797351795.jpg",
+          "time": "রাত ৯:১৫"
+        },
+        {
+          "headline": "What the little satellite icon means on your iPhone",
+          "excerpt": "This free, last-ditch lifeline for stranded hikers and drivers comes with limits. Don't expect to stream a single…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
+          "author": "Roger Fingas",
+          "image": "https://www.engadget.com/img/gallery/what-the-little-satellite-icon-means-on-your-iphone/l-intro-1796924348.jpg",
+          "time": "রাত ৯:১৫"
+        },
+        {
+          "headline": "Here's what the Parallel Port on older PCs was used for",
+          "excerpt": "They were used for more than just printers.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                   …",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/",
+          "author": "Charles Burgar",
+          "image": "https://www.engadget.com/img/gallery/heres-what-the-parallel-port-on-older-pcs-was-used-for/l-intro-1797012523.jpg",
+          "time": "রাত ৯:০০"
+        },
+        {
+          "headline": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
+          "excerpt": "Here's how to know if you're being recorded in an Uber.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                   …",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws/",
+          "author": "Husain Parvez",
+          "image": "https://www.engadget.com/img/gallery/are-uber-drivers-allowed-to-have-cameras-in-their-cars-and-can-they-legally-record-you/l-intro-1796980755.jpg",
+          "time": "রাত ৮:৪৫"
+        },
+        {
+          "headline": "How a Nest thermostat can help explain your energy bill",
+          "excerpt": "Heating and cooling can quietly drive up household costs. Google's smart device holds clues about what's behind each jump, plus ways to curb…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill/",
+          "author": "Maddie Fisher",
+          "image": "https://www.engadget.com/img/gallery/how-a-nest-thermostat-can-help-explain-your-energy-bill/l-intro-1796925632.jpg",
+          "time": "রাত ৮:৩০"
+        },
+        {
+          "headline": "Change these Outlook settings to make it more like Gmail",
+          "excerpt": "Thanks to the customization options available in Outlook, there are quite a few fun ways you can modify it to look closer to…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/",
+          "author": "Maddie Fisher",
+          "image": "https://www.engadget.com/img/gallery/change-these-outlook-settings-to-make-it-more-like-gmail/l-intro-1796754014.jpg",
+          "time": "রাত ৮:১৫"
+        },
+        {
+          "headline": "5 helpful MacBook Pro features you've probably never heard of",
+          "excerpt": "Power user behavior.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                   …",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345394/macbook-pro-helpful-features-probably-never-heard-of/",
+          "author": "Vincent Arogya",
+          "image": "https://www.engadget.com/img/gallery/5-helpful-macbook-pro-features-youve-probably-never-heard-of/l-intro-1796749820.jpg",
+          "time": "রাত ৮:০০"
+        },
+        {
+          "headline": "You can easily set your Apple TV to automatically update",
+          "excerpt": "If you want to keep your Apple TV with the times, automatic updates are the best way to do…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/",
+          "author": "Jack Peachey",
+          "image": "https://www.engadget.com/img/gallery/you-can-easily-set-your-apple-tv-to-automatically-update/l-intro-1796321550.jpg",
+          "time": "সন্ধ্যা ৭:৪৫"
+        },
+        {
+          "headline": "9 cool Googlebook tricks new owners should know",
+          "excerpt": "Here are the basics to get the most out of your Googlebook.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                    Sam Rutherford…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/",
+          "author": "Sam Rutherford",
+          "image": "https://www.engadget.com/img/gallery/9-cool-googlebook-tricks-new-owners-should-know/l-intro-1797018313.jpg",
+          "time": "সন্ধ্যা ৭:৩০"
+        },
+        {
+          "headline": "Why are long-lasting electronics rarely sold these days?",
+          "excerpt": "There are many factors at play, and not all of them are the fault of…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
+          "author": "Max Sheridan",
+          "image": "https://www.engadget.com/img/gallery/why-are-long-lasting-electronics-rarely-sold-these-days/l-intro-1796847024.jpg",
+          "time": "সন্ধ্যা ৭:১৫"
+        },
+        {
+          "headline": "What is the meaning of a blue dot next to an Android text message?",
+          "excerpt": "That colorful indicator in Google Messages signals a major upgrade over standard SMS…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
+          "author": "Jules Wang",
+          "image": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-a-blue-dot-next-to-an-android-text-message/l-intro-1796827204.jpg",
+          "time": "সন্ধ্যা ৭:১৫"
+        },
+        {
+          "headline": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
+          "excerpt": "Darling is the decade old open-source project for enabling unmodified macOS software to run on Linux. Over the years they have made some fair progress on macOS games/apps on Linux while recently they began leveraging AI in their efforts and that seems to have helped accelerate their efforts.\n\nThe Darling project published several blog posts this month looking at their latest progress on getting…",
+          "source": "Phoronix",
+          "link": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
+          "author": "Written by Michael Larabel in Apple on 20 December 2026 at 06:01 AM EST. 2 Comments",
+          "image": "",
+          "time": "বিকাল ৫:০১"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2026-12-20T11:41:08.739Z",
     "file": "runs/2026-12-20-1141.html",
     "counts": {
