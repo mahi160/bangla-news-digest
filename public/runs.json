@@ -1,5 +1,775 @@
 [
   {
+    "dt": "2026-12-25T04:46:59.794Z",
+    "file": "runs/2026-12-25-0446.html",
+    "counts": {
+      "Local": 34,
+      "International": 25,
+      "Entertainment": 6,
+      "Tech": 4,
+      "Sports": 14
+    },
+    "grouped": {
+      "Local": [
+        {
+          "headline": "উত্তরাঞ্চলের সঙ্গে রেল যোগাযোগ স্বাভাবিক",
+          "excerpt": "রেললাইন মেরামত করার পর গতকাল বৃহস্পতিবার রাতে নাটোর রেলস্টেশন থেকে ছেড়ে যায় চিলাহাটি এক্সপ্রেস ট্রেননাটোরে ট্রেন লাইনচ্যুত হওয়ার ২৪ ঘণ্টা পর উত্তরাঞ্চলের সঙ্গে সারা দেশের রেল যোগাযোগ আবার চালু হয়েছে। গতকাল বৃহস্পতিবার দিবাগত রাত তিনটার দিকে চিলাহাটি এক্সপ্রেস ট্রেন চলাচলের মধ্য দিয়ে ট্রেন চলাচল স্বাভাবিক হয়। এর আগে গত বুধবার দিবাগত রাত তিনটার দিকে ঢাকা থেকে ছেড়ে আসা দিনাজপুরগামী দ্রুতযান…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/uttraanycler-sngge-rel-yogaayog-sbaabhaabik",
+          "author": "শর্টস",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Ffe3nbcl7%2Fnatoredh060420261225natore_train_photo_25_12_26.jpg?rect=0%2C0%2C998%2C524&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:২৩"
+        },
+        {
+          "headline": "২৪ ঘণ্টা পর উত্তরাঞ্চলের সঙ্গে সারা দেশের রেল যোগাযোগ স্বাভাবিক",
+          "excerpt": "প্রতিনিধি নাটোররেললাইন মেরামত করার পর গতকাল বৃহস্পতিবার রাতে নাটোর রেলস্টেশন থেকে ছেড়ে যায় চিলাহাটি এক্সপ্রেস ট্রেনছবি : ভিডিও থেকে নেওয়ানাটোরে ট্রেন লাইনচ্যুত হওয়ার ২৪ ঘণ্টা পর উত্তরাঞ্চলের সঙ্গে সারা দেশের রেল যোগাযোগ আবার চালু হয়েছে। গতকাল বৃহস্পতিবার দিবাগত রাত তিনটার দিকে চিলাহাটি এক্সপ্রেস ট্রেন চলাচলের মধ্য দিয়ে ট্রেন চলাচল স্বাভাবিক হয়।এর আগে গত বুধবার দিবাগত রাত তিনটার দিকে ঢাকা থেকে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/msu450zfw0",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Fgku1se06%2Fnatoredh060420261225natore-train-photo-25.12.26.jpg?rect=0%2C0%2C998%2C524&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০১"
+        },
+        {
+          "headline": "রাজশাহীতে আমগাছের ছায়ায় কফি চাষ",
+          "excerpt": "শফিকুল ইসলাম রাজশাহীআমগাছের ছায়ায় কফি গাছের ফল দেখাচ্ছেন বাগানটির মালিক শফিকুল ইসলাম। সম্প্রতি রাজশাহীর তানোর উপজেলার মণ্ডুমালা পৌরসভা থেকে জোতগরিব গ্রামেছবি: প্রথম আলোরাজশাহীর তানোর উপজেলার মণ্ডুমালা পৌরসভা থেকে জোতগরিব গ্রামে ঢুকতেই চোখে পড়ে বিস্তৃত এক বাগান। এর ভেতরে আমগাছের ছায়ায় বেড়ে উঠেছে কফিগাছ। নভেম্বর মাসে কফির ফল সংগ্রহের মৌসুম শেষ হলেও তখনো কিছু গাছে থেকে গেছে। ঝুলে থাকা ফলের কোনোটি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/xe5lzwhl1h",
+          "author": "শফিকুল ইসলাম",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fxpiw3obk%2Frajshahidh109220261222img2026121212063901.jpg?rect=0%2C72%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:৩০"
+        },
+        {
+          "headline": "যশোর থেকে জুড়ীতে এসে গড়েছেন ফলের বাগান, মাসে আয় ৫০ হাজার টাকা",
+          "excerpt": "কল্যাণ প্রসুণ জুড়ী, মৌলভীবাজারছোট গাছেই ধরেছে পেয়ারা। গত মঙ্গলবার দুপুরে মৌলভীবাজারের জুড়ী উপজেলার জায়ফরনগর ইউনিয়নের চম্পকলতা এলাকায়ছবি: প্রথম আলোসড়কের এক পাশে টিলা, অন্য পাশে সমতল। চম্পকলতা সরকারি প্রাথমিক বিদ্যালয়ের কাছে ছোট ছোট গাছে ঝুলছে পেয়ারা। ফাঁকে ফাঁকে টমেটোর গাছে কাঁচা টমেটোও ধরেছে। পাশের মাচায় দুলছে ছোট-বড় লাউ। অথচ কয়েক বছর আগেও এ জমি খালি পড়ে ছিল। অনাবাদি সেই জমিতে সবুজ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/hpvdqpjhzi",
+          "author": "কল্যাণ প্রসুণ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fiqke8gxv%2FJuriFruit-1.jpg?rect=0%2C276%2C4080%2C2142&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:৩০"
+        },
+        {
+          "headline": "গঙ্গা চুক্তি নিয়ে আসিফ নজরুলের লেখা: পুরোনো বিরোধ, নতুন চিন্তা",
+          "excerpt": "একুশে বইমেলা শুরু হতে দুই সপ্তাহ বাকি। বইমেলাকে ঘিরে বই-লেখক-পাঠক-প্রকাশকদের নিয়ে বিশেষ আয়োজনের অংশ হিসেবে লেখাটি প্রকাশিত হলো।আসিফ নজরুল গ্রাফিকস: প্রথম আলোগঙ্গা নদী নিয়ে ভারতের সঙ্গে বাংলাদেশের বিরোধ বহু পুরোনো। ১৯৭৬ সালে আমি প্রথম এ বিষয়টি উপলব্ধি করি, যখন মাওলানা ভাসানী ভারতের ফারাক্কা ব্যারাজ একতরফাভাবে চালু রাখার বিরুদ্ধে বিশাল গণমিছিলের নেতৃত্ব দেন। অভিযোগ ছিল, এই ব্যারাজ বাংলাদেশে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/onnoalo/treatise/p8vqo0opxp",
+          "author": "আসিফ নজরুল",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2F0hxqeyit%2Fasif-nazrul.jpeg?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:১৫"
+        },
+        {
+          "headline": "সংরক্ষণ করা হচ্ছে ৫ দেশি গরুর জাত, দুধ দেবে দ্বিগুণ, মাংস বাড়বে ১ মণ",
+          "excerpt": "প্রদীপ সরকার ঢাকানর্থবেঙ্গল গ্রেছবি: প্রাণিসম্পদ অধিদপ্তরদেশি জাতের গরু মাংস ও দুধ কম দেয়। ফলে অনেকের মধ্যে এ জাতের গরু পালনে আগ্রহ কম। এ অবস্থায় দেশি জাতের গরু সংরক্ষণ এবং যাতে বেশি মাংস ও দুধ দেয়, সেই উদ্যোগ নিচ্ছে প্রাণিসম্পদ অধিদপ্তর। কারণ, দেশি জাতের গরু বৈরী আবহাওয়ায় টিকে থাকতে পারে। লালনপালনের খরচ কম। সংকর করার জন্যও বিশুদ্ধ দেশি গরুর প্রয়োজন।‘দেশীয় গরুর জাত সংরক্ষণ ও উন্নয়ন’ নামে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/8hpk3i5w3g",
+          "author": "প্রদীপ সরকার",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Flwayrg02%2F%E0%A6%A8%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%AC%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%B2-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87.jpg.jpeg?rect=0%2C0%2C520%2C273&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:১১"
+        },
+        {
+          "headline": "জনসমুদ্র থেকে রাষ্ট্র পরিচালনার দায়িত্বে\nতারেক রহমান",
+          "excerpt": "দেশে ফেরার এক বছর জনসমুদ্র থেকে রাষ্ট্র পরিচালনার দায়িত্বে\nতারেক রহমান ঢাকাদেশে ফেরার পর বিমানবন্দর থেকে লাল-সবুজ রঙের একটি বাসে করে গণসংবর্ধনাস্থলে যান তারেক রহমান। ২৫ ডিসেম্বর, ২০২৫ছবি: বিএনপির সৌজন্যেদীর্ঘ ১৭ বছর পর দেশে ফিরে বিমানবন্দরের শিশিরভেজা ঘাসে খালি পায়ে দাঁড়িয়েছিলেন তিনি। হাতে তুলে নিয়েছিলেন জন্মভূমির মাটি। সেদিনই বিকেলে জনসমুদ্রের সামনে দাঁড়িয়ে দেশের মানুষের জন্য তাঁর পরিকল্পনার…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/politics/jme7mcuawu",
+          "author": "সেলিম জাহিদ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fj77sdz9s%2FCapture.PNG?rect=0%2C69%2C994%2C522&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০৫"
+        },
+        {
+          "headline": "ড্রাগন ফল চাষে যে গ্রামের ভাগ্য বদলে গেল",
+          "excerpt": "আবুল কালাম মুহম্মদ আজাদ রাজশাহীবাগান থেকে পাকা ড্রাগন ফল সংগ্রহ করছেন এক চাষি। ২০ ডিসেম্বর দুপুরে রাজশাহীর গোদাগাড়ী উপজেলার মাটিকাটা ইউনিয়নের পিরিজপুর গ্রামেছবি: শহীদুল ইসলামরাজশাহী-চাঁপাইনবাবগঞ্জ সড়ক থেকে দক্ষিণে গোপালপুর গ্রামের ভেতর দিয়ে পিরিজপুরের দিকে এগোলে মনে হয়, ড্রাগন ফলের বাগানের ভেতর দিয়েই পথটি চলে গেছে। পিরিজপুরে ঢুকতেই চোখে পড়ে বাড়ির সামনে ড্রাগন ফলের সারি। আগে যেখানে মানুষ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/2qxw6czlg7",
+          "author": "আবুল কালাম মুহম্মদ আজাদ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fk16zt47b%2Frajshahi-Dragon-1.jpg?rect=0%2C352%2C1760%2C924&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "বড়দিনে পৃথিবী সাজে কত রঙে, দেখুন ১২টি ছবি",
+          "excerpt": "বড়দিনের সাজে কোনো শহর হয়ে ওঠে রূপকথার রাজ্য, কোনো শহর ভেসে যায় রঙিন আলোর বন্যায়। দেশ ও সংস্কৃতিভেদে বদলে যায় উৎসবের সাজসজ্জার ধরন। বিভিন্ন বছরের বাছাই করা ১২টি ছবিতে দেখে নেওয়া যাক সেই সৌন্দর্যজীবনযাপন ডেস্ক ১ / ১২আলোকিত তোরণে ফরাসি ভাষায় লেখা ‘স্ত্রাসবুর্গ, বড়দিনের রাজধানী’। বড়দিনের ঐতিহ্যবাহী বাজারের জন্য বিশেষ খ্যাতি আছে ফ্রান্সের এই শহরের। উৎসব উপলক্ষে রঙিন বাতি, তারকা আর নানা অনুষঙ্গে সেজে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/lifestyle/travel/gbuv82tkne",
+          "author": "জীবনযাপন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fvm664r09%2F3London-United-Kingdom-Regent-Street-Christmas-angel-lightsPexels.jpg?rect=0%2C491%2C6928%2C3637&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "সামনে আরও বড় সাইবার বিপর্যয়ের শঙ্কা, কত দিন চলতে পারে",
+          "excerpt": "সংকটে ক্রিপ্টোগ্রাফিঅনলাইনে কোনো অ্যাকাউন্টে লগইন করা থেকে শুরু করে মুদি দোকানের কেনাকাটার বিল পরিশোধ, এমনকি গাড়ির দরজা খোলা পর্যন্ত তোমার প্রায় সব কাজই নির্ভর করে নেপথ্যে থাকা একধরনের গাণিতিক পদ্ধতির ওপর। এর নাম ক্রিপ্টোগ্রাফি। ডিসেম্বরের শুরুতে এই নিরাপত্তাব্যবস্থায় ফাটল ধরছে বলে গুজব ছড়িয়ে পড়লে আতঙ্ক দেখা দেয়। দৈনন্দিন জীবন ব্যাহত হতে পারে যেভাবে২০২৪ সালের ১৯ জুলাইয়ের কথা মনে আছে? সেদিন…",
+          "source": "Prothom Alo",
+          "link": "https://www.kishoralo.com/feature/aqyru8fmp5",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2F0cr9c4mt%2Fransome.jpg?rect=0%2C14%2C750%2C394&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-06%2Fbe2d99ee-c039-4acf-a6fb-2356c69a08a6%2FKIA_OG_watermark_final.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "সকালেই পড়ুন আলোচিত ৫ খবর",
+          "excerpt": "শুভ সকাল। আজ ২৫ ডিসেম্বর, শুক্রবার। গতকাল বৃহস্পতিবার প্রথম আলোর অনেক আলোচিত সংবাদ হয়তো আপনার চোখ এড়িয়ে গেছে। তাই আজ দিনের শুরুতেই পড়তে পারেন দেশ-বিদেশের আলোচিত পাঁচ খবর ও বিশ্লেষণ।১ঢাকাসহ দেশের বিভিন্ন স্থানে ভূমিকম্প অনুভূতমানচিত্রে ভূমিকম্পটির উৎপত্তিস্থলছবি: ইউএসজিএস/প্রথম আলো গ্রাফিকসঢাকাসহ দেশের বিভিন্ন স্থানে ভূমিকম্প অনুভূত হয়েছে। বৃহস্পতিবার বেলা ১১টা ২৩ মিনিটের দিকে এই ভূমিকম্প অনুভূত…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/7iti0syqq5",
+          "author": "প্রথম আলো ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2023-11%2F96ef562e-2cfa-4151-b57a-ce77cdb446ff%2FWhatsApp_Image_2023_02_27_at_08_34_41.jpeg?rect=0%2C99%2C1423%2C747&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৪১"
+        },
+        {
+          "headline": "এক্সপ্রেসওয়ের পার্শ্বসড়কে গাড়ির ধাক্কায় মোটরসাইকেলের আরোহী নিহত",
+          "excerpt": "প্রতিনিধি মুন্সিগঞ্জমুন্সিগঞ্জের সিরাজদিখানে ঢাকা-মাওয়া এক্সপ্রেসওয়ের সার্ভিস লেনে মোটরসাইকেল দুর্ঘটনায় নিহত তরুণের মরদেহ উদ্ধার করছেন ফায়ার সার্ভিসের সদস্যরা। বৃহস্পতিবার রাতে উপজেলার নিমতলা এলাকায়ছবি: ফায়ার সার্ভিসের সৌজন্যেমুন্সিগঞ্জের সিরাজদিখানে ঢাকা-মাওয়া এক্সপ্রেসওয়ের সার্ভিস লেনে (পার্শ্বসড়ক) একটি গাড়ির ধাক্কায় মোটরসাইকেল থেকে ছিটকে পড়ে জাহেদ (১৮) নামের এক তরুণ নিহত হয়েছেন। এ ঘটনায়…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/gxpxww6zgx",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Fnox17ees%2Fmunshigonjdh071020261225img-20261225-wa0004.jpg?rect=0%2C93%2C869%2C456&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৪১"
+        },
+        {
+          "headline": "কারা কাটছে বেড়িবাঁধ, ভয়ে কারও নাম বলেন না কেউ",
+          "excerpt": "প্রতিনিধি বাগেরহাটপাইপ বসাতে বেড়িবাঁধ কাটা হচ্ছে। গত মঙ্গলবার বাগেরহাট সদর উপজেলার পঞ্চমালা এলাকায়ছবি: সংগৃহীতদুই দিন ধরে খননযন্ত্র (এক্সক্যাভেটর) দিয়ে কাটা হচ্ছিল বেড়িবাঁধ। গতকাল বৃহস্পতিবার দুপুরে উপজেলা প্রশাসন ও পানি উন্নয়ন বোর্ডের (পাউবো) লোকজন পুলিশ নিয়ে সেখানে যান। তবে তার আগেই বাঁধ থেকে খননযন্ত্র সরিয়ে ফেলা হয়। ঘটনাস্থলে জড়িত কাউকে পায়নি প্রশাসন।বাগেরহাট সদর উপজেলার ডেমা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/3yfxv72c3v",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Frca7wqmj%2Fbagerhatdh069420261224bagerhat-image-2026-12-24.jpg?rect=0%2C33%2C1248%2C655&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৩০"
+        },
+        {
+          "headline": "সামাজিক সুরক্ষা কর্মসূচি ঢেলে সাজাতে হবে",
+          "excerpt": "সহায়তার বাইরে দরিদ্র নারীরা সামাজিক সুরক্ষা কর্মসূচি ঢেলে সাজাতে হবেসম্পাদকীয় সম্পাদকীয়সামাজিক সুরক্ষা কর্মসূচি দারিদ্র্য বিমোচনে বড় অবদান রাখলেও উপকারভোগী বাছাইয়ের পদ্ধতি যে ত্রুটিপূর্ণ, তা নিয়ে অর্থনীতিবিদেরা দীর্ঘদিন ধরেই কথা বলে আসছিলেন। রাজনৈতিক হস্তক্ষেপ, নির্ধারিত কোটা, স্থানীয় অনিয়ম ও তথ্যের ঘাটতি—এসব কারণেই দরিদ্র ও ঝুঁকিপূর্ণ জনগোষ্ঠীর বড় অংশই সামাজিক সুরক্ষা কর্মসূচির বাইরে থেকে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/editorial/wnu7t689dh",
+          "author": "সম্পাদকীয়",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2020-10%2F1029114c-37fd-4c36-a816-595983984828%2Feditorial_5.png?rect=0%2C10%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:২৯"
+        },
+        {
+          "headline": "জয় হোক শান্তি ও মানবতার",
+          "excerpt": "সম্পাদকীয়আজ ২৫ ডিসেম্বর শুভ বড়দিন। খ্রিষ্টধর্মাবলম্বীদের সবচেয়ে বড় ধর্মীয় উৎসব। দুই হাজার বছর আগে ফিলিস্তিনের বেথলেহেমে জন্ম নিয়েছিলেন যিশুখ্রিষ্ট। তাঁর জীবন ও শিক্ষা মানবজাতিকে ভালোবাসা, ক্ষমা, ত্যাগ ও সহমর্মিতার পথ দেখিয়েছে। তাই বড়দিন শুধু একটি ধর্মীয় উৎসব নয়, মানবিক মূল্যবোধ ও শান্তির বার্তা ছড়িয়ে দেওয়ারও দিন।যিশু নিপীড়িত, দরিদ্র ও বঞ্চিত মানুষের পাশে দাঁড়িয়েছিলেন। ঘৃণার বদলে ভালোবাসা,…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/editorial/dt0jzdlw8q",
+          "author": "সম্পাদকীয়",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2020-10%2F1d63e6da-a8a2-4b30-a01c-0443c6229cd7%2Feditorial_3.png?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:২৬"
+        },
+        {
+          "headline": "রক্তকরবী: সৃষ্টির নেপথ্যে, সময়ের প্রেক্ষাপটে",
+          "excerpt": "শতবর্ষে রবীন্দ্রনাথের নাটক রক্তকরবী: সৃষ্টির নেপথ্যে, সময়ের প্রেক্ষাপটেরবীন্দ্রনাথের রক্তকরবী কেবল একটি নাটক নয় মানুষের স্বাধীনতা, প্রেম ও প্রতিবাদের এক অনন্য শিল্পভাষ্য। দীর্ঘ সৃজনপ্রক্রিয়া, নাম পরিবর্তন, ব্যক্তিগত স্মৃতি ও সময়ের নানা অভিজ্ঞতার মধ্য দিয়ে কীভাবে গড়ে উঠেছিল এই কালজয়ী নাটক? আর এক শতাব্দী পরও কেন যক্ষপুরীর অন্ধকার, নন্দিনীর সাহস ও রক্তকরবী ফুলের প্রতীকী আবেদন এত প্রাসঙ্গিক? নাটকটির…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/onnoalo/treatise/a5oxwnoxqo",
+          "author": "আবদুল্লাহ জাহিদ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fss4mzq2o%2Frabindrawnath.jpeg?rect=0%2C45%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১৫"
+        },
+        {
+          "headline": "হারিয়ে যাওয়ার গল্প",
+          "excerpt": "যে চক্ষু গহ্বরে আজ বয়সের ছাপ?সে কাজলরেখায় একটা বয়সে তুমি মাতাল হতে।বাঁ হাতের কবজি ধরে বাহানাদের জানাতে বিদায়।নরম কানে গুঁজে দিতে আমার লম্বা রেশমি চুল।তুমি জানতে আমি ভূতে ভয় পাই।তোমার পছন্দের পারফিউম মাখা রুমালটার কথা মনে আছে?যেটা আমার হাতে গুঁজে দিয়ে বলেছিলে‘ভয় পেয়ো না, আমি তো আছিই’!জানো?সেই রুমালটা আজও আছে, গন্ধটাও লেগে আছে।মনে আছে?সেবার বর্ষায় আমার সেকি ভেজার জেদ!অবশেষে তুমি হার মেনে নিলে।আমরা…",
+          "source": "Prothom Alo",
+          "link": "https://www.bondhushava.com/writings/3bzq3hrrjt",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fiq1d7iyk%2F0a295b25f569b748f245db9cfff5e9b08-1.jpg?rect=0%2C31%2C738%2C387&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-05%2Feb8b952a-4710-4bb3-a408-066b4bbbd9a8%2FFinal_Bondhushava_OG_watermark_01.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "মানুষের মাঝে ঈশ্বরের আগমন উৎসব",
+          "excerpt": "শুভ বড়দিন মানুষের মাঝে ঈশ্বরের আগমন উৎসবলেখা: শ্যামল সরকারছবি: পেক্সেলসপ্রতিবছর ডিসেম্বর এলেই আলো, তারা, কেক আর উপহারের সাজসজ্জায় ফিরে আসে বড়দিন। তবে এসব বাহ্যিক আয়োজনের ভেতরে যে দৃশ্যটি আসলে মূল হয়ে আছে, তা খুবই সাধারণ: এক দরিদ্র দম্পতি, একটি গোশালা, আর খড়ের বিছানায় শোয়ানো এক নবজাতক।খ্রিষ্টানদের বিশ্বাস, এই শিশুর মধ্য দিয়েই ঈশ্বর নিজে মানুষের ইতিহাসে প্রবেশ করেছিলেন। বড়দিনের সব আয়োজন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/religion/christian/jiwr5s21nm",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Foii5l3ob%2Fpexels-norbert-ueing-315693495-41623417.jpg?rect=0%2C496%2C7008%2C3679&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "পেট্রলবোমা–ককটেল বিস্ফোরণ, বাস–ট্রাকে আগুন, ট্রেন লাইনচ্যুত",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/jpn3q4l0vv",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fsryhbrkb%2FAUDIO-NEWS-THUMB-UP-MORNING.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "প্রতি বছর পৃথিবীতে কত উল্কাপিণ্ড আছড়ে পড়ে",
+          "excerpt": "প্রতি বছর মহাকাশ থেকে কোটি কোটি জ্বলন্ত পাথর পৃথিবীর দিকে ছুটে এলেও, শেষ পর্যন্ত মাটিতে ঠিক কতগুলো আছড়ে পড়ে? আর যে উল্কাবৃষ্টি দেখে আমরা মুগ্ধ হই, সেখান থেকে কেন একটি পাথরও মাটিতে পৌঁছাতে পারে না?লিটন রায় শিল্পীর কল্পনায় পৃথিবীতে উল্কাপিণ্ড আছড়ে পড়ার দৃশ্যছবি: এআইয়ের সাহায্যে তৈরিইদানিং বেশ উল্কাবৃষ্টি হচ্ছে। ডিসেম্বর মাসটাই অবশ্য উল্কাবৃষ্টি দেখার সেরা সময়। ৭ দিনের ব্যবধানে দুবার উল্কাবৃষ্টি…",
+          "source": "Prothom Alo",
+          "link": "https://www.bigganchinta.com/space/21w2t2x5rk",
+          "author": "লিটন রায়",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2F2b9i69d3%2FWhatsApp-Image-2026-12-24-at-8.34.06-PM.jpg?rect=0%2C38%2C2048%2C1075&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-04%2F18d6c66d-0fdc-4405-936e-afd304acc074%2Fbigganchinta.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "ম্যারাডোনার ‘হ্যান্ড অব গড’খ্যাত বলের দাম ৪২ কোটি টাকা, ২০২৬ সালের আলোচিত যত নিলাম",
+          "excerpt": "শফিকুল ইসলাম ঢাকা১৯৮৬ বিশ্বকাপের কোয়ার্টার ফাইনালে ইংল্যান্ডের বিপক্ষে করা ম্যারাডোনার সেই ‘হ্যান্ড অব গড’ গোলফাইল ছবিকিংবদন্তি ফুটবলার দিয়েগো ম্যারাডোনা যে ফুটবল দিয়ে আলোচিত ‘হ্যান্ড অব গড’ গোলটি করেছিলেন, সেই বল গত আগস্টে নিলামে বিক্রি হয়েছে ৩৩ লাখ ৫০ হাজার ডলারে। বাংলাদেশি মুদ্রায় এর দাম প্রায় ৪২ কোটি টাকা। শুধু ফুটবল নয়; একটি মাছের দাম ৩২ লাখ ডলার, একটি গিটারের দাম দেড় কোটি ডলার; আর একটি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/world-business/vpkyxg8pgp",
+          "author": "শফিকুল ইসলাম",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2F7uzn20bn%2Fmaradona.jpeg?rect=0%2C0%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "‘রক্ত-প্লাজমা সব দিয়েও বাঁচাতে পারলাম না, আমার পরির মতো মেয়েটাকে কেড়ে নিল ডেঙ্গু’",
+          "excerpt": "ইকবাল হোসেন মিরসরাই, চট্টগ্রামমিরসরাইয়ে ডেঙ্গুতে আক্রান্ত হয়ে মারা যাওয়া শিশু মুনতাইনা ইনুর পিয়াসাছবি: পরিবার থেকে পাওয়া‘রক্ত–প্লাজমা সব দিয়েও বাঁচাতে পারলাম না, আমার পরির মতো সুন্দর মেয়েটাকে কেড়ে নিল ডেঙ্গু । আমারও তো ডেঙ্গু হয়েছিল। আল্লাহ, তুমি ওকে রেখে আমাকে নিয়ে গেলে না কেন?’ মেয়ের চিকিৎসার কাগজপত্র হাতে নিয়ে আর মুঠোফোনে তার ছবি দেখতে দেখতে এভাবেই বিলাপ করছিলেন শারমিন ঝরনা। ডেঙ্গুতে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/gqv59645be",
+          "author": "ইকবাল হোসেন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fi3nhk96l%2FWhatsApp-Image-2026-12-25-at-12.06.41-AM.jpeg?rect=0%2C23%2C720%2C378&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "৫০ টাকার নিচে শুধু  মুলা পেঁপে আলু",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাশীতের ভরা মৌসুমে এখনো সবজির দাম বেশি। অধিকাংশ সবজির দাম ৮০ টাকার ওপরে। তবে বৃষ্টির প্রভাব কমে আসায় ফুলকপির দাম গত সপ্তাহের তুলনায় কিছুটা কমলেও রয়েছে উচ্চ স্তরেই। বাজারে ফুলকপির সরবরাহ বেড়েছে বলে জানিয়েছেন বিক্রেতারা। ৫০ টাকার নিচে মাত্র কয়েকটি সবজি পাওয়া যাচ্ছে।গতকাল বৃহস্পতিবার রাজধানীর মোহাম্মদপুরের চন্দ্রিমা কাঁচাবাজার ও টাউন হল বাজার এবং কারওয়ান বাজার ঘুরে দেখা যায়, ছোট…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/gogeq7luqv",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2F8o6hj5on%2FUntitled-2-Photoroom.png?rect=0%2C44%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৪৫"
+        },
+        {
+          "headline": "সমুদ্র, সভ্যতা ও উচ্চশিক্ষা: তুরস্কে বৃত্তির সুযোগ ও প্রস্তুতির সাতকাহন",
+          "excerpt": "লেখা: শারীফ অনির্বাণ, তুর্কিয়ে বুর্সলারি স্কলার, দোকুজ আইলুল ইউনিভার্সিটিফাইল ছবিইউরোপ ও এশিয়ার সংযোগস্থলে অবস্থিত তুরস্ক শুধু উচ্চশিক্ষার গন্তব্য নয়, ইতিহাস, সংস্কৃতি, স্থাপত্য ও বহুজাতিক অভিজ্ঞতার এক উন্মুক্ত পাঠশালা। দেশটির সরকারি ও বিশ্ববিদ্যালয়ভিত্তিক বিভিন্ন বৃত্তির সুযোগ কাজে লাগিয়ে বাংলাদেশের শিক্ষার্থীরাও গড়ে তুলতে পারেন আন্তর্জাতিক শিক্ষাজীবন।সারা দিনের ক্লান্তি শেষে বিশ্ববিদ্যালয় থেকে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/education/scholarship/gbexfteg1f",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-05-25%2F5of1vm8b%2F34.png?rect=57%2C0%2C768%2C403&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৪৩"
+        },
+        {
+          "headline": "বাংলাদেশ ব্যাংক নেবে ১৫০ এডি, আবেদনের সময় বাড়ল",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাসঠিকভাবে নিয়মিত পড়াশোনা করলে বাংলাদেশ ব্যাংকে ক্যারিয়ার গড়া সম্ভবছবি: প্রথম আলোবাংলাদেশ ব্যাংকে সহকারী পরিচালক পদে নিয়োগের আবেদনের সময়সীমা বাড়ানো হয়েছে। নতুন সিদ্ধান্ত অনুযায়ী, এ পদে আবেদন করা যাবে আগামী বছরের ১১ জানুয়ারি ২০২৭ পর্যন্ত। একই সঙ্গে আবেদনের ফি জমা ও পেমেন্ট ভেরিফিকেশনের সময়ও বাড়ানো হয়েছে। আজ বৃহস্পতিবার (২৪ ডিসেম্বর ২০২৬) বাংলাদেশ ব্যাংকের ওয়েবসাইটে প্রকাশিত এক…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/chakri/jjvdmam2hj",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2023-09%2F2be39d8a-af50-4d5e-8e83-243f1b205b80%2FLead_Photo.jpeg?rect=0%2C72%2C1000%2C525&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৪২"
+        },
+        {
+          "headline": "যে শহরতলিতে ডিসেম্বর শুরু হয় মে মাসে",
+          "excerpt": "লেখা: মেহনাজ আলতাফজেফরি ম্যাথিউজের নকশায় ১৯৮০ সালে বড়দিন উপলক্ষে গ্রেট ব্রিটেন থেকে প্রকাশিত ডাকটিকিট অবলম্বনেগ্রাফিকস: প্রথম আলোক্রিসমাসের ডেকোরেশনের সঙ্গে আমার সম্পর্কের অবনতি ঘটেছে বছর তিনেক আগে। একটা ক্রিসমাস ট্রিকে কেন্দ্র করে।তখন জানুয়ারি মাস। যে টেবিলটায় বসে লাঞ্চ করি, তার এক কোনায় তখনো ক্রিসমাস ট্রি সাজানো। জানুয়ারির তীব্র শীত আর অন্ধকারের মধ্যে গাছটা খানিকটা উষ্ণতা ছড়াচ্ছে।সেদিন লাঞ্চ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/onnoalo/prose/cvwr20hubp",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Famzun146%2FWhatsApp-Image-2026-12-24-at-8.06.58-PM.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:১৫"
+        },
+        {
+          "headline": "মোদির ভারতে খ্রিষ্টানরা কেন ভয়াবহ সময় পার করছে",
+          "excerpt": "মতামত মোদির ভারতে খ্রিষ্টানরা কেন ভয়াবহ সময় পার করছেলেখা: ম্যাথিউ জনকলকাতার সেন্ট থেরেসা গির্জায় প্রার্থনা করছেন এক খ্রিষ্টান নারীছবি: এএনআই১৯৩০-এর দশকে লেখা দ্য কেস ফর ইন্ডিয়া বইয়ে প্রখ্যাত দার্শনিক ও ঐতিহাসিক উইল ডুরান্ট ব্রিটিশ ঔপনিবেশিক শাসনকে অভিযুক্ত করে একে ‘একটি মহাদেশের ধর্ষণ’ বলে নিন্দা জানিয়েছিলেন। তিনি অভিযোগ করেন যে ব্রিটিশরা ইতিহাসের সবচেয়ে বড় লুটপাট চালিয়েছে। একটি সমৃদ্ধ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/column/cm0178c92z",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-09-23%2Fg6ngh6qd%2FSt-Theresa-church.jpg?rect=0%2C0%2C5195%2C2727&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "সীমান্তের বেড়িবাঁধে খেজুরগাছের সারি, রস সংগ্রহে ব্যস্ত গাছিরা",
+          "excerpt": "ইমতিয়াজ উদ্দীন সাতক্ষীরাখেজুরগাছের মাথার ছাল চেঁছে পরিষ্কার করছেন গাছি মোহাম্মদ আনার আলী ঢালী। গত মঙ্গলবার বিকেলে সাতক্ষীরার ভোমরা স্থলবন্দরসংলগ্ন বেড়িবাঁধ এলাকার নতুন গ্রামেছবি: প্রথম আলোসারি সারি খেজুরগাছের মাঝখান দিয়ে চলে গেছে মেঠো পথ। পথের পাশে স্তূপাকারে রাখা মাটির হাঁড়ি। কোথাও হাঁড়িগুলো উপুড় করে শুকাতে দেওয়া, কোথাও গাছের গোড়ায় পড়ে আছে ছেঁটে ফেলা পাতা ও ডালপালা। কয়েকটি গাছের মাথায়…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/y2u66z9dtw",
+          "author": "ইমতিয়াজ উদ্দীন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2F95r3gv12%2FSatkhiraDate-1.jpg?rect=0%2C0%2C2264%2C1189&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "স্মৃতি বারবার ফেরায় স্কুলের সেই সুন্দর দিনগুলোতে",
+          "excerpt": "গবর্নমেন্ট ল্যাবরেটরি হাইস্কুলের পুনর্মিলনী স্মৃতি বারবার ফেরায় স্কুলের সেই সুন্দর দিনগুলোতেলেখা: মোহাম্মদ আজিজুল হকমানুষের জীবনে স্কুলজীবন সম্ভবত সবচেয়ে গুরুত্বপূর্ণ ও প্রভাব বিস্তারকারী সময়গুলোর মধ্যে অন্যতম। জীবনের এই সময়েই আমরা শিক্ষার্থী হিসেবে প্রথম কর্মজীবন শুরু করি এবং একটি সুশৃঙ্খল, পরিকল্পিত, মূল্যায়নভিত্তিক, সহায়তাপূর্ণ ও তত্ত্বাবধানমূলক শিক্ষাযাত্রায় নিজেদের সম্পৃক্ত করি। স্কুল…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/education/campus/rybq0m5y83",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fqj1m51q3%2FGovernment-Labratory-highschool.jpg?rect=136%2C0%2C872%2C458&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "বড়দিনের শুরু যেভাবে, সান্তাক্লজের গল্প আর বিচিত্র উদ্‌যাপন",
+          "excerpt": "0পরবর্তী ভিডিওভিডিও থেকে আরও দেখুন",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/international/cpjkws9qmk",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fchn3nupj%2FWEB2.jpg?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "শীতকালে শিশুকে সুস্থ রাখতে যেসব বিষয় মনে রাখবেন",
+          "excerpt": "শীতকালে শিশুকে সুস্থ রাখতে প্রয়োজন বিশেষ যত্নের। সেই যত্ন কীভাবে নিবেন সেটা জানাচ্ছেন গ্রিন লাইফ মেডিকেল কলেজের শিশুরোগ বিভাগের সহকারী অধ্যাপক ডা. ফাতেমা তুজ জোহরাজীবনযাপন ডেস্ক শীতে বাইরে বের হলে অবশ্যই শিশুকে গরম কাপড় পরিয়ে নিনছবি: অগ্নিলা আহমেদশিশুকে একসঙ্গে অনেক ভারী কাপড় পরানো উচিত নয়। এতে ঘেমে গিয়ে উল্টো ঠান্ডা লাগতে পারে। বরং একটির ওপর আরেকটি—এভাবে স্তরে স্তরে পোশাক পরানো ভালো।সরাসরি উলের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/lifestyle/health/zex1uyot69",
+          "author": "জীবনযাপন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2024-02%2Fb8118383-e7fa-4b2a-8eab-6c7fbe167be1%2F19909d58-81df-4a4d-a835-602a89587a7d.jpg?rect=0%2C0%2C3871%2C2032&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "আজ শুভ বড়দিন",
+          "excerpt": "খ্রিষ্টধর্মাবলম্বীদের প্রধান ধর্মীয় উৎসব আজ শুক্রবার। ‘বড়দিন’ নামেই এ উৎসবের দিনটি বাংলাদেশে পরিচিত। সারা বিশ্বের খ্রিষ্টধর্মাবলম্বীরা ২৫ ডিসেম্বর যিশুখ্রিষ্টের জন্মদিন হিসেবে ‘ক্রিসমাস ডে’র উৎসব উদ্‌যাপন করে থাকেন।বাংলাদেশেও খ্রিষ্টান সম্প্রদায়ের মানুষ তাঁদের ধর্মীয় বিধান অনুসারে প্রার্থনা ও আনন্দঘন আয়োজনের মধ্য দিয়ে দিনটি উদ্‌যাপন করবেন। সাধারণত এই দিনে বাড়িতে বাড়িতে যিশুখ্রিষ্টের জন্মদিন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/mc9bpqtl53",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fq25tcj5y%2FCapture.PNG?rect=0%2C28%2C446%2C234&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:৪৩"
+        },
+        {
+          "headline": "গান শুনলে মন ভালো হয়, শরীরও কি ভালো থাকে?",
+          "excerpt": "দিনের শেষে যখন ক্লান্তিটা ঠিক শরীরে নয়, মনের ভেতরে জমে থাকে, তখন একটি চেনা গান যেন জানালার পর্দা সরিয়ে দেয়। বাইরে হয়তো তখনো একই যানজট, একই ব্যস্ততা। তবু কানে কয়েকটি সুর ভেসে এলেই চারপাশের শব্দগুলো একটু দূরে সরে যায়।গান মনকে শান্ত রাখে, শরীরকে রাকে সুস্থগানের সবচেয়ে বড় শক্তি হলো, এটি কোনো ব্যাখ্যা চায় না। যে কথাটা কাউকে গুছিয়ে বলা যায় না, অনেক সময় তিন-চার মিনিটের একটি গান ঠিক সেই জায়গাটাতেই হাত…",
+          "source": "Prothom Alo",
+          "link": "https://www.haal.fashion/lifestyle/well-being/5e6jv4a96i",
+          "author": "হাল ফ্যাশন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Frgk9vj10%2FMusic-1.jpg?overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2023-10%2Fdf4c7d13-96dc-4875-b8bf-5aac7b6aa475%2FHaalfashion_gpi_sample3.png&overlay_position=bottom&overlay_opacity=1&w=1200&h=627&auto=format%2Ccompress&ogImage=true&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "ব্যাংকে তোমার টাকা কেউ সরিয়ে নিচ্ছে না তো?",
+          "excerpt": "কিআ প্রতিবেদক ধরো, তোমার ব্যাংক হিসাবে বেশ কিছু টাকা জমা আছে। সেই টাকা দিয়ে নতুন সাইকেল কিনবে, বন্ধুর জন্মদিনে উপহার দেবে কিংবা ভবিষ্যতের জন্য জমাবে। একদিন ব্যাংকের অ্যাপে ঢুকে দেখলে, সেটি কাজ করছে না। টাকা তুলতে গেলে সমস্যা হচ্ছে। ব্যাংকের অনলাইন সেবাও বন্ধ। তাহলে কি তোমার টাকা কেউ চুরি করে নিয়েছে?এমন পরিস্থিতি এখন আর কল্পনার বিষয় নয়। সম্প্রতি বাংলাদেশের বেশ কয়েকটি ব্যাংক সাইবার হামলার শিকার…",
+          "source": "Prothom Alo",
+          "link": "https://www.kishoralo.com/feature/kgq52if9x7",
+          "author": "কিআ প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fmzak9tmt%2F4172.jpg?rect=0%2C261%2C1900%2C998&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-06%2Fbe2d99ee-c039-4acf-a6fb-2356c69a08a6%2FKIA_OG_watermark_final.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        }
+      ],
+      "Entertainment": [
+        {
+          "headline": "শাহরুখের ‘কিং’কে ধুয়ে দিচ্ছেন সমালোচকেরা",
+          "excerpt": "বিনোদন ডেস্ক ‘কিং’ সিনেমায় শাহরুখ খান ও সুহানা খান। কোলাজশাহরুখ খানের নামের পাশে ‘কিং’ শব্দটি নতুন নয়। কয়েক দশক ধরে হিন্দি সিনেমায় রাজত্ব করছেন তিনি। রোমান্টিক নায়ক থেকে অ্যাকশন হিরো—নিজেকে বারবার নতুনভাবে উপস্থাপন করেছেন। তাই তাঁর নতুন ছবি ‘কিং’ ঘিরে প্রত্যাশাও ছিল আকাশচুম্বী। তার ওপর ছবিতে মেয়ে সুহানা খানের সঙ্গে প্রথমবার বড় পর্দায় জুটি বেঁধেছেন তিনি। ফলে এটি কেবল আরেকটি শাহরুখের অ্যাকশন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/bollywood/yr1s0m7y4r",
+          "author": "বিনোদন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Flclyk0hz%2F4b7aa79d-cadb-4919-9eda-727ede516cca.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:৩২"
+        },
+        {
+          "headline": "বাংলাদেশে ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত, বললেন রিজভী",
+          "excerpt": "বৃহস্পতিবার সারা দিন যা যা ঘটেছে:\n      বাংলাদেশ ও চীনের মধ্যে জে-টেন সি ই যুদ্ধবিমান কেনা সংক্রান্ত চুক্তি সই হয়েছে বলে জানিয়েছে আন্তঃবাহিনী জনসংযোগ পরিদপ্তর (আইএসপিআর)।\n    \n      বাংলাদেশের মুক্তিযুদ্ধের অন্যতম সংগঠক ও জাতীয় সমাজতান্ত্রিক দলের (জেএসডি) সভাপতি আ স ম আবদুর রব ৮১ বছর বয়সে মারা গেছেন।\n    \n      বরগুনা শহরে পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মী-সমর্থকদের দফায় দফায়…",
+          "source": "BBC Bangla Entertainment",
+          "link": "https://www.bbc.co.uk/bengali/live/cm5yyx59ndelt?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/90fc/live/2e69c020-ffb2-11f1-857b-116d6e26972c.jpg",
+          "time": ""
+        },
+        {
+          "headline": "গান, নাটক থেকে সিনেমা, ছুটির দিনে কী দেখবেন",
+          "excerpt": "বিনোদন ডেস্ক আগামীকাল ঢাকায় রয়েছে তরুণদের কাছে আলাচিত গানের জুটি শুভেন্দু ও নন্দিতার গানের অনুষ্ঠান। ছবি: ফেসবুক থেকেআজ ও আগামীকাল রাজধানীতে রয়েছে কনসার্ট, সংগীতানুষ্ঠান, নাটকসহ বেশ কিছু সাংস্কৃতিক আয়োজন।গান‘কাশবনের গান’শনিবার বিকেল ৪টা থেকে রাত ৯টা পর্যন্ত আসাদগেটের তানিন সেন্টারের আলাইয়ে হবে ‘কাশবনের গান’। সংগীত পরিবেশন করবেন লিসান, আচার, ঋতিকা, রিমঝিম, সৌমিক ও সাজিব।গজল ও ঠুমরির সন্ধ্যাবনানীর…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/3ywdzc5823",
+          "author": "বিনোদন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fpjet7415%2Fbba3b6ec-65ef-4913-b729-5ca122b88841.jpg?rect=0%2C0%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০৩"
+        },
+        {
+          "headline": "এবার গেমই দখল করবে পৃথিবী! ‘অ্যাভেঞ্জার্স’–ঝড়ের মধ্যে আসছে ‘জুমানজি’",
+          "excerpt": "বিনোদন প্রতিবেদক ঢাকা‘জুমানজি: ওপেন ওয়ার্ল্ড’–এর দৃশ্য। আইএমডিবিবছরের শেষ প্রান্তে এসে হলিউডে যেন উৎসব লেগেছে। একের পর এক প্রতীক্ষিত সিনেমা মুক্তি পাচ্ছে। গত সপ্তাহে মুক্তি পেয়েছে বহুল আলোচিত দুই সিনেমা ‘অ্যাভেঞ্জার্স: ডুমসডে’ ও ‘ডিউন: পার্ট থ্রি’। ছবি দুটিকে ঘিরে বিশ্বজুড়ে প্রেক্ষাগৃহে ফিরেছে দর্শকের ঢল। এর মধ্যে ‘অ্যাভেঞ্জার্স: ডুমসডে’ তো বক্স অফিসে রীতিমতো ঝড় তুলেছে। সেই ঝড়ের মধ্যেই বড়দিনে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/hollywood/4r1ihapfg8",
+          "author": "বিনোদন প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fyxlmx48q%2FMV5BNDU1NWZhODYtNTc3NC00YjFiLWE1ODUtOWU4NWM4NDkzZTQxXkEyXkFqcGc.V1FMjpgUX2160.jpg?rect=0%2C0%2C2160%2C1134&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৩০"
+        },
+        {
+          "headline": "২০২৬ সালে আলো ছড়ালেন যে ১০ তরুণ",
+          "excerpt": "কেউ অভিনয়, কেউ আবার গান দিয়ে আলোচনায় ছিলেন বছরজুড়ে। কারও কাজে ভিউ হয়েছে, কেউ আবার প্রশংসা পেয়েছেন সমালোচকদের। বছরজুড়ে আলো ছড়ানো বিনোদন অঙ্গনের সম্ভাবনাময় ১০ তরুণকে নিয়ে এ আয়োজন।বিনোদন প্রতিবেদক ঢাকাআলো ছড়ালেন যে ১০ তরুণ। কোলাজআরেফিন জিলানীঅভিনেতা আরেফিন জিলানীর জন্য ২০২৬ সাল ছিল নিজেকে নতুনভাবে পরিচয় করিয়ে দেওয়ার বছর। কমেডি, খল চরিত্র কিংবা রোমান্টিক চরিত্র—বিভিন্ন ধরনের অভিনয়ের মধ্য দিয়ে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/j81fftbv19",
+          "author": "বিনোদন প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fzd8wkd57%2F10842.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "Beyond Netflix: Make the most of Christmas in Dhaka",
+          "excerpt": "Published : 25 December 2026\n            \n          \n          •\n                Updated : 25 December 2026, 10:00\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tArts & Entertainment Desk\n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tVisual: Dowel Biswas. Photos: Collected \n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nThis Christmas, instead of binge-watching the Christmas special…",
+          "source": "The Daily Star Entertainment",
+          "link": "https://www.thedailystar.net/culture/tv-film/news/beyond-netflix-make-the-most-christmas-dhaka-4368691",
+          "author": "Arts & Entertainment Desk",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Christmas.png",
+          "time": "সকাল ১০:০০"
+        }
+      ],
+      "International": [
+        {
+          "headline": "মধ্যপ্রাচ্যে তেল-গ্যাস উৎপাদন কয়েক বছরের জন্য বন্ধ করে দেওয়ার হুঁশিয়ারি কেন দিলো ইরান?",
+          "excerpt": "ছবির উৎস, ReutersPublished ৫৭ মিনিট আগেপড়ার সময়: ৪ মিনিটইরানের বিরুদ্ধে পুনরায় সামরিক হামলা শুরু হলে ওই অঞ্চলে তেল ও গ্যাস উৎপাদন কয়েক বছরের জন্য ব্যাহত বা বন্ধ হয়ে যেতে পারে বলে সতর্ক করেছে ইরানের ইসলামিক রেভল্যুশনারি গার্ড কোর বা আইআরজিসি।এই ধরনের পদক্ষেপের ফলে মার্কিন যুক্তরাষ্ট্র এবং পশ্চিমা দেশগুলোর জন্য ব্যাপক অর্থনৈতিক পরিণতি ঘটবে বলেও উল্লেখ করা হয়েছে।যিশু খ্রিস্টের জন্মদিন, বড়দিন…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/c52ee70791xjo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/8c77/live/1cd8c900-0011-11f2-83aa-1be806eb3ef7.jpg",
+          "time": "সকাল ৯:৪৮"
+        },
+        {
+          "headline": "Christmas Eve flooding hits California’s Bay Area",
+          "excerpt": "NewsFeedExceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings.Published On 25 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798172618.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ১০:২৩"
+        },
+        {
+          "headline": "ক্ষমতাচ্যুত হয়ে শেখ হাসিনার ভারতে যাওয়া থেকে এখন পর্যন্ত যা যা ঘটেছে",
+          "excerpt": "ছবির উৎস, Bloomberg via Getty ImagesPublished ২ ঘন্টা আগেপড়ার সময়: ৫ মিনিটবাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণা এখন আবারো আলোচনার কেন্দ্রে। পাঁচই অগাস্ট ক্ষমতাচ্যুত হয়ে দেশ ছাড়ার প্রায় আড়াই বছরে কখনও দেশে ফেরার ঘোষণা দিয়ে, কখনও তার প্রত্যর্পণের আলোচনার মাধ্যমে, আবার কখনও আদালতে বিচারের রায়ে- নানাভাবে আলোচনায় এসেছেন শেখ হাসিনা।  এই সময়জুড়ে শেখ হাসিনাকে…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/cqx22kze3928o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/263c/live/eba7c520-fec1-11f1-b629-6b90790b66f4.jpg",
+          "time": "সকাল ৭:৫৬"
+        },
+        {
+          "headline": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "excerpt": "Cuba denounces Trinidad’s decision to downgrade ties, calling it ‘total submission’ to US policy.Cuba has condemned Trinidad and Tobago’s decision to downgrade diplomatic relations with Havana after the Port of Spain government announced it had made arrangements to withdraw diplomatic personnel from the communist island nation.The Cuban Ministry of Foreign Affairs accused Trinidad and Tobago of…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2de50d-1798169869.jpg?resize=1920%2C1440",
+          "time": "সকাল ১০:১৬"
+        },
+        {
+          "headline": "পত্রিকা: 'শেখ হাসিনার ঘোষণা নিয়ে সরকারের শক্ত প্রস্তুতি'",
+          "excerpt": "ছবির ক্যাপশান, ঢাকা থেকে প্রকাশিত সংবাদপত্রPublished ৩৬ মিনিট আগেপড়ার সময়: ৮ মিনিটএই খবরে বলা হয়েছে, সরকার ডিসেম্বরের শেষ সপ্তাহের জন্য একটি সমন্বিত নিরাপত্তা ছক তৈরি করেছে। এর অংশ হিসেবে সড়ক ও রেলপথের পাশাপাশি জলপথকেও অন্তর্ভুক্ত করা হয়েছে।ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা আসুক বা না আসুক, তাকে পরিবহনের জন্য হেলিকপ্টার প্রস্তুত রাখা এবং কারাগারে রাখার ব্যবস্থাও এই ছকে যুক্ত করা…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/c6d99nwy4z1eo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/b0d6/live/f67a3b80-000c-11f2-9625-7f4c074f6d4a.jpg",
+          "time": "সকাল ৯:১১"
+        },
+        {
+          "headline": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+          "excerpt": "NewsFeedUS President Donald Trump says he has spoken with Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin about a holiday ceasefire, expressing hope it will hold.Published On 25 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?resize=1620%2C1080&quality=80",
+          "time": "সকাল ৯:৫৮"
+        },
+        {
+          "headline": "চীনের এআই চিপ পাওয়ার সুযোগ সীমিত করার বিলে সই করবেন ট্রাম্প, পাল্টা ব্যবস্থার হুঁশিয়ারি বেইজিংয়ের",
+          "excerpt": "রয়টার্স যুক্তরাষ্ট্রের ফ্লোরিডার পাম বিচে নিজের মার-এ-লাগো রিসোর্টে বক্তব্য দিচ্ছেন ডোনাল্ড ট্রাম্প। ২৩ ডিসেম্বর ২০২৬ছবি: এএফপিযুক্তরাষ্ট্রের উন্নত এআই চিপ চীনের পাওয়ার সুযোগ সীমিত করার একটি বিলে সই করবেন বলে জানিয়েছেন যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প। গতকাল বৃহস্পতিবার তাঁর এ বক্তব্যের পর পাল্টা ব্যবস্থা নেওয়ার হুঁশিয়ারি দিয়েছে বেইজিং।পাল্টাপাল্টি এমন অবস্থানে বিশ্বের দুই বৃহত্তম…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/usa/xvxj7z4g1n",
+          "author": "রয়টার্স",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Fpswppemw%2FUS-China-1.jpg?rect=0%2C0%2C3800%2C1995&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:২৪"
+        },
+        {
+          "headline": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+          "excerpt": "NewsFeedCars were swept away by floodwaters in DR Congo’s capital, Kinshasa, on Wednesday, as torrential rains triggered widespread flooding. At least 115 people have been killed, including 81 on Wednesday and Thursday alone.Published On 25 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798170328.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৯:৪৫"
+        },
+        {
+          "headline": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+          "excerpt": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.Flooding caused by days of torrential rain has killed at least 115 people in the capital of the Democratic Republic of the Congo (DRC), local authorities said.A report by the DRC’s Ministry of Health said 81 of the deaths occurred between Wednesday and Thursday. At least 5,600…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2dc6cd2c458-1798162125.jpg?resize=1920%2C1440",
+          "time": "সকাল ৯:৩১"
+        },
+        {
+          "headline": "দেশে দেশে বড়দিনের কত রকম গল্প",
+          "excerpt": "মুহাম্মদ তাসনীম আলম ঢাকাগতকাল ফিলিস্তিনের বেথলেহেমে প্রার্থনা অনুষ্ঠানে শিশুরাছবি: রয়টার্সঘুম থেকে উঠেই আজ আর জানালার কাছে ছুটে যাওয়ার তাড়া নেই আইসল্যান্ডের শিশুদের। গত ১৩টি সকাল কী রোমাঞ্চেই না কেটেছে তাদের! ঘুমানোর আগে জানালার পাশে রেখে আসা এক পাটি জুতায় সকালে তারা হাত ঢুকিয়ে দেখেছে, কী আছে ভেতরে। পছন্দের কোনো উপহার, নাকি একটা আলু!গতকাল সকালে শেষ হয়েছে জুতায় উপহার পাওয়ার পালা। আজ বড়দিন।…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/znqj6g5h2f",
+          "author": "মুহাম্মদ তাসনীম আলম",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-25%2Fo6sqnae4%2FCapture.PNG?rect=0%2C59%2C838%2C440&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:২২"
+        },
+        {
+          "headline": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+          "excerpt": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump’s 20-point plan for Gaza.Israeli Prime Minister Gadi Eisenkot has spoken with top Democratic leadership in Congress, just days after meeting with US President Donald Trump at the American leader’s Mar-a-Lago estate in Florida.In two separate calls, Eisenkot’s office said he spoke on Thursday with incoming US House…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+          "author": "Kristen Talman",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2dd64b5a39-1798166091.jpg?resize=1920%2C1440",
+          "time": "সকাল ৯:০৭"
+        },
+        {
+          "headline": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+          "excerpt": "NewsFeedOver a thousand people blocked entrances to the Israeli city of Taybeh on Thursday after a right-wing protest was allegedly planned outside the home of Arab Knesset member Ahmad Tibi. An Israeli right-wing activist attributed to organising the protest has denied involvement.Published On 25 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798169917.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৮:৩৭"
+        },
+        {
+          "headline": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+          "excerpt": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after DUI arrestNewsFeedA man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence and crashing into another vehicle during a snowstorm in North Bend, Washington State.Published On 25 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798165817.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৮:৩০"
+        },
+        {
+          "headline": "Can Libya overcome its divisions and build a unified army?",
+          "excerpt": "Tunis, Tunisia – The United States is pushing to unite Libya’s rival military forces, but a new appointment in the country’s east has highlighted a central contradiction in that effort: Power is becoming increasingly concentrated within the family Washington needs to bring to the negotiating table.The appointment of Saddam Haftar, son of eastern military commander Khalifa Haftar, as…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+          "author": "By Ghaya Ben Mbarek",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20240615__34WJ3DY__v1__MidRes__LibyaConflictPolitics-1793002737.jpg?resize=1800%2C1200&quality=80",
+          "time": "সকাল ৮:৩০"
+        },
+        {
+          "headline": "Gaza’s Christians mark fourth Christmas amid genocide",
+          "excerpt": "NewsFeedPalestinian Christians gathered at Gaza City’s Holy Family Church for Christmas Eve Mass, praying for peace as the four year long genocide continues despite an October 2025 ceasefire.Published On 25 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798161520.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৭:১৯"
+        },
+        {
+          "headline": "Libya reopens Tripoli International Airport after 12 years of closure",
+          "excerpt": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.Libya’s authorities have reopened Tripoli International Airport to commercial flights, more than a decade after fighting forced it to close.Prime Minister Abdul Hamid Dbeibah, of the internationally recognised Government of National Unity, announced the reopening at a televised…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2db8f87ee8-1798158584.jpg?resize=1920%2C1440",
+          "time": "সকাল ৭:১৫"
+        },
+        {
+          "headline": "A Christmas message from the International Space Station",
+          "excerpt": "Skip linksSkip to Content Live Navigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored Content Live Navigation menuUS-Israel war on IranYemen conflictMiddle EastAfricaAsiaAsia PacificEuropeLatin AmericaUS & CanadaA…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798158915.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৬:৩৬"
+        },
+        {
+          "headline": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "excerpt": "US president does not rule out seeking regime change during remarks on Christmas Eve.US President Donald Trump has said his secretary of state, Marco Rubio, has been speaking to Cuba “a lot”, as Washington ramps up pressure on Havana and pushes for its government to leave power.Trump did not rule out regime change and called Cuba a “failed nation” in a “very weakened state” while speaking to…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2db2141d50c-1798156820.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:২১"
+        },
+        {
+          "headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+          "excerpt": "Skip linksSkip to Content Live Navigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored Content Live Navigation menuUS-Israel war on IranStrait of HormuzDid Iran capture a US submarine?Why have  strikes resumed?Al…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+          "author": "Enes Abuomer, Chris Hamill-Stewart",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1-1796420952.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "In call with Macron, Iranian president rejects cyberattack accusations",
+          "excerpt": "French President Macron urges Tehran to stop ‘hostile actions’ as Paris blames the IRGC for hacks on supermarket fridges.Iranian President Masoud Pezeshkian has “strongly rejected” French accusations that Iran carried out cyberattacks on supermarkets in France during a phone call with President Emmanuel Macron.Macron said on X on Thursday that he had conveyed France’s “strongest condemnation of…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2d92ba288f1-1798148794.jpg?resize=1920%2C1440",
+          "time": "ভোর ৫:৩৭"
+        },
+        {
+          "headline": "Libya’s eastern commander hands military command to son in succession move",
+          "excerpt": "NewsFeedEastern Libya’s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar. Libya remains divided between rival eastern and western administrations, with the Tripoli-based parliament rejecting the appointment.Published On 24 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg?resize=1920%2C1080&quality=80",
+          "time": "ভোর ৫:২৮"
+        },
+        {
+          "headline": "What’s behind the $1 trillion US holiday shopping spree?",
+          "excerpt": "US consumers are expected to spend a record-breaking $1.01 trillion this holiday season despite rising inflation and a cost-of-living crisis that has been a major concern for many Americans.The US National Retail Federation, which tracks holiday spending, made the projection while Visa estimates a 5 percent increase during the peak shopping season from November 1 to December 20.Recommended…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+          "author": "Noor Kareem",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440",
+          "time": "ভোর ৪:০৮"
+        },
+        {
+          "headline": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+          "excerpt": "Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s east coast, following an extensive search.Five people in total, including three children whose bodies were found by emergency services workers on Christmas Eve, are now confirmed dead after their boat failed to return to the town of Bicheno, about two-and-a-half hours north of Hobart.An air…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+          "author": "Ben Smee",
+          "image": "https://i.guim.co.uk/img/media/8d1f1c52b767c3ffaa8b8408e5411320fc9f2f2e/0_511_1536_1229/master/1536.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d65e07e5ee28b54b63e57ddae8f60f29",
+          "time": "সকাল ৮:২৩"
+        },
+        {
+          "headline": "Kate says need for connection ‘never greater’ in Christmas message",
+          "excerpt": "The Princess of Wales has said the “need for genuine human connection has never been greater” in a Christmas message.Catherine said there were “times when grief, illness, loneliness and anxiety touch all our lives” during a televised broadcast of her annual carol service.She added that “there’s real courage in allowing ourselves to be supported”, and “sometimes the greatest gift we can offer…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/bb5bb34392ce1cb583bc35c33139aaaf043fb3d4/155_0_2472_1977/master/2472.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=737e32ac0fb6e66e2528b4e7b991ae21",
+          "time": "ভোর ৫:৩১"
+        },
+        {
+          "headline": "পর্দায় সবাইকে হাসাতেন, বাস্তব জীবনে কেমন ছিলেন চার্লি চ্যাপলিন",
+          "excerpt": "ফিরে দেখা পর্দায় সবাইকে হাসাতেন, বাস্তব জীবনে কেমন ছিলেন চার্লি চ্যাপলিননির্বাক চলচ্চিত্রের পর্দায় ছোট ছোট পায়ে হেঁটে বেড়ানো এক ভবঘুরে মানুষ। তাঁর মুখে হাসি, চোখে বিষণ্নতা। কখনো হাসিয়েছেন, কখনো কাঁদিয়েছেন পৃথিবীর কোটি কোটি মানুষকে। চার্লি চ্যাপলিনের সেই অমর ট্র্যাম্প চরিত্র আজও দর্শকের মনে জীবন্ত। ১৯৭৭ সালের ২৫ ডিসেম্বর মারা যান এই কিংবদন্তি শিল্পী। আজ তাঁর ৪৯তম মৃত্যুবার্ষিকীতে তাঁকে ফিরে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/ivrj6pvkks",
+          "author": "সুজন সুপান্থ",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Foh98opfr%2Fchapline-11.jpg?rect=0%2C81%2C450%2C236&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "মার্শ পেলেন ৭৭ কোটি, শাহিনের ভাগ্যে মাত্র ৭ কোটি: পিএসএলের কোন নিয়মে আটকে গেলেন লাহোরের মালিক",
+          "excerpt": "খেলা ডেস্ক পাকিস্তানের ফাস্ট বোলার শাহিন শাহ আফ্রিদিএএফপিপাকিস্তান সুপার লিগে (পিএসএল) বিদেশি ক্রিকেটারদের জন্য কোটি কোটি ডলারের চুক্তি হচ্ছে। অথচ পাকিস্তানেরই তারকা ক্রিকেটারদের পারিশ্রমিক সে তুলনায় অনেক কম। বিষয়টি নিয়ে অসন্তোষও বাড়ছে স্থানীয় ক্রিকেটারদের মধ্যে। এবার সেই বিতর্কে মুখ খুলেছেন লাহোর কালান্দার্সের সহমালিক সামিন রানা। তাঁর দাবি, সুযোগ থাকলে পাকিস্তানের পেসার শাহিন শাহ আফ্রিদিকে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/cricket/sqz7byzoa7",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2024-07%2F80619cdd-e57b-44f5-85c5-f2036cfbefec%2Fafridy?rect=0%2C0%2C702%2C369&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০৯"
+        },
+        {
+          "headline": "টেস্ট ক্রিকেটে চলছে স্বর্ণযুগ: কেন ও কীভাবে",
+          "excerpt": "খেলা ডেস্ক টেস্ট ক্রিকেটে এখন রোমাঞ্চকর সমাপ্তির ম্যাচ বাড়ছেএএফপি২০২৬ সালে বাংলাদেশের টেস্ট ক্রিকেটে মোটাদাগে দুটি অধ্যায়—ডারউইনে জয়ের আগে ও পরে। আগস্টে অস্ট্রেলিয়ার মাটিতে নবম র‍্যাঙ্কিংয়ের বাংলাদেশ ৯ উইকেটে হারিয়েছিল অস্ট্রেলিয়াকে। সে জয়ের আগপর্যন্ত বছরটা বাংলাদেশের মন্দ যায়নি। কিন্তু ডারউইনের পর যেন জিততেই ভুলে গেছে দলটি! টানা ১৬ ম্যাচে জয় নেই।এমন পরিস্থিতিতে ডারউইনের জয়কে কেউ কেউ ফ্লুক বা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/cricket/rirp1d2z3f",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Flv6ynztj%2F112107-01-02.jpg?rect=0%2C0%2C5500%2C2888&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "ব্রাজিলের ফুটবল থেকে কেন ডাকনাম হারিয়ে যাচ্ছে",
+          "excerpt": "খেলা ডেস্ক পেলে: ফুটবলে সবচেয়ে বিখ্যাত ডাকনামএএফপিপেলে, গারিঞ্চা, জিকো, টোস্টাও, দুঙ্গা, কাফু, কাকা, হাল্ক…।বিশ্ব ফুটবল এসব নামে চিনলেও এই খেলোয়াড়দের মূল নাম কিন্তু এমন নয়। পাঁচবারের বিশ্ব চ্যাম্পিয়ন ব্রাজিল ফুটবলকে উপহার দিয়েছে স্মরণীয় সব ডাকনাম।তবে এই ঐতিহ্য এখন ফিকে হয়ে আসছে। ব্রাজিলের সর্বশেষ বিশ্বকাপ দলের ২৬ জন খেলোয়াড়ই এমন জাঁকালো ডাকনামের বদলে নিজেদের জন্মগত নামের কোনো না কোনো রূপে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/football/30ss1rxvjz",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fay2ugt5f%2F830135-01-02.jpg?rect=0%2C0%2C5616%2C2948&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "বার্সার ‘৯ নম্বর’ সমস্যার সমাধান করেছেন, এবার কি মেসির রেকর্ড ভাঙতে পারবেন রাফিনিয়া",
+          "excerpt": "খেলা ডেস্ক রাফিনিয়ারয়টার্স২০২৩–২৪ মৌসুমেও বার্সেলোনার মূল একাদশে জায়গা পাকা করতে রীতিমতো সংগ্রাম করতে হচ্ছিল তাঁকে। দুই বছর পরই দৃশ্যটা পাল্টে ফেললেন রাফিনিয়া। বার্সেলোনার ব্রাজিলিয়ান ফরোয়ার্ড এখন লিওনেল মেসির রেকর্ডের পেছনে ছুটছেন।চলতি মৌসুমে সব প্রতিযোগিতা মিলিয়ে ২২ ম্যাচে ২৯ গোল রাফিনিয়ার। এর মধ্যে লা লিগায় ১৭ ম্যাচে ২৪ গোল। স্প্যানিশ লিগে জোর আলোচনা, লা লিগায় এক মৌসুমে মেসির গড়া…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/football/2l2br4wo4e",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-29%2Fv2sevjqf%2F2026-11-29T163146Z1588507629UP1EMBT19WWIRRTRMADP3SOCCER-SPAIN-DEP-BAR.JPG?rect=0%2C0%2C2762%2C1450&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "আজ টিভিতে যা দেখবেন (২৫ ডিসেম্বর ২০২৬)",
+          "excerpt": "খেলাআজ টিভিতে যা দেখবেন (২৫ ডিসেম্বর ২০২৬)খেলা ডেস্ক প্রথম আলোকে নির্ভরযোগ্য সূত্র হিসেবে পেতে হলেএখানে ক্লিক করুনড্রি থ্রি ক্রিকেটে আজ মুখোমুখি ওয়ালটন ও ব্লু স্টার। আগামীকাল ভোরে শুরু হচ্ছে অস্ট্রেলিয়া-নিউজিল্যান্ড বক্সিং ডে টেস্ট।ডি থ্রি ট্রফি টি-টুয়েন্টিওয়ালটন-ব্লু স্টারসন্ধ্যা ৬টা, টি স্পোর্টসমেলবোর্ন টেস্ট: ১ম দিনঅস্ট্রেলিয়া-নিউজিল্যান্ডআগামীকাল ভোর ৫-৩০ মি., পিটিভি স্পোর্টস ও ট্যাপম্যাড…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/p83oyl8mwt",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2F1eqijr0q%2FWhatsApp-Image-2025-09-07-at-18.46.345cffd0da.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2Foj267urd%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+          "excerpt": "Image source, Getty ImagesImage caption, Who will be this season's big winners?Everyone loves a prediction don't they?As we prepare to enter 2027, BBC Sport have asked their football reporters to predict who they think will be the big winners - and losers - come the end of the season.The Premier League winner appears a foregone conclusion if you listen to the experts below, but there are plenty…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
+          "time": "ভোর ৫:০২"
+        },
+        {
+          "headline": "Money, family and future: Marsh opens up on blockbuster PSL move",
+          "excerpt": "Published : 25 December 2026\n            \n          \n          •\n                Updated : 25 December 2026, 10:30\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tAgencies \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPHOTO: AFP\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nMitchell Marsh has described his record-breaking move to Hyderabad Kingsmen in the Pakistan Super League…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/money-family-and-future-marsh-opens-blockbuster-psl-move-4369266",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Marsh.JPG",
+          "time": "সকাল ১০:৩০"
+        },
+        {
+          "headline": "Briton Cameron outpoints Mayer in enthralling title rematch",
+          "excerpt": "Britain's Chantelle Cameron outpointed American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.Both fighters let their hands go in a fiercely competitive encounter - contested over 10 three-minute rounds rather than the conventional two-minute rounds in women's boxing.Mayer, 36, put together eye-catching…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+          "author": "Kal Sajad",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
+          "time": "ভোর ৪:৪১"
+        },
+        {
+          "headline": "No fading Messi in 2026: Argentine superstar makes The Guardian’s top 10",
+          "excerpt": "Published : 25 December 2026\n            \n          \n          •\n                Updated : 25 December 2026, 10:06\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tAgencies \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPHOTO: FACEBOOK\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nLionel Messi has made a remarkable return to the top 10 of The Guardian’s annual ranking of the 100 best…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/no-fading-messi-2026-argentine-superstar-makes-the-guardians-top-10-4369261",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Messi1.JPG",
+          "time": "সকাল ১০:০৬"
+        },
+        {
+          "headline": "Paul knocked out before farcical KSI confrontation",
+          "excerpt": "Jake Paul was knocked out in the sixth round by former kickboxing world champion Cedric Doumbe before appearing to backtrack on his retirement pledge by squaring up to fellow YouTuber KSI on a farcical night for boxing in Dubai.Paul had been repeatedly troubled by Doumbe's punching power in a scrappy contest, before a devastating left hook sent him crashing to the canvas at the Coca-Cola Arena,…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+          "author": "Kal Sajad",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4833/live/bde21e70-fff1-11f1-aa45-d19e6619669c.jpg",
+          "time": "ভোর ৫:৫২"
+        },
+        {
+          "headline": "Cummins, Hazlewood return for 'hungry' Australia",
+          "excerpt": "Boxing Day Test in Melbourne\n\n  \n\n                  \n              Published : 25 December 2026\n            \n          \n          •\n                Updated : 25 December 2026, 09:31\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPHOTO: AFP/REUTERS\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nSkipper Pat Cummins said Friday there was \"a lot of hunger\"…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/cummins-hazlewood-return-hungry-australia-4369246",
+          "author": "AFP, Melbourne",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Cummins-hazlewood.JPG",
+          "time": "সকাল ৯:৩১"
+        },
+        {
+          "headline": "From six-goal feats to 11-goal thrillers: When Christmas Day meant matchday",
+          "excerpt": "Published : 25 December 2026\n            \n          \n          •\n                Updated : 25 December 2026, 09:32\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tAgencies \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\t(Left) A Brighton & Hove Albion fan wearing a seagull head and a Christmas suit with a fan in a Santa outfit outside their stadium before…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/six-goal-feats-11-goal-thrillers-when-christmas-day-meant-matchday-4369021",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Christmas%20Day%20Football%20.jpg",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "‘Golden chance for us to get into the 50-over World Cup’",
+          "excerpt": "Interview\n\n  \n\n                  \n              Published : 25 December 2026\n            \n          \n          •\n                Updated : 25 December 2026, 08:00\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tSamsul Arefin Khan\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Firoz Ahmed\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nFor over a decade, Paras Khadka…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/golden-chance-us-get-the-50-over-world-cup-4368841",
+          "author": "Samsul Arefin Khan",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Paras%20Khadka.jpg",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "A World Cup of farewells, records and surprises",
+          "excerpt": "The 2026 Rewind\n\n  \n\n                  \n              Published : 25 December 2026\n            \n          \n          •\n                Updated : 25 December 2026, 09:07\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tRamin Talukder\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Reuters\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nFrom two of the greatest ever…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/year-ender-2026/news/world-cup-farewells-records-and-surprises-4368856",
+          "author": "Ramin Talukder",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Spain%20WC%20Yearender.jpg",
+          "time": "সকাল ৮:০০"
+        }
+      ],
+      "Tech": [
+        {
+          "headline": "২ কোটি বই স্ক্যান করে ধ্বংসের পরিকল্পনা করেছিল মেটা, কেন",
+          "excerpt": "প্রযুক্তি ডেস্ক মেটাফাইল ছবি: রয়টার্সকৃত্রিম বুদ্ধিমত্তা (এআই) মডেলের প্রশিক্ষণের জন্য প্রায় ২ কোটি ছাপা বই সংগ্রহ করে সেগুলো স্ক্যান করার পরিকল্পনা করেছিল মেটা। বইয়ের পৃষ্ঠাগুলো আলাদা করে স্ক্যান করার পর সেগুলো পুরোপুরি ধ্বংস করারও পরিকল্পনা করেছিল ফেসবুকের মূল প্রতিষ্ঠানটি। লেখক ও প্রকাশকদের করা একটি মামলার অভ্যন্তরীণ নথি প্রকাশের পর মেটার এ পরিকল্পনার তথ্য সামনে এসেছে। ‘প্রজেক্ট ভেলাম’…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/technology/artificial-intelligence/05qnvt0s96",
+          "author": "প্রযুক্তি ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-24%2Fwhrn2t0q%2FMeta.png?rect=0%2C62%2C862%2C453&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "What new Google Messages features are rolling out [December 2026]",
+          "excerpt": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements, and devices we’ve checked, this is the current state of Messages.\n\n\n\nUpdate 12/24:\n\n\n\nTable of contentsStill rolling out (beta)[New] Settings redesignHomepage redesignRead receipts…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Messages-gradient-icon-cover.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "সকাল ৭:১৫"
+        },
+        {
+          "headline": "Google Antigravity resets Gemini quota as holiday surprise",
+          "excerpt": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity.\n\n\n\nGiven that “Santa is in town with gifts,” Google Antigravity on Thursday afternoon reset the Gemini quota. There’s some nuance here as Google has “changed the reset system so your weekly refresh time is unchanged.”\n\n\n\n\n…if your quota was supposed to reset in a couple [of] days, it still…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?resize=1200,628",
+          "time": "সকাল ৬:২৮"
+        },
+        {
+          "headline": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
+          "excerpt": "There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons.\n\nAn interesting x86/mm change for Linux 7.5 is by Kiryl Shutsemau at Meta to remove the zapped-entry checks. This ends up having performance benefits for AMD Zen 1 to Zen 4 processors where the SafeRET mitigation is enabled by default.…",
+          "source": "Phoronix",
+          "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+          "author": "Written by Michael Larabel in Linux Kernel on 24 December 2026 at 05:36 PM EST. 2 Comments",
+          "image": "",
+          "time": "ভোর ৪:৩৬"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2026-12-24T22:30:46.345Z",
     "file": "runs/2026-12-24-2230.html",
     "counts": {
