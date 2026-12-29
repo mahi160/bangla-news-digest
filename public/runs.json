@@ -1,5 +1,478 @@
 [
   {
+    "dt": "2026-12-29T01:30:57.951Z",
+    "file": "runs/2026-12-29-0130.html",
+    "counts": {
+      "Local": 2,
+      "International": 26,
+      "Entertainment": 1,
+      "Tech": 14,
+      "Sports": 7
+    },
+    "grouped": {
+      "Tech": [
+        {
+          "headline": "এআই কি মানুষের সংস্কৃতিকে একঘেয়ে করে তুলছে",
+          "excerpt": "বারবার ব্যবহারে এআইয়ের তৈরি ছবি হয়ে উঠছে একই রকম। গবেষকেরা বলছেন, এতে সৃজনশীলতার বৈচিত্র্য হারিয়ে যেতে পারে। এমনকি ধীরে ধীরে স্থবির হয়ে পড়তে পারে মানুষের সংস্কৃতিও।আবুল বাসার নির্বাহী সম্পাদক, বিজ্ঞানচিন্তামানুষের সৃজনশীল কাজের অনেক কিছুই নিমেষে করে ফেলছে এআইছবি: এআইয়ের সাহায্যে তৈরিকৃত্রিম বুদ্ধিমত্তা বা এআই এখন ছবি আঁকছে, গল্প লিখছে, গান তৈরি করছে—এ খবর পুরোনো হতে চলল। মানুষের সৃজনশীল কাজের…",
+          "source": "Prothom Alo",
+          "link": "https://www.bigganchinta.com/technology/ajn20sblat",
+          "author": "আবুল বাসার",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-27%2Fmvoh5ejg%2FWhatsApp-Image-2026-12-27-at-7.18.00-PM.jpg?rect=0%2C38%2C2048%2C1075&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-04%2F18d6c66d-0fdc-4405-936e-afd304acc074%2Fbigganchinta.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "Trump's attempts to prop up coal aren't working",
+          "excerpt": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "author": "John Timmer",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
+          "time": "রাত ৩:০৬"
+        },
+        {
+          "headline": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+          "excerpt": "Early Monday morning, the United States attacked Cuba for the first time since the failed Bay of Pigs invasion in 1961. The stated reason: drones. Specifically, the Trump administration claimed that Cuba had been developing a “dangerous” drone program that, according to secretary of state Marco Rubio, “was a threat to the national security of the United States.” Based on images shared on Truth…",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+          "author": "Brian Barrett",
+          "image": "https://media.wired.com/photos/6b32c1783b33d00580b9c08f/191:100/w_1280,c_limit/AP26362618755223_sm.jpg",
+          "time": "রাত ২:১১"
+        },
+        {
+          "headline": "Here's how much a cell phone plan cost in 2016 vs 2026",
+          "excerpt": "Plans cost less now, but buying a fancy new phone from your carrier keeps you paying…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+          "author": "Jules Wang",
+          "image": "https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg",
+          "time": "সকাল ৭:৩০"
+        },
+        {
+          "headline": "What’s new in Android’s December 2026 Google System Updates",
+          "excerpt": "The monthly “Google System Release Notes” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers.\n\n\n\nThe following first-party apps comprise the “Google System”:\n\n\n\n\nAndroid AICore: Search the “All apps” list in Settings and…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "সকাল ৭:২১"
+        },
+        {
+          "headline": "Scientists turned fish cells into lasers",
+          "excerpt": "Skip to content\n\n  \n\n\n\n            \n  \n  \n  \n    \n      \n        \n    \n  \n  \n    frickin’ laser beams from fish cells\n  \n\n      \n\n      \n\n      \n        No word on whether the fish were ill-tempered, before or after the lasers.\n      \n\n              \n          \n\n    \n    \n    \n          Credit:\n\n          \n          Liu et al.,…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "author": "Jennifer Ouellette",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+          "time": "রাত ১:৩৫"
+        },
+        {
+          "headline": "What actually happens when an EV runs out of battery power while you're driving?",
+          "excerpt": "Have a flatbed tow truck ready.\n            \n\n    \n                \n                \n                \n                Running out of charge is an acute concern for many EV drivers. Electric vehicles don't break down like a traditional gas guzzler — you can't just walk down the block to the next gas station with a jerry can and buy a refill. What's more, topping off your EV's battery typically…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+          "author": "Alec Hively",
+          "image": "https://www.engadget.com/img/gallery/what-actually-happens-when-an-ev-runs-out-of-battery-power-while-youre-driving/l-intro-1797013897.jpg",
+          "time": "সকাল ৬:৩০"
+        },
+        {
+          "headline": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+          "excerpt": "The Samsung ISOCELL HPU introduces 0.7µm pixels, 360FPS video capture, and a massive 1/1.1-inch size.\n\n\n\nSamsung just unveiled its latest camera sensor technology, the Samsung ISOCELL HPU, and it marks the first time Samsung has been able to pack 200MP resolution into a near-1-inch sensor. The specs on this thing are simply incredible, and it’s best served by a list rather than a…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+          "author": "Nicholas Sutrich",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/S26-Ultra-camera.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ২:১১"
+        },
+        {
+          "headline": "What causes your phone to get hot while charging and when should you be worried?",
+          "excerpt": "Warm is normal while charging, but avoid holding a hot potato\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                    Tero…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+          "author": "Jules Wang",
+          "image": "https://www.engadget.com/img/gallery/what-causes-your-phone-to-get-hot-while-charging-and-when-should-you-be-worried/l-intro-1797000077.jpg",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "What is Sleep Mode on your Fitbit and when should you use it?",
+          "excerpt": "Keep your screen dim when you toss and turn.\n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                    Smith Collection/gado/Getty…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+          "author": "Yoni Yardeni",
+          "image": "https://www.engadget.com/img/gallery/what-is-sleep-mode-on-your-fitbit-and-when-should-you-use-it/l-intro-1797015375.jpg",
+          "time": "ভোর ৫:৩০"
+        },
+        {
+          "headline": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+          "excerpt": "Core step, sleep, and heart rate tracking survived the Google Health transition — even if newer Health Guardian alerts…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+          "author": "Roger Fingas",
+          "image": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-fitbit-heres-what-still-works-after-the-google-health-switch/l-intro-1796919501.jpg",
+          "time": "রাত ৩:০০"
+        },
+        {
+          "headline": "There's a good reason why USBs have decimal point formats",
+          "excerpt": "A short history of USB connectors. Spoiler: USB 1.0 is not the best or…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
+          "author": "Erin Carson",
+          "image": "https://www.engadget.com/img/gallery/theres-a-good-reason-why-usbs-have-decimal-point-formats/l-intro-1796923703.jpg",
+          "time": "রাত ১:৩০"
+        },
+        {
+          "headline": "The simple way to stop videos from automatically playing in any browser",
+          "excerpt": "For users who have been embarrassed one too many times on in public…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
+          "author": "Isaac Egbon",
+          "image": "https://www.engadget.com/img/gallery/the-simple-way-to-stop-videos-from-automatically-playing-in-any-browser/l-intro-1796834392.jpg",
+          "time": "রাত ১:০০"
+        },
+        {
+          "headline": "Classic Linux app CoverGloobus is back as a GNOME extension",
+          "excerpt": "Remember CoverGloobus, the themeable music widget that put album art, player controls and track info on your Linux desktop back in the early 2010s? Well, it’s back – kinda. \n\n\n\nPlatter revives CoverGloobus as a GNOME Shell extension, complete with 82 classic themes bundled inside (including a couple that I made back in 2009 – not that I was asked if it was okay1 to redistribute them,…",
+          "source": "omg! ubuntu",
+          "link": "https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension",
+          "author": "Joey Sneddon",
+          "image": "https://www.omgubuntu.co.uk/wp-content/uploads/2011/01/CoverGloobus5.jpg",
+          "time": "সকাল ৭:১৪"
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "বাংলাদেশে ফেরার চেষ্টা ব্যর্থ হওয়ার পর শেখ হাসিনা বললেন আবারও চেষ্টা করবেন",
+          "excerpt": "ছবির ক্যাপশান, শাহবাগে শেখ হাসিনার প্রতীকী ফাঁসিজুলাই গণ-অভ্যুত্থানে ক্ষমতাচ্যুত বাংলাদেশের সাবেক প্রধানমন্ত্রী শেখ হাসিনার প্রতীকী ফাঁসির আয়োজন করে জাতীয় নাগরিক পার্টির (এনসিপি) নেতা-কর্মীরা। একইসঙ্গে, বাংলাদেশে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সব কার্যালয়, প্রতিষ্ঠান, সম্পত্তি ভেঙে ফেলারও ঘোষণা দিয়েছেন দলটির নেতারা। শেখ হাসিনা কিংবা আওয়ামী লীগের পক্ষে বক্তব্য দেওয়া ব্যক্তি ও গণমাধ্যমকর্মীদেরও…",
+          "source": "BBC Bangla Sport",
+          "link": "https://www.bbc.co.uk/bengali/live/cj044nvedw32t?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6745/live/9598bba0-0284-11f2-8dd8-dfa8a1db2bdb.jpg",
+          "time": ""
+        },
+        {
+          "headline": "Stokesian Sonny shows he can handle the heat",
+          "excerpt": "At Centurion Park, there is a wire fence separating spectators from the staircase that links the dressing rooms to the field. It has the vibe of a 1980s football stadium.On the fence is a sign that reads \"Please do not abuse players on the staircase\". There is no mention of abusing players anywhere else, or the pain they might go through when they step on to the outfield.No harsh words can match…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+          "author": "Stephan Shemilt",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c008/live/620ef460-02da-11f2-84ce-9bba6ea5f2eb.jpg",
+          "time": "রাত ১:০৬"
+        },
+        {
+          "headline": "Bedingham hits 182 as South Africa dominate 2nd Test against England",
+          "excerpt": "Published : 29 December 2026\n            \n          \n          •\n                Updated : 29 December 2026, 00:55\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tSouth Africa's David Bedingham celebrates after scoring a century on day three of the second Test between South Africa and England at the SuperSport Park Cricket…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/bedingham-hits-182-south-africa-dominate-2nd-test-against-england-4372196",
+          "author": "AFP, Centurion",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/AFP__20261228__E3HB7VX__v2__HighRes__TopshotCricketRsaEngTest.jpg",
+          "time": "রাত ১২:৫৫"
+        },
+        {
+          "headline": "Second seed Van Veen out after superb Gurney comeback",
+          "excerpt": "Second seed Gian van Veen tumbled out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.Van Veen, who was beaten by Luke Littler in last year's final, led 3-1 but Northern Ireland's Gurney won nine of the next 10 legs to pull off one of the great Alexandra Palace turnarounds.Dutchman Van Veen had been below par for most of the contest, particularly on the…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+          "author": "Callum Matthews, Sam Drury",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6531/live/6fe0ba00-0312-11f2-8e8b-9d69950429a6.jpg",
+          "time": "ভোর ৫:১০"
+        },
+        {
+          "headline": "Everton owners at heart of crisis - but Moyes must also take blame",
+          "excerpt": "The defining image of Everton's season and one reflecting the mutinous mood of their fanbase arrived moments before the end of the dismal Boxing Day defeat by Sunderland.Everton fan 'Blainzy' cast his camera phone left to right around the magnificent Hill Dickinson Stadium to reveal thousands upon thousands of empty seats, apart from a corner packed full of celebrating Sunderland fans.Pictures…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+          "author": "Phil McNulty",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg",
+          "time": "রাত ১:২৫"
+        },
+        {
+          "headline": "McParland hat-trick helps Northampton past Quins",
+          "excerpt": "The PremHarlequins (7) 35Tries: Murley 2, Driscoll, Riley, Evans Cons: M Smith 5Northampton (21) 40Tries: McParland 3, Hendy, Litchfield, Pater Cons: F Smith 5 England scrum-half Archie McParland scored a hat-trick as Prem champions Northampton Saints outlasted a spirited Harlequins to win an 11-try shootout at Allianz Stadium.Saints, returning to the scene where they claimed their third English…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+          "author": "Kris Holland",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3f52/live/784d5540-02ef-11f2-b462-6bbda1ac84cb.jpg",
+          "time": "রাত ১:৪৭"
+        },
+        {
+          "headline": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+          "excerpt": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, Everton want Espanyol striker Roberto Fernandez.Liverpool, Chelsea and Roma have all expressed an interest in Real Madrid's Spanish left-back Alvaro Carreras, 23. (Sport - in Spanish), externalAC Milan, Atletico Madrid and several…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/22dd/live/d9f36730-02f4-11f2-b972-61ff98af3d16.png",
+          "time": "রাত ২:০৮"
+        }
+      ],
+      "International": [
+        {
+          "headline": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+          "excerpt": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.Authorities in Australia have warned that large parts of the country’s south are at risk of “catastrophic” bushfires as soaring temperatures and strong winds create dangerous conditions across two states.Total fire bans were put in place across parts of Victoria and South Australia…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-14T024002Z_1201556981_RC2KFJAGATEU_RTRMADP_3_TRAVEL-CM-MELBOURNE-1798503116.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:৫৬"
+        },
+        {
+          "headline": "Trump blames Cuba for funding Black Lives Matter protests",
+          "excerpt": "NewsFeedUS President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota. There is no evidence for the claims, which Trump made while justifying US military strikes on Cuba.Published On 29 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798503417.jpg?resize=1621%2C1080&quality=80",
+          "time": "সকাল ৬:১৮"
+        },
+        {
+          "headline": "Morocco’s Israel ties face public opposition over Gaza war",
+          "excerpt": "Rabat, Morocco – When 25-year-old student Kaoutar Rais joined a demonstration in Tetouan on December 22, she was marking six years since Morocco restored diplomatic relations with Israel. But the protest was also a response to a new development: Rabat’s appointment of its first ambassador to Israel, as the genocidal war in Gaza continues.The appointment of Zineb Bentahila, announced by the royal…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+          "author": "By Hajar Elkahlaoui",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_A8BU6GK-1776617989.jpg?resize=1200%2C675",
+          "time": "সকাল ৬:১১"
+        },
+        {
+          "headline": "Why did the US attack Cuba?",
+          "excerpt": "Skip linksSkip to Content Live Navigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored Content Live Navigation menuUS strikes CubaUS-Israel war on IranMiddle EastAfricaAsiaAsia PacificEuropeLatin AmericaUS &…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/16_9-Thumbnail-2-1798502932.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৬:০৯"
+        },
+        {
+          "headline": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+          "excerpt": "Live updates, Havana cuts ties with Washington, with Cuban President Miguel Díaz-Canel saying his government will not make concessions in the face of US pressure.Video Duration 02 minutes 18 seconds 02:18World reacts to US strikes on CubaPublished On 29 Dec 2026\nUS President Donald Trump leaves further military action against Cuba on the table, after US forces bombed a naval shipyard in…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+          "author": "Kristina Harazim, Enes Abuomer",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T213051Z_1198043344_RC28HPAFJNMO_RTRMADP_3_CUBA-CRISIS-USA-PROTEST-2-1798502656.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "British couple imprisoned in Iran plead for international help",
+          "excerpt": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.A British couple who have been held in Iran since January 2025 have called on European governments, international bodies and the media to help secure their release.Craig and Lindsay Foreman made the appeal in a letter released by their supporters on Monday while on hunger strike…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2025/02/AFP__20250215__36XX3AT__v2__HighRes__BritainIranPoliticsDiplomacy-1739897337.jpg?resize=1920%2C1440",
+          "time": "ভোর ৫:৩৪"
+        },
+        {
+          "headline": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+          "excerpt": "A wave of recent attacks in Nigeria’s Zamfara State has killed dozens of people.Gunmen have killed at least 21 people in Nigeria’s northwestern Zamfara State over the weekend, as the country’s vice president promised to restore security during an election campaign rally.The hours-long attack on Sunday targeted the village of Tungar Sakke in the Bukkuyum district, an area plagued by armed…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32da08-1798494728.jpg?resize=1200%2C675",
+          "time": "ভোর ৫:০১"
+        },
+        {
+          "headline": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+          "excerpt": "Australia has opposed Donald Trump’s missile strikes on Cuba and urged the two countries to resolve the dispute diplomatically.The US president said an overnight assault on a naval shipyard in Havana was aimed at eliminating drone and missile programs – and had been a success. Trump said additional strikes weren’t planned but that could change if Cuba retaliated.The Australian prime minister,…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+          "author": "Tess Ikonomou",
+          "image": "https://i.guim.co.uk/img/media/e0b5e7f06f285f12eb09abc2e5104dbd31c42acb/0_376_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2154c2ea496a4e85ee2b12a58a24424e",
+          "time": "ভোর ৪:২৪"
+        },
+        {
+          "headline": "Why did Trump strike Cuba now?",
+          "excerpt": "The United States has struck military targets in Havana in President Donald Trump’s latest escalation against the Cuban government, capping a year-long “maximum pressure campaign” of intensifying sanctions and threats.Cuba responded to the attack by cutting diplomatic ties and accusing the US of violating international law.Recommended Stories list of 3 itemslist 1 of 3Did Cuba’s missiles, drones…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+          "author": "Leena Fraihat",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362455815280-1798483548.jpg?resize=1920%2C1440",
+          "time": "ভোর ৪:৩৪"
+        },
+        {
+          "headline": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "excerpt": "NewsFeedThe killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians, with more than 176,800 wounded since October 2023. The killing continues under a so-called ceasefire and under Gadi Eisenkot’s new government.Published On 28 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৩:৫৯"
+        },
+        {
+          "headline": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+          "excerpt": "As news of the United States air strikes against Cuba reverberated on both sides of the Florida Straits, President Donald Trump took to the podium at his Mar-a-Lago resort in Palm Beach, Florida, to defend the attack.“This was a precision strike, and our military objective has been accomplished,” Trump said on Monday morning, praising the predawn operation as “masterful”.Recommended Stories list…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+          "author": "Hoda Sherif",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3279959a31-1798470037.jpg?resize=1920%2C1440",
+          "time": "রাত ৩:৫৭"
+        },
+        {
+          "headline": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+          "excerpt": "Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba was, he posted, Havana’s “offensive drone and missile program”, which he described as posing a potential maritime and aerial threat to the US.A series of less than convincing images followed: a couple of missiles, a few dozen small sea drones of uncertain viability, and a handful of small, flimsy delta-winged…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+          "author": "Dan Sabbagh",
+          "image": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1af9eaaa2d6839843dfee9660bcbbc92",
+          "time": "রাত ১:৩০"
+        },
+        {
+          "headline": "World reacts to US strikes on Cuba",
+          "excerpt": "NewsFeedProtests have erupted around the world following US strikes on Cuba, with several governments condemning the attack as a violation of international law. But the response has been divided, with Argentina and Colombia backing Washington’s actions.Published On 28 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798494827.jpg?resize=1518%2C1080&quality=80",
+          "time": "রাত ৩:৫৪"
+        },
+        {
+          "headline": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+          "excerpt": "Football clubs around Europe are bracing for what can be a make-or-break moment in their seasons as the January transfer window opens.Whether it is adding the final touches to a squad, recruiting cover for injured stars or desperately seeking reinforcements to revive a disastrous season – take note, Manchester United fans – the mid-season chance to sign players is usually a stressful and not…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+          "author": "Kevin Hand",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-14T212848Z_1549311046_UP1EM5E1NNY96_RTRMADP_3_SOCCER-SPAIN-RMA-OVI-1798473013.jpg?resize=1920%2C1440",
+          "time": "রাত ২:৪২"
+        },
+        {
+          "headline": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+          "excerpt": "Ousted prime minister seeks to return despite facing death sentence at home.Bangladesh’s deposed Prime Minister Sheikh Hasina tried to cross the border from India to her homeland.But she was turned back.Recommended Stories list of 3 itemslist 1 of 3Sheikh Hasina says return to Bangladesh could be delayedlist 2 of 3Bangladesh’s BNP is fighting the old regime with a self-inflicted handicaplist 3…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798486778.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ২:২৮"
+        },
+        {
+          "headline": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+          "excerpt": "Authorities in the town of French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.One person has died and five remain injured following a shooting at a Sikh temple in the western United States, according to authorities.The San Joaquin County Sheriff’s Office in northern California announced the death in an update on Monday.Recommended Stories list of 4…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+          "author": "By Reuters and The Associated Press",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362585131614-1798485430.jpg?resize=1920%2C1440",
+          "time": "রাত ২:২৮"
+        },
+        {
+          "headline": "Yemeni army commander leading troops against Houthis killed in Taiz",
+          "excerpt": "Major-General Hamdi Shukri was described as ‘leading the battle to break the siege of Taiz’ by the Yemeni presidency.A top Yemeni army commander leading operations against the Houthis has been killed in the southwestern city of Taiz, the internationally recognised government has said.Yemen’s presidency said in a statement on Monday that Major-General Hamdi Shukri, commander of the Fourth…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b32b94ebf9b5-1798486350.jpg?resize=1920%2C1440",
+          "time": "রাত ২:২৩"
+        },
+        {
+          "headline": "Experts say US strike on Cuba violates domestic and international law",
+          "excerpt": "The Trump administration has pushed back on assertions from legal experts and United States lawmakers that its unilateral strike on Cuba violated domestic and international law.President Donald Trump and his top officials addressed a news conference on Monday, just hours after US F-35 fighter jets dropped dozens of bombs on what the administration said were drone and missile storage…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+          "author": "Joseph Stepansky",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b32aedada38a-1798483674.jpg?resize=1920%2C1440",
+          "time": "রাত ২:০২"
+        },
+        {
+          "headline": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+          "excerpt": "NewsFeedSudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks. Addis Ababa denies the allegations. Al Jazeera’s Mikail Malik examines the evidence, competing regional interests and the risk of a wider conflict.Published On 28 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798487817.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১:৫৭"
+        },
+        {
+          "headline": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+          "excerpt": "A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River.Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface.Three of the men, two in their 50s and…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+          "author": "Nino Bucci",
+          "image": "https://i.guim.co.uk/img/media/93d708fee27cd65db11ca6642566fee0a27c4295/550_0_2784_2228/master/2784.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eb70d16ccd26f3b1130155b41f2cd37e",
+          "time": "ভোর ৫:১৪"
+        },
+        {
+          "headline": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+          "excerpt": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.Thailand’s Supreme Court has suspended 25 senators who are accused of colluding to rig the 2024 Senate election.On Monday, the court accepted a petition from the Election Commission against 77 people, including the 25 sitting senators, barring the senators from voting or attending sessions…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+          "author": "By AFP, AP and Reuters",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261211__E27N3ZZ__v1__HighRes__ThailandPolitics-1796960335_eb2cf7-1796960450.jpg?resize=1200%2C630&quality=80",
+          "time": "রাত ১২:৪১"
+        },
+        {
+          "headline": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+          "excerpt": "NewsFeed‘They will fight here and, if necessary, they will die here.’ Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike. Havana has severed diplomatic ties with Washington and suspended migrant return flights.Published On 28 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798483195.jpg?resize=1920%2C1078&quality=80",
+          "time": "রাত ১২:৪০"
+        },
+        {
+          "headline": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+          "excerpt": "A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south.NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check.Officers attended and forced entry before finding the body of the 92-year-old in a chest freezer, police said in a statement on Tuesday.A…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/b3cfbc8850353cd6bf4cb839a88c2a9c2fd9c241/642_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=69d12a3f0ced9a7a3963a2057ba09cc5",
+          "time": "রাত ৩:১৯"
+        },
+        {
+          "headline": "London has had biggest exodus of residents among global capitals, says OECD",
+          "excerpt": "London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found.There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+          "author": "Phillip Inman",
+          "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=373fcac9e73dc22ad0b7f121d20a8c47",
+          "time": "রাত ১:৩৯"
+        },
+        {
+          "headline": "Trump signs law to boost retirement benefits for combat-injured veterans",
+          "excerpt": "Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately 59,000 medically retired, combat-injured veterans, their families and caregivers.The Major Richard Star Take Care of America’s Veterans Act allows combat-wounded, medically retired veterans to receive retirement pay and disability compensation simultaneously.…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+          "author": "Keely Aouga",
+          "image": "https://i.guim.co.uk/img/media/d63818f191640d580f5f3b89760d417f3d7b34d6/654_0_4611_3689/master/4611.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=af229861579dff03e0ed84462a57b420",
+          "time": "ভোর ৪:৫৮"
+        },
+        {
+          "headline": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
+          "excerpt": "California will get drenched again this week as a series of powerful storms are predicted to wallop the state, with intense rain and snow forecasted for days, creating risks of flooding and mudslides.In coastal parts of the west, communities were braced for the return of heavy rainfall on Monday, accompanied by heavy snow in mountainous areas, particularly in northern and central California,…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
+          "author": "Sam Levin",
+          "image": "https://i.guim.co.uk/img/media/e322f5778e493596976314b529e23b5bacc6f363/335_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ea4c0429f056315c41bcc76da9a4c3a4",
+          "time": "রাত ১:২৫"
+        }
+      ],
+      "Local": [
+        {
+          "headline": "ভিক্ষুকের অ্যানালগ ব্যাংকিং",
+          "excerpt": "টা ট কা র স ভিক্ষুকের অ্যানালগ ব্যাংকিংলেখা: রব্বানী রবিকার্টুন: দীপ্ত দিপনমাদারীপুরের শিবচরে সত্তরোর্ধ্ব হালিমা বেগমের মৃত্যুর পর সরকারের দেওয়া আশ্রয়ণ প্রকল্পের তাঁর অপরিষ্কার ঘর থেকে ঘর পরিষ্কারের সময় তিন বস্তা টাকা আর ৮৪টি নতুন শাড়ি উদ্ধারের খবরে এলাকায় বেশ চাঞ্চল্যকর পরিবেশ তৈরি হয়েছে।স্থানীয় অর্থনীতিবিদেরাও নাকি বিষয়টি নিয়ে নতুন করে ভাবতে বসেছেন। সারা জীবন যিনি করুণ সুরে ‘আম্মা গো, বাবা গো,…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/fun/1new2v2swq",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2Fysn0819r%2Fvi-web.jpg.jpeg?rect=0%2C87%2C1244%2C653&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-05%2Fba39cddb-a11d-47f9-971c-1458e27d6b8e%2Faktuthamun_OG_watermark.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        },
+        {
+          "headline": "ডিম আগে না মুরগি, বিজ্ঞানীরা জানালেন প্রকৃত উত্তর",
+          "excerpt": "আসহাবিল ইয়ামিন আগে কী এসেছে, মুরগি নাকি ডিম? সাধারণভাবে আমাদের মনে হয়, এই দুটির মধ্যে কোনো একটাকে তো আগে আসতেই হবে। প্রাচীন গ্রিক দার্শনিক অ্যারিস্টটলের সময় থেকেই মানুষ এই প্রশ্ন নিয়ে মাথা ঘামাচ্ছেন। তাঁর যুক্তি ছিল, মুরগি আর ডিম হয়তো এমন এক চক্রে আটকে আছে, যেখানে একটি ছাড়া অন্যটির কথা ভাবাই যায় না। দর্শনের ভাষায় একে বলে ‘ইনফিনিট রিগ্রেস’। সহজ কথায়, এমন এক শিকল যেখানে প্রতিটি জিনিসের…",
+          "source": "Prothom Alo",
+          "link": "https://www.kishoralo.com/feature/ux7k36ijn6",
+          "author": "আসহাবিল ইয়ামিন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2Fwy3m0dl6%2Fegg-or-chicken-183342205-16x90.png?rect=0%2C23%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-06%2Fbe2d99ee-c039-4acf-a6fb-2356c69a08a6%2FKIA_OG_watermark_final.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        }
+      ],
+      "Entertainment": [
+        {
+          "headline": "ভিউয়ে এগিয়ে কার নাটক",
+          "excerpt": "২০২৬ সালে ইউটিউবে বাংলা নাটকে দর্শক টেনেছে প্রেম, পারিবারিক সম্পর্কের টানাপোড়েন আর হাস্যরসের গল্প। চলতি বছর এ পর্যন্ত প্রকাশিত নাটকগুলোর মধ্যে ভিউয়ে এগিয়ে মুহাম্মদ মোস্তফা কামাল রাজের ‘সম্পর্কের গল্প’। ভিউয়ের হিসাবে প্রথম তিনটি নাটকেই জুটি বেঁধেছেন ফারহান আহমেদ জোভান ও তানজিম সাইয়ারা তটিনী। তালিকার ১০টি কাজের মধ্যে ৫টিতে একসঙ্গে অভিনয় করেছেন তাঁরা।লেখা: ফরহাদ কাউছারচলতি বছর সবচেয়ে বেশি ভিউ পাওয়া…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/tv/vn1f5quj8p",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2F85naybbw%2Ffede04bd-c894-4540-a573-d83cc50775ff.jpg?rect=0%2C0%2C1356%2C712&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2026-12-28T15:39:51.783Z",
     "file": "runs/2026-12-28-1539.html",
     "counts": {
