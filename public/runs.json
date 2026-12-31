@@ -1,5 +1,487 @@
 [
   {
+    "dt": "2026-12-31T23:11:15.874Z",
+    "file": "runs/2026-12-31-2311.html",
+    "counts": {
+      "Local": 10,
+      "International": 25,
+      "Entertainment": 1,
+      "Tech": 4,
+      "Sports": 11
+    },
+    "grouped": {
+      "International": [
+        {
+          "headline": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+          "excerpt": "The appointment comes as current Ambassador Mike Waltz prepares to leave his UN post for a new role in the White House.United States President Donald Trump has appointed Environmental Protection Agency (EPA) administrator Lee Zeldin to serve as acting US ambassador to the United Nations, adding another senior role to one of his cabinet members’ portfolios.Trump announced the selection in a post…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+          "author": "Evan Semones",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=1920%2C1440",
+          "time": "ভোর ৪:২৭"
+        },
+        {
+          "headline": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+          "excerpt": "NewsFeedUN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Gadarif, Sudan, that killed Al Jazeera cameraman Eltayib Hassan and two others. The UN called for a prompt, independent investigation and reaffirmed the protection of journalists under international law.Published On 31 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৩:১৭"
+        },
+        {
+          "headline": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+          "excerpt": "NewsFeedAl Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref, eastern Sudan. The network condemned his killing, called for an independent investigation and pledged to continue reporting from Sudan.Published On 31 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798733495.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১০:১২"
+        },
+        {
+          "headline": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+          "excerpt": "Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations.The announcement comes after Trump appointed Mike Waltz, the outgoing UN ambassador, to become the next White House Press secretary. Waltz is due to take up his role as Trump’s third press secretary of his second term on 1…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+          "author": "Keely Aouga",
+          "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fd1027e866de337ec5d1febd754a9334",
+          "time": "ভোর ৪:৪৮"
+        },
+        {
+          "headline": "Lula excludes former environment minister from new cabinet",
+          "excerpt": "The Brazilian president said environmentalist Marina Silva was ‘tired’, an assessment she disputes.Brazilian President Luiz Inacio Lula da Silva has shared updated details on which ministers will serve in his government when he begins a new term on January 5.Notable among the appointments shared on Wednesday is the absence of Marina Silva, a former environment minister who helped spearhead…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b36b42edfd9-1798747183.jpg?resize=1920%2C1440",
+          "time": "রাত ২:৫৬"
+        },
+        {
+          "headline": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+          "excerpt": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.Twenty-three Pakistani soldiers and 45 fighters have been killed in clashes in the provinces of Balochistan and Khyber Pakhtunkhwa, the military says.Eighteen of the soldiers died when fighters using armed quadcopters attacked a security post in Ani, north of Noshki in Balochistan,…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+          "author": "By AFP",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2022/02/PAKISTAN-NOSHKI-PANJGUR-1000x562-1.jpg?resize=1200%2C675",
+          "time": "রাত ২:৪৬"
+        },
+        {
+          "headline": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+          "excerpt": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.Authorities in Colombia have said two soldiers were killed in a drone attack by a dissident faction of rebels, a day after another armed group was blamed for drone attacks that killed three soldiers.The two soldiers “were murdered in a terrorist attack using explosives dropped from…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+          "author": "Umar Farooq",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/afp_6a9c632cd826-1788633900.jpg?resize=1920%2C1440",
+          "time": "রাত ২:৩৪"
+        },
+        {
+          "headline": "Gurez avalanche in Kashmir region reported days after it struck",
+          "excerpt": "Tourists evacuated as locals remain trapped in Kashmir’s Gurez regionNewsFeedRescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27. Journalist Zafar Choudhary says delayed reporting and the authorities’ focus on evacuating tourists may have contributed to local residents remaining trapped.Published On 31 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798748554.jpg?resize=1536%2C1080&quality=80",
+          "time": "রাত ২:২৮"
+        },
+        {
+          "headline": "Cities across the world are welcoming 2027",
+          "excerpt": "NewsFeedFrom fireworks over Sydney Harbour to ringing bells in Japan to rid people of their worldly desires, people around the world are celebrating the arrival of 2027.Published On 31 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798747912.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ২:১৪"
+        },
+        {
+          "headline": "Cuba releases dissident arrested shortly after US attack on Havana base",
+          "excerpt": "Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents.Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.Security forces had detained Cuesta on Monday shortly after US jets bombed a naval…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+          "author": "Rory Carroll",
+          "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c50a37e34278a718a0e2015aa9bfb980",
+          "time": "রাত ১২:২৪"
+        },
+        {
+          "headline": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+          "excerpt": "NewsFeedDevotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins to symbolically leave misfortune behind and welcome 2027. Known as ‘Norn Long Sop’, the annual ceremony represents spiritual rebirth and hopes for good fortune.Published On 31 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798746787.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১:৫৩"
+        },
+        {
+          "headline": "Cuba opposition leader released after 57-hour detention, NGO says",
+          "excerpt": "Under mounting pressure to account for his disappearance, Cuban authorities move Manuel Cuesta Morua from incommunicado police custody to indefinite house arrest.Cuban authorities have freed prominent opposition leader Manuel Cuesta Morua just days after security forces detained him and several other dissidents after the United States conducted air attacks on the island, according to Cubalex, a…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+          "author": "Hoda Sherif",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36824e302d-1798734414.jpg?resize=1920%2C1440",
+          "time": "রাত ১:৪২"
+        },
+        {
+          "headline": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+          "excerpt": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.Israel is imposing living conditions on Palestinians in Gaza that are “increasingly incompatible with their survival as a group”, the UN Human Rights Office in Palestine has said, while continuing its “violent annexation project” in the occupied West Bank.In a year-end statement…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363654988019-1798614614.jpg?resize=1920%2C1440",
+          "time": "রাত ১:২৫"
+        },
+        {
+          "headline": "Could the war in Sudan spread beyond its borders?",
+          "excerpt": "Inside StoryTensions between Khartoum and Addis Ababa are surging.Fighting has been intensifying in Sudan – and it’s raising concerns that the war could expand beyond its borders.The paramilitary Rapid Support Forces (RSF) has been upping its attacks against the Sudanese army in the east.Khartoum says those operations were carried out from Ethiopia and is warning of retaliation. Addis Ababa…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১:২৪"
+        },
+        {
+          "headline": "In rare move, Trump administration continues TPS legal status for Ukraine",
+          "excerpt": "The US has ended Temporary Protected Status for 15 countries as part of Trump’s controversial immigration enforcement initiative.The administration of President Donald Trump has allowed a special immigration status for Ukrainian citizens living in the United States to continue, after moving to end the protections for 15 other countries.In a notice posted on Thursday, the US Citizenship and…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+          "author": "Joseph Stepansky",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36970008119-1798739712.jpg?resize=1920%2C1440",
+          "time": "রাত ১:১৮"
+        },
+        {
+          "headline": "FCC approves second US data centre project in space",
+          "excerpt": "US regulator approves Starcloud’s plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.The United States Federal Communications Commission (FCC) is closing out the year by approving another space-based data centre project.On Thursday, the FCC gave Starcloud, a two-year-old technology start-up based in Washington state, the green light to deploy up to 88,000 satellites…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+          "author": "Andy Hirschfeld",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=1920%2C1440",
+          "time": "রাত ১:০৫"
+        },
+        {
+          "headline": "Trump signs law targeting Chinese vehicle technology over US security fears",
+          "excerpt": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.President Donald Trump has signed a new bill largely banning vehicles from China and other foreign adversaries from being sold in the United States until at least the 2040s.The Connected Vehicle Security Act, signed on Wednesday, takes aim at modern vehicles that connect to the…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+          "author": "Evan Semones",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b367e82-1798733442.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:২০"
+        },
+        {
+          "headline": "Cuba deploys military vehicle in Havana after US strike",
+          "excerpt": "Skip linksSkip to Content Live Navigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored Content Live Navigation menuUS-Cuba crisisUS launches military strikeWhat we knowWorld reactionWhat are Cuba’s options?Cuba…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798740944.jpg?resize=1620%2C1080&quality=80",
+          "time": "রাত ১২:১৬"
+        },
+        {
+          "headline": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+          "excerpt": "Beirut, Lebanon – As Israeli attacks and Hezbollah protests continue in Lebanon, pressure is growing on the country’s military from all sides.The Lebanese Armed Forces (LAF) are tasked with disarming the Iranian-backed group Hezbollah, an increasingly divisive and fraught job as Israel occupies about 700 square kilometres (270 square miles) of land in southern Lebanon.Recommended Stories list of…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+          "author": "Justin Salhani",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31520e9731-1798394382.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:১৩"
+        },
+        {
+          "headline": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+          "excerpt": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.Fireworks have lit up the skies over New Zealand and Australia as people around the world celebrate the arrival of 2027.The Pacific island nation of Kiribati led the way on Thursday, December 31, with Kiritimati, also known as Christmas Island, among the first places to enter the new…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+          "author": "By News Agencies",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T171032Z_1677979885_RC24JPANHCDW_RTRMADP_3_NEW-YEAR-THAILAND-1798737945.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:০১"
+        },
+        {
+          "headline": "2026 in review: Wars, elections and the year’s biggest stories",
+          "excerpt": "NewsFeedFrom the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine conflict, 2026 was marked by major geopolitical shifts, political upheaval and humanitarian crises.\nA look back at the moments that shaped the year around the world.Published On 31 Dec 2026",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798736726.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১১:০৬"
+        },
+        {
+          "headline": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+          "excerpt": "Former leader sentenced for bribes paid by Brazilian construction giant Odebrecht during tenure from 2009 to 2014.Panama’s former President Ricardo Martinelli has been sentenced to 10 years in prison for money laundering as part of a bribery scheme involving Brazilian construction giant Odebrecht.A Panamanian court issued the ruling, according to an announcement on Wednesday, with 10 others also…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+          "author": "By AFP and The Associated Press",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36763a7d13-1798731322.jpg?resize=1920%2C1440",
+          "time": "রাত ১০:৫৮"
+        },
+        {
+          "headline": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+          "excerpt": "Thousands of Nicaraguans have fled south to Costa Rica to escape government repression. But watchdogs fear violence has followed them in exile.Roberto Samcam was assassinated in a small apartment building in the Moravia district of San Jose, Costa Rica [Euan Wallace/Al Jazeera]Roberto Samcam was assassinated in a small apartment building in the Moravia district of San Jose, Costa Rica [Euan…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+          "author": "Euan Wallace",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/DSC01229-1797395710.jpg?resize=1920%2C1440",
+          "time": "রাত ১০:৩৩"
+        },
+        {
+          "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "excerpt": "Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz.The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "author": "Jillian Ambrose",
+          "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2125a90bd0aae008a2e2bf9ed48ad95a",
+          "time": "রাত ১১:০৫"
+        },
+        {
+          "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+          "excerpt": "BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027.Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027.The telecoms giant said it was also continuing to invest in its iconic red phone boxes while reviewing its wider phone box estate through…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+          "author": "Nadeem Badshah",
+          "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=016138df86b6db2fc2cdf9e7c4eca285",
+          "time": "রাত ১২:০৯"
+        }
+      ],
+      "Local": [
+        {
+          "headline": "ভারতের অঙ্গরাজ্য হওয়ার জন্য দেশ স্বাধীন করিনি: আবদুস সালাম",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাসাবেক প্রধানমন্ত্রী খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী উপলক্ষে জিয়া মঞ্চ আয়োজিত অনুষ্ঠানে ঢাকা দক্ষিণ সিটি করপোরেশনের প্রশাসক আবদুস সালাম। বৃহস্পতিবার রাজধানীর নয়াপল্টনে বিএনপির কেন্দ্রীয় কার্যালয়ের সামনেছবি: সংগৃহীতভারতের সঙ্গে বন্ধুত্বপূর্ণ সম্পর্ক চাইলেও কোনো ধরনের প্রভুত্ব মেনে নেওয়া হবে না বলে মন্তব্য করেছেন ঢাকা মহানগর দক্ষিণ বিএনপির আহ্বায়ক ও ঢাকা দক্ষিণ সিটি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/politics/r90m8n1dpx",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F5h8d4ab3%2FAbdus-Salam-01.jpeg?rect=0%2C0%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:৫৯"
+        },
+        {
+          "headline": "ঢাকা বিশ্ববিদ্যালয়ের হলে ঝুলন্ত অবস্থায় শিক্ষার্থীকে উদ্ধার, হাসপাতালে নেওয়ার পর মৃত ঘোষণা",
+          "excerpt": "প্রতিবেদক ঢাকা বিশ্ববিদ্যালয়ঢাকা বিশ্ববিদ্যালয়ের কবি জসীমউদ্‌দীন হলের একটি কক্ষ থেকে ঝুলন্ত অবস্থায় এক শিক্ষার্থীকে উদ্ধার করেছেন সহপাঠীরা। পরে ঢাকা মেডিকেল কলেজ হাসপাতালে নেওয়া হলে চিকিৎসক তাঁকে মৃত ঘোষণা করেন। বৃহস্পতিবার দিবাগত রাতে এ ঘটনা ঘটে।ওই শিক্ষার্থীর নাম মেহেদী হাসান। তিনি বিশ্ববিদ্যালয়ের ম্যানেজমেন্ট বিভাগের ২০২০-২১ শিক্ষাবর্ষের শিক্ষার্থী। তাঁর বাড়ি গোপালগঞ্জের মুকসুদপুর এলাকায়। তবে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/capital/88310quw9k",
+          "author": "প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo%2Fimport%2Fmedia%2F2017%2F08%2F18%2F7f5d1edb8552aedeb9fb0a48e86d8e3d-5996e94ebf1d6.jpg?rect=0%2C30%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:৪২"
+        },
+        {
+          "headline": "গোপালগঞ্জ হয়ে ১১ জেলার যান \nচলাচল স্বাভাবিক, ফিরছে স্বস্তি",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকামহাসড়কে নিরাপত্তা নিশ্চিত করতে টহল দিচ্ছেন আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সদস্যরা। গতকাল সকালে ঢাকা-বরিশাল মহাসড়কের মাদারীপুরের টেকেরহাট অংশেছবি: প্রথম আলোমহাসড়ক থেকে সরছে গাছের গুঁড়ি ও বালুর স্তূপ। বাসের কাউন্টারে এসেছে যাত্রী, দোকানে ফিরছেন ক্রেতারা। শেখ হাসিনার দেশে ফেরার ঘোষণা ঘিরে অনেকটা স্থবির হয়ে পড়া দক্ষিণ ও দক্ষিণ-পশ্চিমের বেশ কয়েকটি এলাকায় জনজীবন স্বাভাবিক হতে শুরু…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/m5zs22efci",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fem3q5r0a%2FCapture.PNG?rect=0%2C32%2C1093%2C574&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:৩৬"
+        },
+        {
+          "headline": "প্রবাসী আয় কমায় ও ডলার বিক্রির কারণে রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকামার্কিন ডলারফাইল ছবিদেশের বৈদেশিক মুদ্রার রিজার্ভ আরও কমেছে। রেমিট্যান্স তথা প্রবাসী আয় কমে যাওয়ার পাশাপাশি বাংলাদেশ ব্যাংক বৈদেশিক মুদ্রার রিজার্ভ বা মজুত থেকে মার্কিন ডলার বিক্রি অব্যাহত রাখায় এমনটি হয়েছে। নিট বা প্রকৃত রিজার্ভ কমে এখন ২৮ বিলিয়ন বা ২ হাজার ৮০০ কোটি ডলারে নেমে এসেছে।আন্তর্জাতিক মুদ্রা তহবিলের (আইএমএফ) হিসাবপদ্ধতি বিপিএম৬ অনুযায়ী, আজ বৃহস্পতিবার রিজার্ভ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/bank/ftgb70e8ks",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-09-15%2Fa25kk0eg%2F10.avif?rect=0%2C44%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:২২"
+        },
+        {
+          "headline": "ক্র্যাবের সভাপতি আলাউদ্দিন, \nসাধারণ সম্পাদক সিরাজুল",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাআলাউদ্দিন আরিফ (চশমা পরিহিত) ও সিরাজুল ইসলাম (ডানে)ছবি: প্রথম আলোবাংলাদেশ ক্রাইম রিপোর্টার্স অ্যাসোসিয়েশনের (ক্র্যাব) ২০২৭ মেয়াদের কার্যনির্বাহী কমিটির সভাপতি নির্বাচিত হয়েছেন আমার দেশ পত্রিকার বিশেষ প্রতিনিধি আলাউদ্দিন আরিফ। সাধারণ সম্পাদক নির্বাচিত হয়েছেন দৈনিক যুগান্তরের বিশেষ প্রতিনিধি সিরাজুল ইসলাম।বৃহস্পতিবার নির্বাচনের ফল ঘোষণা করা হয়। এর আগে সকাল ৯টা থেকে বিকেল ৪টা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/n87obtljip",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fzk53leod%2Fcrab.jpeg?rect=0%2C145%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:২১"
+        },
+        {
+          "headline": "ডিকাবের সভাপতি রাশেদ মেহেদী, সা. সম্পাদক আশিকুর",
+          "excerpt": "কূটনৈতিক প্রতিবেদক ঢাকারাশেদ মেহেদী ও মো. আশিকুর রহমানছবি: সংগৃহীতডিপ্লোমেটিক করেসপনডেন্টস অ্যাসোসিয়েশন বাংলাদেশের (ডিকাব) নতুন সভাপতি হয়েছেন ভিউজ বাংলাদেশের রাশেদ মেহেদী। সাধারণ সম্পাদক নির্বাচিত হয়েছেন এটিএন নিউজের মো. আশিকুর রহমান (অপু)। বৃহস্পতিবার জাতীয় প্রেসক্লাবে নির্বাচন শেষে ২০২৭ সালের জন্য ১১ সদস্যের নতুন কার্যনির্বাহী কমিটির ঘোষণা দেওয়া হয়।ডিকাবের কার্যনির্বাহী কমিটির অন্যরা হচ্ছেন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/vohac209i0",
+          "author": "কূটনৈতিক প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F81afmhwg%2FUntitled-2.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:১৭"
+        },
+        {
+          "headline": "আতশবাজির আলোর ঝলকানিতে নতুন বর্ষবরণ",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকানিষেধাজ্ঞা উপেক্ষা করে খ্রিষ্টীয় নতুন বছরকে বরণ করতে আতশবাজি ও ফানুস উড়িয়ে উৎসবে মেতে ওঠেন ঢাকাবাসী। পুরান ঢাকার শাঁখারীবাজার, ঢাকা, ১ জানুয়ারি ২০২৭ছবি: দীপু মালাকারমধ্যরাতে আতশবাজির আলোর ঝলকানিতে খ্রিষ্টীয় নতুন বছর ২০২৭ কে বরণ করে নিলেন ঢাকার বাসিন্দারা। বৃহস্পতিবার রাত ১২টা বাজতেই আতশবাজি আর ফানুসে রঙিন হয়ে ওঠে মধ্যরাতের আকাশ।সাম্প্রতিক বছরগুলোর মতো এবারও নতুন বছর বরণ করে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/capital/afl5oo608e",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fcg36zl77%2FDhaka-New-Year-01.jpeg?rect=0%2C113%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:০৭"
+        },
+        {
+          "headline": "প্রপদ কার্যালয়, পাঠক সমাবেশ ও জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে হামলা একই সুতায় গাঁথা",
+          "excerpt": "গণতান্ত্রিক অধিকার কমিটির বিবৃতি প্রপদ কার্যালয়, পাঠক সমাবেশ ও জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে হামলা একই সুতায় গাঁথানিজস্ব প্রতিবেদক ঢাকাগণতান্ত্রিক অধিকার কমিটিছবি: ফেসবুক থেকেঢাকা বিশ্ববিদ্যালয়ে প্রগতির পরিব্রাজক দলের (প্রপদ) কার্যালয় দখল ও তা ঘিরে হামলা, শাহবাগে বই বিক্রির প্রতিষ্ঠান পাঠক সমাবেশে হামলা এবং জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের অধ্যাপক রেজওয়ানা করিম স্নিগ্ধার কক্ষে তালা দেওয়া ও…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/uifockxpa2",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-12-19%2Fulzbxw1w%2F%E0%A6%97%E0%A6%A3%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF.avif?rect=0%2C34%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১:২৪"
+        },
+        {
+          "headline": "৪০ বছর পর ঢাকা বিশ্ববিদ্যালয়ে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
+          "excerpt": "প্রতিবেদক ঢাকা বিশ্ববিদ্যালয়বিএনপির মুন্সিগঞ্জ-৩ আসনের সংসদ সদস্য কামরুজ্জামান রতনছবি: কামরুজ্জামান রতনের ফেসবুক থেকে নেওয়াদীর্ঘ চার দশক পর ঢাকা বিশ্ববিদ্যালয়ে আবার ভর্তি হয়েছেন মুন্সিগঞ্জ-৩ আসনের সংসদ সদস্য কামরুজ্জামান রতন। তিনি এখন বিশ্ববিদ্যালয়ের ইতিহাস বিভাগে প্রথম বর্ষে (২০২৬-২৭ শিক্ষাবর্ষে) ক্লাস শুরু করবেন বলে জানিয়েছেন ঢাকা বিশ্ববিদ্যালয়ের রেজিস্ট্রার মুনসী শামসুদ্দিন আহমদ।এ বিষয়ে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/zhkv7ik5pj",
+          "author": "প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fa9z8pic3%2FKamrujjaman-Ratan-01.jpg?rect=0%2C140%2C2024%2C1063&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১:২৩"
+        },
+        {
+          "headline": "মা হচ্ছেন তাসনিম জারা, নিজেই জানালেন ফেসবুকে",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকানিজের মা হওয়ার খবর জানিয়ে ফেসবুকে এই ছবি পোস্ট করেছেন তাসনিম জারা    ছবি: তাসনিম জারার ফেসবুক পোস্ট থেকে নেওয়াছবি: তাসনিম জারার ফেসবুক পোস্ট থেকে নেওয়ামা হচ্ছেন চিকিৎসক ও তরুণ রাজনীতিক তাসনিম জারা। সামাজিক যোগাযোগমাধ্যম ফেসবুকে তিনি নিজেই এ খবর জানিয়েছেন। অনাগত সন্তান, স্বামী খালেদ সাইফুল্লাহ ও নিজের জন্য সবার কাছে দোয়া চেয়েছেন তাসনিম জারা।বৃহস্পতিবার (৩১ ডিসেম্বর) রাতে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/i2tllx6xts",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fz68an8bl%2FTasnim-Jara-01.jpg?rect=0%2C389%2C2048%2C1075&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১:০২"
+        }
+      ],
+      "Entertainment": [
+        {
+          "headline": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করছে বিশ্ব",
+          "excerpt": "বৃহস্পতিবার যা যা ঘটেছে:\n      বর্ণিল নানান আয়োজনে বিশ্বব্যাপী ইংরেজি ২০২৭ সালকে স্বাগত জানানো শুরু হয়েছে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগেই ইংরেজি নতুন বছরকে স্বাগত জানান প্রশান্ত মহাসাগরীয় কিছু দ্বীপের বাসিন্দারা। এশিয়া মহাদেশের মধ্যে নতুন বছরকে প্রথম স্বাগত জানিয়েছে জাপান, দক্ষিণ কোরিয়া, উত্তর কোরিয়া, পালাউ।\n    \n      ইংরেজি নববর্ষবরণ ঘিরে ঢাকায় আতশবাজি, পটকা, ফানুস ও গ্যাস…",
+          "source": "BBC Bangla Entertainment",
+          "link": "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/250f/live/e61d1a30-0531-11f2-99bc-6bc8f8b395ce.jpg",
+          "time": ""
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "The men's footballers who could be on the move in January",
+          "excerpt": "First of all, we'll start with the players who need a move if they want to play regular football again.Alejandro Garnacho's loan move from Chelsea to Aston Villa has been an unmitigated failure.The 22-year-old Argentine winger's move would become permanent for £43m if certain criteria are met - and it seems as if Villa probably won't play him again to make sure that doesn't happen.He has played…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+          "author": "Emlyn Begley",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+          "time": "রাত ১:০৭"
+        },
+        {
+          "headline": "India, Great Britain among direct qualifiers for 2028 Olympic cricket",
+          "excerpt": "US women’s team miss out on home Olympics\n      \n  \n\n                  \n              Published : 1 January 2027\n            \n          \n          •\n                Updated : 1 January 2027, 02:08\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tStar Sports Report\n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nThe International Cricket Council…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/india-great-britain-among-direct-qualifiers-2028-olympic-cricket-4374936",
+          "author": "Star Sports Report",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/LA%2028.png",
+          "time": "রাত ২:০৮"
+        },
+        {
+          "headline": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+          "excerpt": "Image source, Getty ImagesImage caption, JJ Gabriel reached a verbal agreement to join Real Madrid in November BySimon StoneManchester United reporter and Lorraine McKennaBBC Sport JournalistJJ Gabriel says he is \"fulfilling a dream\" after Real Madrid agreed to sign the highly rated forward from Manchester United on a three-year contract.The 16-year-old, who has never played competitive senior…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+          "author": "Simon Stone, Lorraine McKenna, Simon Stone",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
+          "time": "রাত ১০:২৮"
+        },
+        {
+          "headline": "A Shot at recognition",
+          "excerpt": "Football gives Santals a chance to shine\n      \n  \n\n                  \n              Published : 1 January 2027\n            \n          \n          •\n                Updated : 1 January 2027, 02:11\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tAtique Anam\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tRangatungi United Football Academy founder…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/shot-recognition-4374856",
+          "author": "Atique Anam",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Tajul%20Islam%20.jpg",
+          "time": "রাত ১:২৮"
+        },
+        {
+          "headline": "Everton to open talks with Espanyol striker Fernandez",
+          "excerpt": "Espanyol have granted Everton permission to speak with Spain striker Roberto Fernandez about a move in January.With a release clause of £29m, the 24-year-old has been a target for several clubs, including Manchester United and Tottenham.Everton have made a commitment to a bid that triggers the clause, although no formal offer has yet been submitted.However, the commitment means Espanyol will…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+          "author": "Giulia Bould, Emma Smith",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
+          "time": "রাত ২:০৩"
+        },
+        {
+          "headline": "Mahmudullah-led Acme finish D3 T20 campaign without a win",
+          "excerpt": "Mahmudullah-led Acme ended their inaugural campaign in the D3 T20 Trophy on a disappointing note, suffering a four-wicket defeat to Bluestar in their final league match at the Sher-e-Bangla National Cricket Stadium in Mirpur on Thursday to finish the tournament without a single win from five matches.\n  \n\nAcme had already been eliminated from playoff contention after losing their first four…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/mahmudullah-led-acme-finish-d3-t20-campaign-without-win-4374776",
+          "author": "Sports Reporter",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/D3%20T20.jpeg",
+          "time": "রাত ১২:১১"
+        },
+        {
+          "headline": "From Christmas gloom to New Year hope",
+          "excerpt": "“No better way to finish 2026,” said Manchester United coach Mauricio Pochettino after his side signed off the year with a 2-0 Premier League victory over Sunderland at home on Wednesday.\n  \n\nThat optimism would have seemed far-fetched just a week ago, when United hit rock bottom, sitting 20th in the Premier League at Christmas for the first time in 90 years.Having won just one of his first…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/christmas-gloom-new-year-hope-4374681",
+          "author": "Agencies",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/AFP__20261230__E3NZ4RA__v1__HighRes__FblEngPrManUtdSunderland.jpg",
+          "time": "রাত ১০:১৫"
+        },
+        {
+          "headline": "Black football pioneer Stacey dies aged 82",
+          "excerpt": "A speedy right-footed left-back, Stacey would spend almost three years at Wrexham, playing in nearly every position for the fourth-tier club, including as an emergency goalkeeper.Ipswich signed him to play centre-half in the First Division, paying £25,000 in September 1968, and he made his debut against Liverpool. It lasted just 30 minutes before injury ended his afternoon, earning the sympathy…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
+          "time": "রাত ১:৪৮"
+        },
+        {
+          "headline": "Everton aiming to have new owners by summer 2027",
+          "excerpt": "David Moyes also returned to Everton for a second stint as manager during TFG's tenure and his contract runs out in the summer. The timeframe for a takeover would also allow a new owner to decide on the Scot's future.Moyes, 63, has steered Everton to a Carabao Cup semi-final meeting with Manchester City this season, but they have just four wins in 18 Premier League games.Nevertheless he retains…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+          "author": "Giulia Bould",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
+          "time": "রাত ১১:০১"
+        },
+        {
+          "headline": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
+          "excerpt": "Jockey Billy Loughnane capped off a remarkable 2026 with a stunning five-timer at Lingfield, extending his tally to 312 winners for the calendar year - and a record 48 wins in the month of December.The 20-year-old Irishman's latest achievement came a day after he rode four winners at Newcastle to surpass AP McCoy's 2002 record mark by reaching 307 victories.Loughnane won the opener on Thursday…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9a6a/live/95ae4100-0559-11f2-8cd0-b516bacf533e.jpg",
+          "time": "রাত ৩:০২"
+        },
+        {
+          "headline": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+          "excerpt": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig increase asking price for Antonio Nusa, Bayern Munich officially inform Liverpool of Rio Ngumoha interest.Arsenal are emerging as serious rivals to Chelsea to sign Bournemouth's England midfielder Alex Scott, 23, in January. (Talksport), externalBut Arsenal have been dealt a blow in their attempts to sign winger Antonio Nusa, 21, as RB Leipzig…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+          "time": "রাত ২:৩৯"
+        }
+      ],
+      "Tech": [
+        {
+          "headline": "What made California storms bad enough to postpone the Rose Parade",
+          "excerpt": "Skip to main contentThis is no ordinary storm system.This is no ordinary storm system.by  Justine CalmaDec 31, 2026, 7:24 PM UTCJustine Calma is a senior science reporter covering energy and the environment with more than a decade of experience. She is also the host of Hell or High Water: When Disaster Hits Home, a podcast from Vox Media and Audible Originals.California is reeling from…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "author": "Justine Calma",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0%2C10.736894961026%2C100%2C78.526210077947&w=1200",
+          "time": "রাত ১:২৪"
+        },
+        {
+          "headline": "Are Googlebooks powerful enough to replace your daily laptop?",
+          "excerpt": "The answer is \"maybe.\" It all depends on how you use your laptop.\n            \n\n    \n                \n                \n                \n                Google seemed poised to shake up the computer industry when it announced Android-based Googlebook laptops in early 2026. Unfortunately, while the first five laptops debuted in September with undeniably nice hardware, reviews were mixed. Android…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+          "author": "Max Miller",
+          "image": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg",
+          "time": "রাত ৩:০০"
+        },
+        {
+          "headline": "Honor confirms its wide foldable will debut at MWC 2027",
+          "excerpt": "Honor’s first wide foldable is expected to be called the Magic V7, replacing the taller form factor the series has been known for.\n\n\n\nHonor CEO Li Jian took to the Chinese social media network Weibo to share the company’s recent achievements, including an upgrade to the Honor Robot Phone and a tease of what’s coming this spring. As we surmised from yesterday’s Honor Magic V7 leak, the company…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+          "author": "Nicholas Sutrich",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/weibo-9.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১:০৯"
+        },
+        {
+          "headline": "5 free diagnostic apps any PC owner can use",
+          "excerpt": "Monitor your hardware, troubleshoot crashes and check how your drives are…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+          "author": "Max Miller",
+          "image": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg",
+          "time": "রাত ১১:৪৫"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2026-12-31T13:56:04.273Z",
     "file": "runs/2026-12-31-1356.html",
     "counts": {
