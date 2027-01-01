@@ -1,5 +1,874 @@
 [
   {
+    "dt": "2027-01-01T05:32:44.385Z",
+    "file": "runs/2027-01-01-0532.html",
+    "counts": {
+      "Local": 42,
+      "International": 30,
+      "Entertainment": 6,
+      "Tech": 5,
+      "Sports": 11
+    },
+    "grouped": {
+      "Local": [
+        {
+          "headline": "ঢালিউড সালতামামি: বছরের সফল সিনেমা কোনটি, সেরা অভিনয়শিল্পী কারা",
+          "excerpt": "0পরবর্তী ভিডিওভিডিও থেকে আরও দেখুনসিনেমাঢালিউডঢাকাই সিনেমাসেরা সিনেমাসালতামামি ২০২৬সালতামামিপরবর্তী ভিডিও",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/entertainment/c5p578imei",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fu1985bd1%2FWEB.jpg?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১১:০০"
+        },
+        {
+          "headline": "ঢালিউড সালতামামি: বছরের সফল সিনেমা কোনটি, সেরা অভিনয়শিল্পী কারা",
+          "excerpt": "বিনোদনঢালিউড সালতামামি: বছরের সফল সিনেমা কোনটি, সেরা অভিনয়শিল্পী কারাপ্রথম আলোকে নির্ভরযোগ্য সূত্র হিসেবে পেতে হলেএখানে ক্লিক করুনপ্রথম আলোর খবর পেতে গুগল নিউজ চ্যানেল ফলো করুনবিনোদন থেকে আরও পড়ুন",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/entertainment/snro22jbgv",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fu1985bd1%2FWEB.jpg?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১১:০০"
+        },
+        {
+          "headline": "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
+          "excerpt": "0",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/z7et4ojtiu",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fmg1o7ir9%2FWEB-Recovered.jpg?rect=0%2C57%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
+          "excerpt": "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/i77zqt3v5r",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fmg1o7ir9%2FWEB-Recovered.jpg?rect=0%2C57%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
+          "excerpt": "বাংলাদেশঅতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়প্রথম আলোকে নির্ভরযোগ্য সূত্র হিসেবে পেতে হলেএখানে ক্লিক করুনপ্রথম আলোর খবর পেতে গুগল নিউজ চ্যানেল ফলো করুনবাংলাদেশ থেকে আরও পড়ুন",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/md5p6bsnjx",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fibghcnvk%2FWEB.jpg?rect=0%2C57%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
+          "excerpt": "0পরবর্তী ভিডিওভিডিও থেকে আরও দেখুননওগাঁপাখিপরিযায়ী পাখি",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/video/bangladesh/q926448rcf",
+          "author": "ভিডিও ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fibghcnvk%2FWEB.jpg?rect=0%2C57%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "‘মাসের শুরুতে এক হিসাব করি, মাসের শেষ দিকে এসে আর তা মেলে না’",
+          "excerpt": "লেখা: মাসুমা রুনা, গৃহিণী, বাগেরহাটমাসুমা রুনাদেশের অর্থনীতির ছোট-বড় প্রতিটি সিদ্ধান্তের প্রভাব পড়ে আমাদের রান্নাঘরে। প্রতিদিন সকালে রান্নার পরিকল্পনা করার আগে এখন বাজারের কথা ভাবতে হয়। কোন মাছের দাম কত, আজ কোন সবজি কেনা যায়, চাল-তেলের দাম কতটা বেড়েছে—এসব হিসাব করতে করতেই দিনের শুরু হয়। মাসের শুরুতে এক হিসাব করি, মাসের শেষ দিকে এসে আর তা মেলে না।একজন সাধারণ গৃহিণী হিসেবে নতুন বছরে আমার চাওয়া,…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/g19hgbdzc5",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fw9kd6yhp%2FRuna.jpg?rect=0%2C28%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১১:০৯"
+        },
+        {
+          "headline": "পদ্মা ব্যাংক যেভাবে ডুবল",
+          "excerpt": "পদ্মা ব্যাংক পিএলসি লোগোরাজনৈতিক বিবেচনায় ২০১৩ সালে সাবেক ফারমার্স ব্যাংকের অনুমোদন দিয়েছিল বাংলাদেশ ব্যাংক। শুরু থেকেই নানা অনিয়ম করেও রাজনৈতিক ক্ষমতার অপব্যবহারে টিকে ছিল ব্যাংকটি। প্রতিষ্ঠার সময় ব্যাংকটির চেয়ারম্যান ছিলেন তৎকালীন আওয়ামী লীগ সরকারের স্বরাষ্ট্রমন্ত্রী মহীউদ্দীন খান আলমগীর। তিনি প্রভাব খাটিয়ে জলবায়ু তহবিলসহ সরকারের বিভিন্ন প্রতিষ্ঠান থেকে এই ব্যাংকে টাকা নিয়ে আসেন।বিভিন্ন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/bank/s4li5ne5tj",
+          "author": "শেখ আবদুল্লাহ, সানাউল্লাহ সাকিব",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2F5yzp4m5k%2FPadma-Bank-1.jpg?rect=0%2C9%2C707%2C371&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১১:০২"
+        },
+        {
+          "headline": "দুর্বল ব্যাংক বাঁচিয়ে রেখে লাভ নেই",
+          "excerpt": "পদ্মা ব্যাংকের অবসায়ন দুর্বল ব্যাংক বাঁচিয়ে রেখে লাভ নেইলেখা: মুস্তফা কে মুজেরীমুস্তফা কে মুজেরীঅর্থনৈতিক উন্নয়নে শক্তিশালী, প্রতিযোগিতাসক্ষম ও উন্নয়নমুখী ব্যাংক খাতের বিকল্প নেই। কিন্তু দেশের বর্তমান ব্যাংক খাতের বাস্তবতা এই প্রত্যাশার সঙ্গে সংগতিপূর্ণ নয়। দীর্ঘদিনের অনিয়ম, সুশাসনের ঘাটতি, খেলাপি ঋণের বিস্তার ও ঋণ বিতরণে রাজনৈতিক ও গোষ্ঠীগত প্রভাবের কারণে অনেক ব্যাংক এখন আর্থিকভাবে দুর্বল হয়ে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/analysis/j7a7bx4v6c",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fjo1az0hf%2Fk-mojuri.jpeg?rect=0%2C0%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১১:০০"
+        },
+        {
+          "headline": "ব্ল্যাক ইজ দ্য লুক, গোল্ডেন ইজ দ্য মুড: বছর শেষে ব্রেথটেকিং লুকে সাফা",
+          "excerpt": "বছর শেষে চমক দিলেন ফ্যাশনিস্তা অভিনেত্রী সাফা কবির। ব্ল্যাক ইজ দ্য লুক, গোল্ডেন ইজ দ্য মুড; এই ক্যাপশনে ব্রেথটেকিং লুকের কিছু ছবি শেয়ার করেছেন তিনি। ১/৫কালো আর সোনালিতে রাজকীয় আমেজের গাউন পরেছেন সাফা, তাতে থাই স্লিট ডিজাইন। পায়ে বেইজ পাম্প হিলস।বিজ্ঞাপন২/৫নিপুণ হাতে করা কারুকাজে ট্র্যাডিশনাল নকশা। আর কাটআউট ডিজাইনে বোল্ড ওয়েস্টার্ন টাচ। প্রিয় বন্ধু ডিজাইনার শাগুফতার সৃজন এই দারুণ…",
+          "source": "Prothom Alo",
+          "link": "https://www.haal.fashion/celeb/look/vxlpoei38a",
+          "author": "হাল ফ্যাশন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fpxhcvj0a%2Fsafa34534.jpg?overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2023-10%2Fdf4c7d13-96dc-4875-b8bf-5aac7b6aa475%2FHaalfashion_gpi_sample3.png&overlay_position=bottom&overlay_opacity=1&w=1200&h=627&auto=format%2Ccompress&ogImage=true&overlay_width_pct=1",
+          "time": "সকাল ১০:৫১"
+        },
+        {
+          "headline": "যানজটের কারণে জবির ‘এ’ ইউনিটের ভর্তি পরীক্ষা আধা ঘণ্টা পেছাল",
+          "excerpt": "প্রতিবেদক জগন্নাথ বিশ্ববিদ্যালয়জগন্নাথ বিশ্ববিদ্যালয়ফাইল ছবিরাজধানীর বিভিন্ন সড়কে তীব্র যানজটের কারণে পরীক্ষার্থীদের ভোগান্তি বিবেচনায় জগন্নাথ বিশ্ববিদ্যালয়ের (জবি) ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) প্রথম বর্ষের ‘এ’ ইউনিটের ভর্তি পরীক্ষার সময় আধা ঘণ্টা পিছিয়ে দেওয়া হয়েছে।পরীক্ষা শুরুর পূর্বনির্ধারিত সময় ছিল সকাল ১০টা। এর পরিবর্তে পরীক্ষা শুরুর সময় পিছিয়ে করা হয়েছে সকাল সাড়ে ১০টায়। আজ শুক্রবার…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/capital/78gecypfrj",
+          "author": "প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2024-07%2F7eee9f4e-8e2a-4bd9-9b9e-8d5cb816e8e4%2Fprothomalo-JU_pic.webp?rect=0%2C29%2C557%2C292&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:২২"
+        },
+        {
+          "headline": "ইস্টারের তারিখ ঠিক করতে গিয়ে যেভাবে এল ১ জানুয়ারির নববর্ষ",
+          "excerpt": "স্বাগত ২০২৭ ইস্টারের তারিখ ঠিক করতে গিয়ে যেভাবে এল ১ জানুয়ারির নববর্ষ লেখা: শ্যামল সরকারছবি: আনস্প্ল্যাশনতুন বছর ২০২৭-এর প্রথম দিন। গত রাতে ঘড়ির কাঁটা বারোটা ছুঁতেই আকাশে আলোর ফুল ফুটেছে, মুঠোফোনে ছুটেছে শুভেচ্ছার ঢল, আর আজ অনেকের দেয়ালেই উঠেছে নতুন ক্যালেন্ডার।দৃশ্যটি এত পরিচিত যে বছর বুঝি চিরকাল ১ জানুয়ারিতেই শুরু হতো। আসলে তা নয়। আজকের এই তারিখের পেছনে রোমান রাজনীতির পাশাপাশি বড় ভূমিকা রয়েছে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/religion/christian/69gejrfbts",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2F3bneuc6j%2Fengin-akyurt-jyA2vqi3is-unsplash.jpg?rect=0%2C428%2C6048%2C3175&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:২২"
+        },
+        {
+          "headline": "জসীমউদ্‌দীনের প্রথম প্রকাশিত কবিতা উদ্ধার",
+          "excerpt": "জন্মদিনে শ্রদ্ধা জসীমউদ্‌দীনের প্রথম প্রকাশিত কবিতা উদ্ধারলেখা: তপন বাগচীজসীমউদ্‌দীন (১ জানুয়ারি ১৯০৩–১৪ মার্চ ১৯৭৬) ও ‘আর্য্য-কায়স্থ-প্রতিভা’ পত্রিকার প্রচ্ছদ এবং পৃষ্ঠা অবলম্বনেগ্রাফিকস: প্রথম আলোজসীম-গবেষক প্রফেসর ড. সুনীলকুমার মুখোপাধ্যায় জসীমউদ্‌দীনের প্রথম প্রকাশিত কবিতা হিসেবে ‘মিলন গান’কে চিহ্নিত করেন। তাঁর সূত্র ধরেই পরবর্তীকালে তিতাশ চৌধুরী, সেলিমা খালেক, মফিজ ইমাম মিলন প্রমুখ গবেষক…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/onnoalo/treatise/57mc3huu7c",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fvv4s3ipa%2Fjasim-uddin.jpeg?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:১৫"
+        },
+        {
+          "headline": "চা-বাগানের নারীদের নীরব সংকটে পাশে আছে তরুণদের ‘নির্ভয়া’",
+          "excerpt": "শিমুল তরফদার শ্রীমঙ্গল, মৌলভীবাজারচা-বাগানের নারীদের মাঝে সচেতনতা তৈরিতে ‘নির্ভয়া’র উদ্যোগে উঠান বৈঠক। মৌলভীবাজারের বিভিন্ন চা-বাগানে ইতিমধ্যে প্রায় ১০০টি উঠান বৈঠকের আয়োজন করেছে সংগঠনটিছবি: নির্ভয়ার সৌজন্যে১৭৮ টাকায় চাল কিনব, নাকি প্যাড? মাসিকের সময় স্যানিটারি প্যাড ব্যবহারের কথা বলতেই এমন প্রশ্ন ছুড়ে দিতেন চা-বাগানের নারীরা। তাঁদের এই প্রশ্নের মধ্যেই ধরা পড়ত চা-শ্রমিক পরিবারের নারীদের জীবনের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/l86ci28g9k",
+          "author": "শিমুল তরফদার",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fnt975o5c%2Fsrimangal-news-pic-nirvoya-4.jpg?rect=0%2C144%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "মাচা লাতে বাড়িতে বানিয়েছেন কখনো? জেনে নিন রেসিপি",
+          "excerpt": "’২৬-এর ট্রেন্ডি রেসিপিতে ছিল মাচার তৈরি নানা রকম খাবার। মাচা লাতের রেসিপি দিয়েছেন সেলিনা আক্তারমাচা লাতেছবি: সুমন ইউসুফউপকরণমাচা পাউডার ১ চা-চামচকুসুম গরম পানি ২-৩ টেবিল চামচদুধ ১ কাপ (২০০ মিলিলিটার)চিনি ১-২ চা-চামচ (স্বাদমতো)প্রণালিপ্রথমে মাচা পাউডার ছাঁকনিতে চেলে একটি পাত্রে নিন। এতে কুসুম গরম পানি দিয়ে হুইস্ক বা ফ্রদারের সাহায্যে ২০-৩০ সেকেন্ড দ্রুত ফেটিয়ে হালকা ফেনা তৈরি করুন। খেয়াল রাখবেন,…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/lifestyle/recipe/a349hfqhg1",
+          "author": "নকশা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Ffl6yr7ff%2F040A7838.JPG?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "মস্তিষ্ক কি ভুল স্মৃতি তৈরি করতে পারে",
+          "excerpt": "ওমর ফারুক এআই ছবিএকই ঘটনা দুজন মানুষ দুইভাবে মনে রাখে। একজন নিশ্চিত হয়ে বলে, সেদিন বৃষ্টি হচ্ছিল। অন্যজন দাবি করে, আকাশ ছিল একদম পরিষ্কার। দুজনই সত্যি বলছে। দুজনই নিজের স্মৃতির ওপর পুরোপুরি ভরসা করছে। অথচ দুজনের স্মৃতি একই সঙ্গে ঠিক হতে পারে না।অনেকে মনে করে, মস্তিষ্ক অনেকটা ভিডিও ক্যামেরার মতো। যা ঘটে, তা হুবহু রেকর্ড করে রাখে। পরে দরকার হলে প্লে বাটন চেপে দেখে নিলেই হলো। ধারণাটি পুরোপুরি ভুল।…",
+          "source": "Prothom Alo",
+          "link": "https://www.kishoralo.com/feature/inu8a35dmm",
+          "author": "ওমর ফারুক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-30%2F0k6f9rtv%2Fgemini.google.png?rect=0%2C3%2C1344%2C706&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-06%2Fbe2d99ee-c039-4acf-a6fb-2356c69a08a6%2FKIA_OG_watermark_final.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "মাশুল না বাড়িয়ে বছরে ৫০ হাজার কোটি টাকা বাড়তি রাজস্ব আদায়ের পরিকল্পনা",
+          "excerpt": "ফখরুল ইসলাম ঢাকাজাতীয় রাজস্ব বোর্ডের (এনবিআর) বাইরে থাকা কর ও করবহির্ভূত রাজস্ব (এনটিআর) খাত থেকে বছরে বাড়তি ৫০ থেকে ৬০ হাজার কোটি টাকা আদায় করতে চায় সরকার। এ জন্য কোনো মাশুল, টোল বা সুদ বাড়ানোরও পরিকল্পনা নেই; বরং সরকারি প্রতিষ্ঠানগুলোর আয়, সম্পদ ও রাজস্ব উৎসের ওপর কেন্দ্রীয় নিয়ন্ত্রণ প্রতিষ্ঠা এবং আদায়ব্যবস্থায় বড় ধরনের পরিবর্তন আনতে চায় সরকার। এ লক্ষ্যে অর্থ মন্ত্রণালয়ের অর্থ বিভাগ পাঁচ বছর…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/economics/0ao33rlhev",
+          "author": "ফখরুল ইসলাম",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-15%2Fgzpprpum%2Fbangladesh_government_logo.png?rect=0%2C85%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "নতুন বছরে গণতন্ত্রকে সংহত করতে হবে",
+          "excerpt": "স্বাগত ২০২৭ নতুন বছরে গণতন্ত্রকে সংহত করতে হবেস্বাগত ২০২৭। খ্রিষ্টীয় নতুন বছরের সূচনা হলো আজ। শেষ হওয়া ২০২৬ সালটি ছিল জাতীয় ও আন্তর্জাতিক ক্ষেত্রে নানা কারণেই ঘটনাবহুল। আশাবাদ ও অনিশ্চয়তা নিয়েই নতুন একটি বছরের যাত্রা শুরু হলো। বাংলাদেশের প্রেক্ষাপটে ২০২৬ সাল শুরু হয়েছিল দারুণ উদ্দীপনা আর আশাবাদ নিয়ে। দীর্ঘ দেড় যুগ পর আবারও একটি পরিচ্ছন্ন ও গ্রহণযোগ্য নির্বাচনের মধ্য দিয়ে দেশ নির্বাচনী গণতন্ত্রের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/editorial/zlvei69tlo",
+          "author": "সম্পাদকীয়",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2020-10%2F1029114c-37fd-4c36-a816-595983984828%2Feditorial_5.png?rect=0%2C10%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৫৪"
+        },
+        {
+          "headline": "জাহাজভাঙায় মৃত্যুর মিছিল থামবে কবে",
+          "excerpt": "সাত বছরের মধ্যে সর্বোচ্চ মৃত্যু জাহাজভাঙায় মৃত্যুর মিছিল থামবে কবেজাহাজভাঙা শিল্পের অর্থনৈতিক গুরুত্বের আড়ালে শ্রমিকদের জীবনের যে বিপন্নতা দীর্ঘদিন ধরে উপেক্ষিত হয়ে আসছে, তা অত্যন্ত উদ্বেগজনক। চট্টগ্রামের সীতাকুণ্ডের জাহাজভাঙা কারখানাগুলোতে চলতি বছর দুর্ঘটনায় ১৪ শ্রমিকের মৃত্যু এবং ৮৫ জনের আহত হওয়ার তথ্য সেই অবহেলারই নির্মম সাক্ষ্য। শ্রম গবেষণাপ্রতিষ্ঠান বাংলাদেশ ইনস্টিটিউট অব লেবার স্টাডিজের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/editorial/11t2ac208m",
+          "author": "সম্পাদকীয়",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2020-10%2F34a1ca18-987b-4031-87a1-629ccd32714a%2Feditorial.png?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৪৪"
+        },
+        {
+          "headline": "সরকারকে চাপে রাখতে ঢাকায় সমাবেশ করছে জামায়াত",
+          "excerpt": "বাংলাদেশ জামায়াতে ইসলামীজুলাই জাতীয় সনদ ও গণভোটের রায় বাস্তবায়নে সরকারের ওপর চাপ ধরে রাখতেই রাজধানীতে জাতীয় সমাবেশের আয়োজন করছে বাংলাদেশ জামায়াতে ইসলামী। আগামী ৪ জানুয়ারি জাতীয় সংসদের অধিবেশন শুরু হচ্ছে। এ অধিবেশনে সংবিধান সংশোধনের বিল উত্থাপিত হতে পারে। এর দুই দিন আগে, ২ জানুয়ারি রাজধানীর সোহরাওয়ার্দী উদ্যানে বড় জমায়েতের মধ্য দিয়ে জুলাই সনদ ও গণভোট বাস্তবায়নের দাবিতে নিজেদের অবস্থান আবারও তুলে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/politics/srkaarke-caape-raakhte-ddhaakaayy-smaabesh-krche-jaamaayyaat",
+          "author": "শর্টস",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2F2x5itgbx%2Fd521d2b8_562d_4cf5_9850_ce92ed594c2a.jfif?rect=0%2C85%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৩৭"
+        },
+        {
+          "headline": "বছরের প্রথম দিনের সকালে ঢাকার বাতাস ‘খুব অস্বাস্থ্যকর’",
+          "excerpt": "নিজস্ব প্রতিবেদক ঢাকাবায়ুদূষণফাইল ছবিনতুন বছরের প্রথম দিনে ঢাকার বাতাসে স্বস্তি নেই। বায়ুমান পর্যবেক্ষণকারী আন্তর্জাতিক সংস্থা আইকিউএয়ারের তথ্য অনুযায়ী, আজ শুক্রবার (১ জানুয়ারি) সকালে ঢাকার বায়ুর মান ছিল ‘খুব অস্বাস্থ্যকর’। সকাল আটটার দিকে ঢাকার বায়ুমান সূচক (একিউআই) ছিল ২১৭। এ সময় বাতাসে অতিক্ষুদ্র বস্তুকণা (পিএম ২.৫)-এর উপস্থিতি ছিল প্রতি ঘনমিটারে ১৪১ দশমিক ৭ মাইক্রোগ্রাম। আইকিউএয়ারের তথ্য…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/environment/u9lqr9anat",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2024-12-05%2Fz5cnkzx2%2F20241129-SH0021053759.JPG?rect=0%2C170%2C3711%2C1948&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:২৯"
+        },
+        {
+          "headline": "কুমিল্লা বিশ্ববিদ্যালয়ের ভর্তি আবেদনের সময় বাড়ল, শেষ তারিখ ১০ জানুয়ারি",
+          "excerpt": "প্রতিনিধি কুমিল্লাকুমিল্লা বিশ্ববিদ্যালয়কুমিল্লা বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষে প্রথম বর্ষ স্নাতক (সম্মান) শ্রেণির ভর্তি পরীক্ষার আবেদনের সময়সীমা আরও ১০ দিন বাড়ানো হয়েছে। নতুন সিদ্ধান্ত অনুযায়ী, ১০ জানুয়ারি রাত ১১টা ৫৯ মিনিট পর্যন্ত আবেদন করতে পারবেন ভর্তি–ইচ্ছুক শিক্ষার্থীরা। একই সময়ের মধ্যে ভর্তি পরীক্ষার কেন্দ্র পরিবর্তনেরও সুযোগ থাকবে।গতকাল বৃহস্পতিবার রাতে বিশ্ববিদ্যালয়ের জনসংযোগ দপ্তর…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/6wgfrxo7xq",
+          "author": "প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-05-12%2Fyhgs7dh2%2F%E0%A7%A7%E0%A7%AC%E0%A7%A7.webp?rect=0%2C0%2C731%2C384&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:২৪"
+        },
+        {
+          "headline": "সাহেব–সন্ন্যাসী ও সংগীতপ্রিয় পাখি",
+          "excerpt": "মঈনুস সুলতানের ভ্রমণ সাহেব–সন্ন্যাসী ও সংগীতপ্রিয় পাখিমঈনুস সুলতান নববর্ষের  রঙ্গবিলাসপ্রাণী প্রদর্শনীর পরিসরে ডিসপ্লে করা হচ্ছে, দত্তক নেওয়া টিয়া ও কাকাতুয়াদেরগ্রাফিকস: প্রথম আলোগ্রেগরিয়ান পঞ্জিকা অনুযায়ী বছরের পয়লা দিনটিতে বেলা করে আজ ঘুম ভাঙল। দেয়ালজোড়া কাচের সিটিং রুমটি ভরে উঠেছে সূর্যালোকে। ছাদ থেকে ঝোলানো কয়েকটি ক্রিস্টালখণ্ডে প্রতিসরিত আলোয় ছড়িয়ে পড়ছে রংধনুর বর্ণালি। আমি ক্রিস্টালগুলোর…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/onnoalo/travel/kfvquvs0an",
+          "author": "মঈনুস সুলতান",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fy3jjgsky%2FWhatsApp-Image-2026-12-31-at-10.08.01-PM.jpeg?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১৫"
+        },
+        {
+          "headline": "কটূক্তি উপেক্ষা করে ফুটবলের মাঠ থেকে উশুর মঞ্চে, এখন এশিয়ান গেমসের পদকজয়ী জিন্নাত",
+          "excerpt": "পল্লব চক্রবর্তী নেত্রকোনা২০তম এশিয়ান গেমসে নারীদের ৫২ কেজি ওজন শ্রেণিতে ব্রোঞ্জপদকজয়ী জিন্নাত আক্তারছবি: সংগৃহীতছোটবেলায় মামাতো ভাইয়ের সঙ্গে কখনো বাড়ির উঠানে, কখনো পাশের মাঠে ফুটবল খেলতেন জিন্নাত আক্তার। তাঁর ফুটবল খেলা ভালো চোখে দেখতেন না অনেকে। শুনতে হতো নানা কটূক্তি। তবে বাবা ও বড় মামার সমর্থন আর নিজের অদম্য মনোবলের জোরে খেলা চালিয়ে যান তিনি। একসময় ডাক এল জাতীয় দলের ক্যাম্পে। পরে যুক্ত হন…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/8vrutkyk2h",
+          "author": "পল্লব চক্রবর্তী",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fyc1emi80%2Fnetrokonadh054820261231fbimg1798716459541.jpg?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১৫"
+        },
+        {
+          "headline": "বিজ্ঞানী যখন পালান!",
+          "excerpt": "একজন বিজ্ঞানী গভীর মনোযোগে তাঁর গবেষণার কাজে ল্যাবরেটরিতে ব্যস্ত। এ সময় তাঁর সতীর্থ কয়েকজন বিজ্ঞানী এলেন। তিনি বেশ অবাক হলেন।—কী ব্যাপার! তোমরা সব সাতসকালে এসে হাজির?—ইয়ে মানে...সতীর্থ বিজ্ঞানীরা আমতা–আমতা করে।—কিছু ঘটেছে নাকি?—ইয়ে...—আরে বলে ফেলো, সিরিয়াস কিছু…?—কেন, তুমি কিছু জানো না?—কী জানব?—তোমার স্ত্রী, মানে আমাদের সবার প্রিয় ভাবি তো তোমার ড্রাইভারের সঙ্গে পালিয়ে গেছেন।বিজ্ঞানী একটু…",
+          "source": "Prothom Alo",
+          "link": "https://www.bigganchinta.com/rommo/9kmbo9s2ip",
+          "author": "আহসান হাবীব",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F4hx3kpds%2F1.jpg?rect=0%2C59%2C496%2C260&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2021-04%2F18d6c66d-0fdc-4405-936e-afd304acc074%2Fbigganchinta.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "অবসর",
+          "excerpt": "তিনতলায়, ৩০৪ নম্বর কেবিনে গিয়ে দেখি শুভর চোখেমুখে অস্থিরতা, যন্ত্রণায় ছটফট করছে। আমাকে দেখেই যেন কিছুটা স্বস্তি পেল। হাঁপাতে হাঁপাতে বলল, ‘আয় বন্ধু, আজ হঠাৎ হিমোগ্লোবিন ৪-এ নেমে গিয়েছিল। তাড়াতাড়ি কর।’রিসিপশনে ফর্ম ধরিয়ে দিল।‘শেষ কবে রক্ত দিয়েছেন?’‘চার মাস আগে।’আসলে আড়াই মাস। গত সপ্তাহেই শরীরটা খুব দুর্বল লাগছিল বলে টেস্ট করিয়েছিলাম; ডাক্তার বলেছিলেন আমার হিমোগ্লোবিন বিপৎসীমার নিচে নেমে গেছে, এখন…",
+          "source": "Prothom Alo",
+          "link": "https://www.bondhushava.com/writings/a9gp41udlm",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fewpxqo2n%2FStory-Sanjida-Alam.jpg?rect=0%2C163%2C1448%2C760&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-05%2Feb8b952a-4710-4bb3-a408-066b4bbbd9a8%2FFinal_Bondhushava_OG_watermark_01.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "ছোট্ট দুই মেয়েকে হারিয়েছেন হামে, প্রবাস থেকে বাড়ি ফেরার পথে মারা গেলেন বাবাও",
+          "excerpt": "ইকবাল হোসেন মিরসরাই, চট্টগ্রামছেলে মো. সরফরাজের সঙ্গে প্রবাসী ওমর ফারুক চৌধুরীছবি: পরিবারের সৌজন্যেকুয়েতে কিছুটা অসুস্থ বোধ করছিলেন প্রবাসী ওমর ফারুক চৌধুরী (৩৮)। স্ত্রী, সন্তান ও মা-বাবাকে দেখতে মন ছটফট করছিল তাঁর। ছোট বোনের স্বামীর কাছে দেশে ফেরার আকুতি জানান। পরে টিকিটের ব্যবস্থা করে তাঁকে বিমানে তুলে দেন তিনি। গত বুধবার সকাল ১০টায় ঢাকার বিমানবন্দরে পৌঁছান ওমর ফারুক; কিন্তু বাড়ি আর ফেরা হলো…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/r2mb1a4ktf",
+          "author": "ইকবাল হোসেন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F386lbkce%2FWhatsApp-Image-2027-01-01-at-12.06.26-AM.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "জুলাই সনদ ও গণভোট বাস্তবায়নে সরকারকে চাপে রাখতেই ঢাকায় সমাবেশ করছে জামায়াত",
+          "excerpt": "আব্দুল্লাহ আল জোবায়ের ঢাকাবাংলাদেশ জামায়াতে ইসলামীজুলাই জাতীয় সনদ ও গণভোটের রায় বাস্তবায়নে সরকারের ওপর চাপ ধরে রাখতেই রাজধানীতে জাতীয় সমাবেশের আয়োজন করছে বাংলাদেশ জামায়াতে ইসলামী। আগামী ৪ জানুয়ারি জাতীয় সংসদের অধিবেশন শুরু হচ্ছে। এ অধিবেশনে সংবিধান সংশোধনের বিল উত্থাপিত হতে পারে।এর দুই দিন আগে, ২ জানুয়ারি রাজধানীর সোহরাওয়ার্দী উদ্যানে বড় জমায়েতের মধ্য দিয়ে জুলাই সনদ ও গণভোট বাস্তবায়নের দাবিতে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/politics/50thxatrkq",
+          "author": "আব্দুল্লাহ আল জোবায়ের",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-02-01%2Fk2fgwruv%2Fd521d2b8-562d-4cf5-9850-ce92ed594c2a.jfif?rect=0%2C51%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "সকালেই পড়ুন আলোচিত ৫ খবর",
+          "excerpt": "শুভ সকাল। আজ ১ জানুয়ারি, শুক্রবার। গতকাল বৃহস্পতিবার প্রথম আলোর অনেক আলোচিত সংবাদ হয়তো আপনার চোখ এড়িয়ে গেছে। তাই আজ দিনের শুরুতেই পড়তে পারেন দেশ-বিদেশের আলোচিত পাঁচ খবর ও বিশ্লেষণ।১দেশে এই প্রথম ব্যাংক অবসায়নের সিদ্ধান্ত বাংলাদেশ ব্যাংকেরআজ ৩১ ডিসেম্বর জানুয়ারি-মার্চ প্রান্তিকের মুদ্রানীতি ঘোষণার অনুষ্ঠানে সাংবাদিকদের সঙ্গে কথা বলেন বাংলাদেশ ব্যাংকের গভর্নর মো. মোস্তাকুর রহমান। বাংলাদেশ ব্যাংকের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/3u4e1gvkwb",
+          "author": "প্রথম আলো ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2023-11%2F96ef562e-2cfa-4151-b57a-ce77cdb446ff%2FWhatsApp_Image_2023_02_27_at_08_34_41.jpeg?rect=0%2C99%2C1423%2C747&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৫৬"
+        },
+        {
+          "headline": "সহিংসতার জেরে বন্ধ হয়ে যাওয়া অধিকাংশ ট্রেন আবার চালুর সিদ্ধান্ত",
+          "excerpt": "বাসস ট্রেনছবি: বাসসজুলাই গণ–অভ্যুত্থানে ক্ষমতাচ্যুত ও মানবতাবিরোধী অপরাধে মৃত্যুদণ্ডপ্রাপ্ত শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে সহিংসতার জেরে বন্ধ হয়ে যাওয়া অধিকাংশ ট্রেন আবার চালুর সিদ্ধান্ত নিয়েছে রেল কর্তৃপক্ষ। এর ফলে খুলনা থেকে বিভিন্ন রুটে ট্রেন চলাচল নিয়ে অনিশ্চয়তা কাটছে। আজ শুক্রবার থেকে খুলনাসহ পশ্চিমাঞ্চলের বিভিন্ন রুটে পর্যায়ক্রমে ট্রেন চলাচল শুরু হচ্ছে।আগামীকাল শনিবার (২…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/puaulza5qw",
+          "author": "বাসস",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fepelwn2c%2FTrain.png?rect=0%2C0%2C685%2C360&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৪৮"
+        },
+        {
+          "headline": "বরেন্দ্র অঞ্চলের প্রথম ‘মিয়াওয়াকি বন’ নওগাঁয়, ৫৫ শতকে ৫০০ প্রজাতির গাছ",
+          "excerpt": "ওমর ফারুক নওগাঁগড়ে উঠছে মিয়াওয়াকি বন। ২০২৬ সালের ১২ ডিসেম্বর বিকেলে নওগাঁর সাপাহার উপজেলার গোডাউনপাড়ায়ছবি: প্রথম আলোকোনো গাছে থোকায় থোকায় ফল, কোনোটির ডালে পাখির আনাগোনা। কোথাও উড়ছে প্রজাপতি, কোথাও মৌমাছির গুঞ্জন। ফলদ, বনজ, ভেষজ আর শোভাবর্ধনকারী গাছ বেড়ে উঠছে প্রায় গায়ে গা লাগিয়ে। আয়তন মাত্র ৫৫ শতক, কিন্তু বৈচিত্র্যে যেন এক টুকরা প্রাকৃতিক বন। নওগাঁর সাপাহার উপজেলার গোডাউনপাড়ায়…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/zrbplv1s3m",
+          "author": "ওমর ফারুক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fg1y6thlm%2FForest-1.jfif?rect=0%2C24%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৩০"
+        },
+        {
+          "headline": "বিদায়ী বছরে প্রথম আলোর বাছাই করা ১০ ছবি",
+          "excerpt": "সালতামামি বিদায়ী বছরে প্রথম আলোর বাছাই করা ১০ ছবি  জাহিদুল করিম হেড অব ফটোগ্রাফিছবি মানুষের আবেগকে গভীরভাবে নাড়া দেয়। কখনো হাসায়, কখনো কাঁদায়, কখনো ভালো লাগার আবেশ তৈরি করে। ছবি তুলে ধরে মানুষের অসহায়ত্ব, কখনো সমাজের বৈষম্য, অনিয়ম ও সংকটের কথা। আবার কোনো ছবি প্রকৃতির সৌন্দর্যে মুগ্ধ করে, সামনে আনে জীবনের বৈচিত্র্য।২০২৬ সালে প্রথম আলোর ফটোসাংবাদিকদের ক্যামেরায় ধারণ করা অনেক ছবিই নানা কারণে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/8kkbj32o41",
+          "author": "জাহিদুল করিম",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fek8a69mi%2Ftham.jpg?rect=0%2C36%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৩০"
+        },
+        {
+          "headline": "অচেনা আয়না",
+          "excerpt": "লেখা: রিফাত চৌধুরীঅলংকরণ: এস এম রাকিবুর রহমান ঘাড় ছাপিয়ে নেমে আসা সেই কালো চুলটা আর নেই। মুখে কাঁচা-পাকা উষ্কখুষ্ক দাড়ি। চুল ঝরে গেলে আয়নায় কি শুধু বদলে যায় মুখ? নাকি বদলে যায় নিজের সঙ্গে সম্পর্কও? ক্যানসারের সঙ্গে লড়াইয়ে চুল হারানো পুরুষের কাছে আয়নাও তখন অচেনা হয়ে ওঠে। চুলদানের মাধ্যমে এক পুরুষ অন্য এক ক্যানসার আক্রান্ত পুরুষের আত্মবিশ্বাস ও বাঁচার সাহস ফিরিয়ে দিতে পারেন। হারানো চুল…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/onnoalo/poem/6o4vdpqekm",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F7dpdbn27%2Fpoem.jpeg?rect=0%2C50%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:১৫"
+        },
+        {
+          "headline": "২০২৬: বিশ্বজুড়ে আলোচিত কিছু ঘটনার নির্বাচিত ছবি",
+          "excerpt": "২০২৬ সালে বিশ্বজুড়ে ঘটে যাওয়া নানা ঘটনা, সংঘাত, প্রাকৃতিক দুর্যোগ ও বিচিত্র মুহূর্তের সাক্ষী আলোকচিত্র। যুদ্ধের ধ্বংসস্তূপের পাশে ফুটবল খেলা, বন্যার পানিতে তলিয়ে যাওয়া জনপদ, মৃত তিমির পাশে দাঁড়িয়ে থাকা শিশু কিংবা কৃত্রিম বুদ্ধিমত্তার যুগে রোবটের বিস্ময়কর উপস্থিতি—বিভিন্ন ঘটনা উঠে এসেছে আলোকচিত্রীদের ক্যামেরায়। বছরজুড়ে ঘটে যাওয়া অসংখ্য ঘটনার মধ্য থেকে নিজেদের বিবেচনায় সেরা কিছু ছবি নির্বাচন করেছে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/photo/international/m24xfjtjm8",
+          "author": "প্রথম আলো ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F88hltzzw%2F10PoY119.jpg?rect=0%2C16%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F18c58c05-9e66-46f3-8946-4437460f8f90%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "২০২৭ সাল কোন রাশির জাতকের কেমন যাবে",
+          "excerpt": "অধিকাংশ ক্ষেত্রে আপনিই আপনার ভাগ্যনিয়ন্ত্রক। জ্যোতিষশাস্ত্রে গ্রহ–নক্ষত্রের প্রভাবের কথা বলা হলেও আপনার সিদ্ধান্ত ও কাজই জীবনের গতিপথ নির্ধারণে গুরুত্বপূর্ণ। সাহস, ধৈর্য ও ইতিবাচক মানসিকতা আপনাকে এগিয়ে নিতে পারে। কোন রাশির জাতকের জন্য ২০২৭ সাল কেমন যাবে, জানাচ্ছেন জ্যোতিষী চিন্ময় বড়ুয়াজ্যোতিষী চিন্ময় বড়ুয়াছবি: চিন্ময় বড়ুয়ার সৌজন্যেমেষ রাশি\n\nমেষ রাশিঅলংকরণ: প্রথম আলো২০২৭ সালে পরিবার, সম্পত্তি ও…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/lifestyle/horoscope/eyol8alglg",
+          "author": "জীবনযাপন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fj8n29ps1%2F2027-Rashi-2.jpg?rect=0%2C60%2C3200%2C1680&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতা",
+          "excerpt": "নতুন বছর রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতানিজস্ব প্রতিবেদক ঢাকাবৈদেশিক মুদ্রার রিজার্ভ নিয়ে আপাতত স্বস্তি আছে। প্রবাসী আয় বাড়ছে, রপ্তানিতেও প্রবৃদ্ধি ফিরেছে। বাইরে থেকে দেখলে মনে হতে পারে, ঘুরে দাঁড়াচ্ছে দেশের অর্থনীতি। কিন্তু এই স্বস্তির আড়ালে জমছে নানা সংকট। রাজস্ব আদায়ে বড় ঘাটতি, ব্যাংক খাতে খেলাপি ঋণের পাহাড়, বেসরকারি বিনিয়োগে স্থবিরতা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/economics/w0pdwdonq5",
+          "author": "নিজস্ব প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-30%2Fhnzo4465%2FWhatsApp-Image-2026-12-30-at-6.59.24-PM.jpeg?rect=0%2C109%2C1536%2C806&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "ট্রাম্পের বেপরোয়া যুদ্ধে চীন–রাশিয়া যেভাবে ফায়দা তুলছে",
+          "excerpt": "মতামত  ট্রাম্পের বেপরোয়া যুদ্ধে চীন–রাশিয়া যেভাবে ফায়দা তুলছেলেখা: সাইমন টিসডালইরান যুদ্ধ নিয়ে জাতির উদ্দেশ্যে ভাষণ দিতে হোয়াইট হাউসের ব্লু রুম থেকে ক্রস হলের দিকে যাচ্ছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প। ১ এপ্রিল ২০২৬ছবি: রয়টার্সবোধহীন ডোনাল্ড ট্রাম্প বিলম্বে প্রেসিডেন্টের মাত্রাতিরিক্ত ক্ষমতার বিপদ টের পাচ্ছেন। এ সপ্তাহে হাভানায় বোমাবর্ষণের সাফাই গাইতে গিয়ে মার্কিন নেতা ও তাঁর…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/opinion/column/djc9sqxttn",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-04-03%2Fy9576dfh%2FTrump.png?rect=0%2C34%2C720%2C378&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "নিরাপত্তা, মর্যাদা ও স্বস্তির আকাঙ্ক্ষা",
+          "excerpt": "নতুন বছরে মানুষের প্রত্যাশা নিরাপত্তা, মর্যাদা ও স্বস্তির আকাঙ্ক্ষামো. মামুন ঢাকা ও শামসুজ্জামান, সাভারবিদায় ২০২৬। আরেকটি বছর বিদায় নিল। কুয়াকাটার সমুদ্র সৈকতে গতকাল এই সূর্যাস্ত যেন দিয়ে গেলে সেই বার্তা। পটুয়াখালী, ৩১ ডিসেম্বর ২০২৬ছবি: নেছারউদ্দিন আহমেদবাংলাদেশের যে মেয়েরা পোশাক কারখানায় কাজ করে দেশকে এগিয়ে নিচ্ছেন, তাঁদের একজন শিউলি আক্তার (২৪)। সাভারের কলমা এলাকায় একটি পোশাক কারখানায় জুনিয়র…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/r3nrnk032d",
+          "author": "মো. মামুন",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fxzqgrn64%2Fpatuakhali_kalapara_Prothomalo.jpg?rect=0%2C0%2C4096%2C2150&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:৩৫"
+        },
+        {
+          "headline": "২০২৭ হোক ঘুরে দাঁড়ানোর বছর",
+          "excerpt": "দেবপ্রিয় ভট্টাচার্যের লেখা ২০২৭ হোক ঘুরে দাঁড়ানোর বছরলেখা: দেবপ্রিয় ভট্টাচার্যদেবপ্রিয় ভট্টাচার্য, সম্মাননীয় ফেলো, সেন্টার ফর পলিসি ডায়ালগ (সিপিডি)দেশ বর্তমানে একটি জটিল ও অস্থির সময় পার করছে। প্রতিকূল বৈশ্বিক ও আঞ্চলিক পরিবেশ, অর্থনৈতিক ঘটনাপ্রবাহ এবং সংস্কারের ধীরগতি প্রকৃত অর্থনীতির গতি কমিয়ে দিচ্ছে। ফলে সামষ্টিক অর্থনৈতিক স্থিতিশীলতা জোরদার করা যেমন কঠিন হচ্ছে, তেমনি কঠিন হয়ে পড়ছে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/economics/1qerrclwzn",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Frkf8w9gc%2FDebapriya-Bhattacharya2.jpg?rect=0%2C0%2C762%2C400&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:৩০"
+        },
+        {
+          "headline": "প্রত্যাশা পূরণ ও ভবিষ্যতের ভিত্তি গড়ার বছর হোক ২০২৭",
+          "excerpt": "হোসেন জিল্লুর রহমান হোসেন জিল্লুর রহমানফাইল ছবি২০২৬ সালকে আমি উত্তরণকাল হিসেবে দেখতে চাই। গণ-অভ্যুত্থানের মাধ্যমে দীর্ঘ একনায়কতান্ত্রিক শাসনের অবসান, অন্তর্বর্তী সরকারের সময়কাল, তারপর নির্বাচন ও নির্বাচিত সরকারের দায়িত্ব গ্রহণ—এই ধারাবাহিকতায় মানুষের তাৎক্ষণিক প্রত্যাশা ছিল অন্তত কিছুটা স্বস্তি। দীর্ঘদিনের ভয় ও কথা বলতে না পারার পরিস্থিতির পর অন্তর্বর্তী সময়ও অস্থিরতায় কেটেছে। ফলে মানুষ চেয়েছে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/a82om00iy5",
+          "author": "হোসেন জিল্লুর রহমান",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-05-02%2Ffxbvs3bj%2FHossain-Zillur.jpg?rect=0%2C14%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:২১"
+        },
+        {
+          "headline": "নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়ি",
+          "excerpt": "অটোমোবাইল নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়িলেখা: মীর মাসুদ কবিরমীর মাসুদ কবির। ব্যবস্থাপনা পরিচালক, বাংলাদেশ অটো ইন্ডাস্ট্রিজ লিমিটেডবাংলাদেশে তৈরি গাড়ি এ দেশের রাস্তায় চলবে, এমন স্বপ্ন আমরা দেখেছিলাম এক দশকের বেশি সময় আগে। সেই স্বপ্ন এখন পূরণের পথে। চট্টগ্রামের মিরসরাইয়ে জাতীয় বিশেষ অর্থনৈতিক অঞ্চলে গাড়ি তৈরির কারখানা প্রস্তুত। সবকিছু ঠিক থাকলে নতুন বছরে দেশের মানুষ বাংলাদেশে তৈরি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/business/economics/utwk0x1f9c",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fbdsb78ie%2FMir-Masud-Kabir.jpg?rect=0%2C21%2C1546%2C812&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:২০"
+        },
+        {
+          "headline": "নতুন বছরের শুরুতেই গুরুত্ব দিন সুস্থ জীবনের এই নীরব চাবিকাঠিকে",
+          "excerpt": "আমরা খাবার, ব্যায়াম ও কাজ নিয়ে অনেক কথা বলি, কিন্তু সুস্থ জীবনের এই নীরব চাবিকাঠির গুরুত্ব নিয়ে ভাবি না। আর তা হলো ঘুম। অথচ জীবনের প্রায় এক-তৃতীয়াংশ সময় আমরা ঘুমিয়ে কাটাই। ঘুম কেবল বিশ্রামের সময় নয়; এ সময় শরীর নিজেকে মেরামত ও পুনরুদ্ধার করে।প্রতিদিন সুস্থ মানুষের ৭–৯ ঘন্টা ঘুম প্রয়োজনঅন্যদিকে মস্তিষ্ক দিনের শেখা ও অভিজ্ঞতার তথ্য গুছিয়ে স্মৃতিতে সংরক্ষণ করে। তাই ঘুমকে অবহেলা করার…",
+          "source": "Prothom Alo",
+          "link": "https://www.haal.fashion/lifestyle/well-being/20f0sb68fb",
+          "author": "হাল ফ্যাশন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fjk65g0wl%2Fsleep-1.jpg?overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2023-10%2Fdf4c7d13-96dc-4875-b8bf-5aac7b6aa475%2FHaalfashion_gpi_sample3.png&overlay_position=bottom&overlay_opacity=1&w=1200&h=627&auto=format%2Ccompress&ogImage=true&overlay_width_pct=1",
+          "time": "সকাল ৭:০০"
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "‘কিড মেসি’ গ্যাব্রিয়েল এখন রিয়াল মাদ্রিদের",
+          "excerpt": "০২: ৫৬ রিয়াল মাদ্রিদে ‘কিড মেসি’ গ্যাব্রিয়েল০৩: ১০ পায়ে চোট এনদ্রিকের, কোর্তোয়াও মাঠের বাইরে০২: ৫৬ রিয়াল মাদ্রিদে ‘কিড মেসি’ গ্যাব্রিয়েলইংলিশ উইঙ্গার জে জে গ্যাব্রিয়েলরয়টার্স‘কিড মেসি’ নামে খ্যাতি পাওয়া ১৬ বছর বয়সী উইঙ্গার জে জে গ্যাব্রিয়েলকে দলে ভিড়িয়েছে রিয়াল মাদ্রিদ। ম্যানচেস্টার ইউনাইটেড ছাড়ার ঘোষণা দেওয়ার এক মাস পর গতকাল স্প্যানিশ ক্লাবটি এ তথ্য জানায়।ব্রিটিশ সংবাদমাধ্যমের খবর অনুযায়ী,…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/f6uzwk60v0",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fvsvcd0y3%2FND-JJGABRIEL-GettyImages-2271231275.webp?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2Foj267urd%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:৫৭"
+        },
+        {
+          "headline": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করলো বিশ্ব",
+          "excerpt": "বৃহস্পতিবার যা যা ঘটেছে:\n      বর্ণিল নানান আয়োজনে বিশ্বব্যাপী ইংরেজি ২০২৭ সালকে স্বাগত জানানো শুরু হয়েছে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগেই ইংরেজি নতুন বছরকে স্বাগত জানান প্রশান্ত মহাসাগরীয় কিছু দ্বীপের বাসিন্দারা। এশিয়া মহাদেশের মধ্যে নতুন বছরকে প্রথম স্বাগত জানিয়েছে জাপান, দক্ষিণ কোরিয়া, উত্তর কোরিয়া, পালাউ।\n    \n      ইংরেজি নববর্ষবরণ ঘিরে ঢাকায় আতশবাজি, পটকা, ফানুস ও গ্যাস…",
+          "source": "BBC Bangla Sport",
+          "link": "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/250f/live/e61d1a30-0531-11f2-99bc-6bc8f8b395ce.jpg",
+          "time": ""
+        },
+        {
+          "headline": "হাইস্কুল ডিপ্লোমার জন্য ৪৮ বছর বয়সে দিনে ছয়–সাত ঘণ্টা পড়াশোনা করছেন বুফন",
+          "excerpt": "খেলা ডেস্ক ইতালিয়ান কিংবদন্তি জিয়ানলুইজি বুফনজিয়ানলুইজি বুফনের ইনস্টাগ্রাম হ্যান্ডলবিশ্বকাপ ট্রফি জিতেছেন ইতালির হয়ে। জুভেন্টাসের হয়ে ১০ বার জিতেছেন ইতালির শীর্ষ লিগ। সর্বকালের অন্যতম সেরা গোলরক্ষকদের খুব সংক্ষিপ্ত তালিকাতেও তাঁর নামটা থাকে। এমন কেউ যদি ৪৮ বছর বয়সে এসে হাইস্কুল ডিপ্লোমা ডিগ্রি অর্জন করতে উঠেপড়ে লাগেন, তখন একটু অবাক হতেই হয়।জিয়ানলুইজি বুফন ঠিক এভাবেই অবাক করছেন সবাইকে। চলতি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/football/ym69m09ptx",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2F4deatrmv%2Figexport-DHqdkJDyXn1.jpg?rect=0%2C0%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:৪৯"
+        },
+        {
+          "headline": "ইংল্যান্ড সফর নিয়েই বেশি রোমাঞ্চিত",
+          "excerpt": "নতুন বছর, নতুন আশা ইংল্যান্ড সফর নিয়েই বেশি রোমাঞ্চিতলেখা: নাহিদা আক্তারবাংলাদেশ নারী দলের স্পিনার নাহিদা আক্তারশামসুল হকএ বছর আমাদের দুটো সিরিজ আছে—ওয়েস্ট ইন্ডিজের বিপক্ষে ঘরের মাঠে আর ইংল্যান্ডের বিপক্ষে ওদের ওখানে। নতুন বছরে এসব ঘিরে প্রত্যাশা তো আছেই। কিন্তু আমি সবাইকে এটাও মনে করিয়ে দিতে চাই, এ বছর কিন্তু আমাদের বাংলাদেশেই মেয়েদের একটা বিশ্বকাপও আছে!হ্যাঁ, এ মাসেই নারী অনূর্ধ্ব–১৯ বিশ্বকাপ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/cricket/yvt6zcpb5f",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2023-12%2F0965e239-0ace-41f2-a6f1-386fd9834d4e%2FNahida.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:৩০"
+        },
+        {
+          "headline": "বিশ্বকাপের বছরে সর্বোচ্চটা দেওয়ার প্রতিশ্রুতি",
+          "excerpt": "নতুন বছর, নতুন আশা বিশ্বকাপের বছরে সর্বোচ্চটা দেওয়ার প্রতিশ্রুতিলেখা: লিটন দাসবাংলাদেশের ওয়ানডে ও টি–টুয়েন্টি অধিনায়ক লিটন দাসসিএসএনতুন বছরের শুরুটা টেস্ট দিয়ে হবে আমাদের। ফেব্রুয়ারিতে ইংল্যান্ডের বিপক্ষে দুটি টেস্ট আছে। এটা ঠিক, এখন আর আমাদের টেস্ট চ্যাম্পিয়নশিপে খুব বড় কিছু করার সুযোগ নেই। কিন্তু ইংল্যান্ডের সঙ্গে টেস্ট খেলার রোমাঞ্চটা তো সব সময়ই আলাদা।আমার যেহেতু এখনো ইংল্যান্ডের বিপক্ষে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/cricket/x793l0p5su",
+          "author": "লেখা:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F9w0pg5pm%2FSROY7767.jpg?rect=0%2C0%2C3812%2C2001&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "ওয়ানডে বিশ্বকাপ, এশিয়া কাপ, নারী বিশ্বকাপ ফুটবল, অ্যাশেজ—২০২৭ সালে চোখ রাখবেন আরও যত টুর্নামেন্টে",
+          "excerpt": "শুরু হয়ে গেছে নতুন বছর। ২০২৬ সালের মতো ২০২৭ সালেও বড় টুর্নামেন্টের অভাব নেই ক্রীড়াঙ্গনে। কোন টুর্নামেন্ট কবে শুরু, দেখে নিন এখানে। ক্রীড়া প্রতিবেদক ঢাকাআইসিসি ওয়ানডে বিশ্বকাপ ট্রফিআইসিসিক্রীড়া সূচি ২০২৭টেনিস: অস্ট্রেলিয়ান ওপেন১৭-৩১ জানুয়ারি, মেলবোর্নক্রিকেট: অ-১৯ নারী বিশ্বকাপ২১ জানুয়ারি-৬ ফেব্রুয়ারি, বাংলাদেশ ও নেপালক্রিকেট: নারী চ্যাম্পিয়নস ট্রফি১৪-২৮ ফেব্রুয়ারি, ভারতক্রিকেট: বিশ্বকাপ…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/e13msrju51",
+          "author": "ক্রীড়া প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-07-22%2Fnk5dcskt%2Ftrophy.jpg?rect=0%2C0%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2Foj267urd%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:০০"
+        },
+        {
+          "headline": "এসে গেছেন ‘কলম্বিয়ান কাকা’, আদর্শ তাঁর মেসি",
+          "excerpt": "খেলা ডেস্ক স্যামুয়েল মার্তিনেজইনস্টাগ্রাম/স্যামুয়েলসামাজিক যোগাযোগমাধ্যমের এ যুগে ব্যাপারটা যেন অলিখিত প্রথায় পরিণত হয়েছে। ধরুন, ইউরোপের বড় ক্লাব কোনো কিশোর ফুটবলারকে দলে ভেড়াল, ব্যস এরপরই শুরু হয়ে যায় সে খেলোয়াড়কে নিয়ে ভিডিও ক্লিপ তৈরির হিড়িক। এসব পোস্টে যেমন শত শত লাইক পড়ে, তেমনি তুলনা চলে প্রতিষ্ঠিত বর্তমান তারকা কিংবা অবসর নেওয়া কিংবদন্তিদের সঙ্গে। ১৭ বছর বয়সী স্যামুয়েল মার্তিনেজের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/sports/football/k2yi6l47d8",
+          "author": "খেলা ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fgmqo74vh%2F928521358180229420919581556280644716118291063n.jpg?rect=0%2C329%2C2074%2C1089&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "Real Madrid sign 16-year-old prodigy JJ Gabriel after Man Utd exit",
+          "excerpt": "Teenage prodigy JJ Gabriel has joined Real Madrid's academy after leaving Manchester United, the Spanish club announced on Thursday.\n  \n\nThe 16-year-old, tipped as a future superstar, spent time in the Chelsea, Arsenal and West Ham academies before joining United's youth system in 2020.He shocked the club by asking for his registration to be cancelled in September, a month before his 16th…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/real-madrid-sign-16-year-old-prodigy-jj-gabriel-after-man-utd-exit-4375086",
+          "author": "AFP, Madrid",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/JJ%20Gabriel.png",
+          "time": "সকাল ১০:৪৭"
+        },
+        {
+          "headline": "Cricketers face packed calendar with plenty to prove",
+          "excerpt": "Published : 1 January 2027\n            \n          \n          •\n                Updated : 1 January 2027, 08:52\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tSamsul Arefin Khan\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: AI-assisted\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nA demanding year awaits Bangladesh cricket in 2027, with the men's team's…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/cricketers-face-packed-calendar-plenty-prove-4375061",
+          "author": "Samsul Arefin Khan",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Cricket%202027.png",
+          "time": "সকাল ৮:৫২"
+        },
+        {
+          "headline": "What to watch on TV today (1 Jan, 2027)",
+          "excerpt": "Friday,\n\t\t\t\t\t\tJanuary 1, 2027\n\t\t\t\t\n\n\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n    \n            \n  Main navigation\n  \n\n        \n              \n              \n        News\n                  \n                        \n              \n        Politics\n              \n          \n        Governance\n              \n          \n        Crime and Justice\n              \n          \n        Accidents and…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-1-jan-2027-4375056",
+          "author": "Star Sports Desk",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/What%20to%20watch_1.png",
+          "time": "সকাল ৮:৩২"
+        },
+        {
+          "headline": "Can grassroots sports find new life in 2027?",
+          "excerpt": "Published : 1 January 2027\n            \n          \n          •\n                Updated : 1 January 2027, 11:11\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tBishwajit Roy\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\n2026 offered little to celebrate in terms of defining achievements in Bangladesh sports, and it would be unwise to…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/more-sports/news/can-grassroots-sports-find-new-life-2027-4374686",
+          "author": "Bishwajit Roy",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/WhatsApp%20Image%202026-12-31%20at%208.47.49%20PM.jpeg",
+          "time": "সকাল ৮:০০"
+        }
+      ],
+      "International": [
+        {
+          "headline": "কানাডার গাড়ির ওপর কেন শুল্ক বাড়ালেন ট্রাম্প?",
+          "excerpt": "ছবির উৎস, AFP via Getty Imagesছবির ক্যাপশান, প্রেসিডেন্ট ট্রাম্প অনুমোদিত শুল্ককে \"সম্পূর্ণ অযৌক্তিক\" বলে অভিহিত করেছেন কানাডার প্রধানমন্ত্রী মার্ক কার্নিAuthor, নাদিন ইউসিফRole,  সিনিয়র কানাডা রিপোর্টারPublished এক ঘন্টা আগেপড়ার সময়: ৪ মিনিটকানাডীয় গাড়ি আমদানির ওপর যুক্তরাষ্ট্রের শুল্ক আরও ১০ শতাংশ বাড়িয়েছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প, যা দুই দেশের মধ্যে বাণিজ্যযুদ্ধ আরও তীব্র…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss",
+          "author": "নাদিন ইউসিফ",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/7dd4/live/a9ef6f50-058f-11f2-857b-116d6e26972c.jpg",
+          "time": "সকাল ৯:৩৭"
+        },
+        {
+          "headline": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+          "excerpt": "NewsFeedFrom playing football to moving furniture and stacking shelves, Tesla’s new humanoid robots are demonstrating their abilities as Elon Musk eyes mass production amid growing concerns over AI-related job losses.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798780594.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ১১:১৭"
+        },
+        {
+          "headline": "পত্রিকা: 'দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা'",
+          "excerpt": "Published ২ ঘন্টা আগেপড়ার সময়: ৮ মিনিটখবর বলা হচ্ছে, বিশ্বরাজনীতির অস্থিরতা আর ভারতের সঙ্গে সম্পর্কের টানাপোড়েন ২০২৬ সালে বাংলাদেশের পররাষ্ট্রনীতিকে নতুন দিকে নিয়ে যাচ্ছে। দেশের অর্থনীতি ও নিরাপত্তা ঠিক রাখতে এখন শুধু একটি দেশের ওপর নির্ভর না করে বিশ্বের অন্যান্য দেশের সঙ্গেও সম্পর্ক বাড়াচ্ছে বাংলাদেশ।প্রধানমন্ত্রী তারেক রহমানের সরকার চীন, জাপান ও তুরস্কের সঙ্গে সম্পর্ক আরও ঘনিষ্ঠ করছে।…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/cm5yy4nx2lngo?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/181d/live/f45822c0-0586-11f2-8482-2dd20daf0072.jpg",
+          "time": "সকাল ৮:৫৫"
+        },
+        {
+          "headline": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+          "excerpt": "The new year promises to deliver top-level sporting action worldwide, with major tournaments set to be played across football, cricket, rugby and more.As we enter 2027, Al Jazeera has your guide to the year ahead:Recommended Stories list of 2 itemslist 1 of 2Best of 2026: Cape Verde, Antonelli, Valkyries and morelist 2 of 2Andreeva wins in South Korea as tennis stars balance burnout and big…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+          "author": "Manasi Pathak",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-06-14T131849Z_1691119216_UP1EM6E10ZB6L_RTRMADP_3_CRICKET-T20-WORLDCUP-IND-PAK-1798200134.jpg?resize=1920%2C1440",
+          "time": "সকাল ১১:০০"
+        },
+        {
+          "headline": "করাচির রাম বাগ যেভাবে হয়ে উঠল আরাম বাগ",
+          "excerpt": "ছবির উৎস, Farzaan Rasheedছবির ক্যাপশান, এই সেই পাকিস্তানের করাচির আরামবাগAuthor, রশিদ শাকুরRole,  বিবিসি নিউজ হিন্দির জন্য, করাচি থেকেPublished ৩ ঘন্টা আগেপড়ার সময়: ১০ মিনিটপাকিস্তানের করাচির ব্যস্ত ও বিখ্যাত এলাকাগুলোর মধ্যে অন্যতম আরাম বাগ। স্থানীয় এক বাগান থেকেই এলাকার এই নামকরণ। তবে একসময় এই এলাকার নাম ছিল রাম বাগ।নাম পরিবর্তনের একটা চিহ্নের দেখা মিলবে বাগানেরই গেটে। ঠিক যেখানে ইংরেজি হরফে…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/cmlyyvr2zkgyo?at_medium=RSS&at_campaign=rss",
+          "author": "রশিদ শাকুর",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/2d43/live/3085e3e0-feb6-11f1-857b-116d6e26972c.jpg",
+          "time": "সকাল ৭:৫৩"
+        },
+        {
+          "headline": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+          "excerpt": "The outgoing governor sought to commute the sentences of all 548 prisoners on the largest death row in the Western Hemisphere.California’s Supreme Court has rejected Governor Gavin Newsom’s request to commute hundreds of death sentences, dealing a blow to his efforts to clear the largest death row in the Western Hemisphere before leaving office.The decision on Thursday affects 382 of the 548…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2025/11/2025-11-11T220719Z_1486360491_RC2LUHAJ1AOK_RTRMADP_3_CLIMATE-COP30-US-GOVERNORS-1763073477.jpg?resize=1920%2C1440",
+          "time": "সকাল ১০:৪৭"
+        },
+        {
+          "headline": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+          "excerpt": "North Korean leader has condemned Washington’s attack on Havana while saying he still harbours ‘good feelings’ towards Donald Trump.North Korean leader Kim Jong Un has urged Cuban President Miguel Diaz-Canel to defend his country’s sovereignty following United States military strikes on the Caribbean island.In a letter marking the 68th anniversary of the Cuban revolution, Kim expressed support…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=1920%2C1440",
+          "time": "সকাল ৮:৪৭"
+        },
+        {
+          "headline": "Gaza families live in dire conditions as world ushers in New Year",
+          "excerpt": "NewsFeedThousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions, spending harsh winter nights in makeshift tents, without basic necessities this New Year, following Israel’s three-year genocide in Gaza.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798771535.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৮:৪৫"
+        },
+        {
+          "headline": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "excerpt": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.United States President Donald Trump has invoked a rarely used Cold War-era law to investigate individuals and organisations suspected of having ties to Cuba’s communist-led government.In a presidential memorandum released by the White House on Thursday, Trump directed the US attorney general,…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b36f88d19e0f-1798764685.jpg?resize=1920%2C1440",
+          "time": "সকাল ৮:১৮"
+        },
+        {
+          "headline": "Trump announces 15 percent tariff on copper imports to US",
+          "excerpt": "United States President Donald Trump has imposed a 15 percent tariff on refined copper imports starting January 1, 2027, sending copper prices soaring.Copper is a key component in electronics as well as the data centres powering the artificial intelligence (AI) boom, making it vital in the race to dominate the technology.Recommended Stories list of 4 itemslist 1 of 4Trump signals no imminent…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+          "author": "By AFP, Reuters and The Associated Press",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=1920%2C1440",
+          "time": "সকাল ৭:৪১"
+        },
+        {
+          "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "excerpt": "⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened.Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3cdea35eba6b078e27861f682a3b6242",
+          "time": "ভোর ৫:২০"
+        },
+        {
+          "headline": "Nigeria recalls UN ambassador over Cuba remarks",
+          "excerpt": "Nigeria has recalled its ambassador to the UN, Jimoh Ibrahim, distancing itself from remarks attributed to the diplomat.Nigeria has recalled its ambassador to the United Nations, Jimoh Ibrahim, distancing itself from remarks attributed to the diplomat condemning US air strikes on Cuba.Mohammed Idris, Nigeria’s minister of information, said in a statement on Thursday that President Bola Tinubu…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b36f7c4-1798764484.jpg?resize=1920%2C1440",
+          "time": "সকাল ৭:৩৪"
+        },
+        {
+          "headline": "European leaders address war, economic challenges in New Year messages",
+          "excerpt": "Ukraine’s Zelenskyy hails military achievements, Germany’s Merz defends economic reforms and Italy’s Mattarella warns of a return to ‘gunboat diplomacy’.European leaders have used their New Year addresses to call for greater security and economic resilience, as Russia’s war on Ukraine approaches its fifth anniversary and concerns mount over the future of the international order.In televised…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6aea00ec-1793720556.jpg?resize=1920%2C1440",
+          "time": "সকাল ৭:০৫"
+        },
+        {
+          "headline": "Betting on the Cuba strike: What we know",
+          "excerpt": "In the dead of night on Monday, the United States military attacked the port in Havana, Cuba – the first US strike on the island since 1961.Minutes later, President Donald Trump announced the military operation on Truth Social, describing it as a preemptive move against Cuba’s drone and missile programme – a claim Havana has denied.Shortly after Trump’s announcement, 61 Polymarket accounts, all…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+          "author": "Tracy J. Jawad",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:৫৮"
+        },
+        {
+          "headline": "Kenya aid cuts deepen refugee hunger",
+          "excerpt": "Dadaab, Kenya – For John Makuar Latjor, food meant to feed his family for two months is gone in a matter of weeks.The South Sudanese refugee lives in Kenya’s Dadaab camp with 11 other family members. Their food assistance, which includes rice, cooking oil, and sometimes sorghum, rarely lasts more than a month.His family often manages just one meal a day. Some days, they go without food…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+          "author": "By Hafsa Abdiwahab Sheikh",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WF11045830-0D6A6504-1798357156.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:৩২"
+        },
+        {
+          "headline": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "excerpt": "The United States has announced higher tariffs on Canadian vehicles and auto parts, raising import duties from 25 to 35 percent in a move likely to escalate trade tensions with Canada.The rate hike, announced on Thursday, was lower than the 50 percent auto tariffs US President Donald Trump had threatened against Canada in August.Recommended Stories list of 3 itemslist 1 of 3Stellantis cuts North…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:১৭"
+        },
+        {
+          "headline": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+          "excerpt": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.US President Donald Trump has said there is “nothing imminent” regarding renewed attacks on Iran, just hours after Iranian Foreign Minister Abbas Araghchi said his country was ready to return to all-out war.Speaking to reporters at his Mar-a-Lago residence in Palm Beach, Florida, late on…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b371a6c-1798773356.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:১৬"
+        },
+        {
+          "headline": "Danes brave icy North Sea for New Year’s Eve swim",
+          "excerpt": "Danes brave icy North Sea for New Year's Eve swimNewsFeedThousands gathered in Sondervig on Denmark’s west coast for an annual New Year’s Eve swim in the icy North Sea. Swimmers say the cold-water dip is a fun way to celebrate together and welcome the year ahead.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798761942.jpg?resize=1920%2C1080&quality=80",
+          "time": "সকাল ৬:০৬"
+        },
+        {
+          "headline": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+          "excerpt": "Skip linksSkip to ContentNavigation menuNewsMiddle EastAfricaAsiaUS & CanadaLatin AmericaEuropeAsia PacificExplainedSportOpinionVideoInteractivesOriginalsFeaturesEconomyHuman RightsClimate CrisisInvestigationsIn PicturesScience & TechnologyPodcastsTravelSponsored ContentLive updates, Video Duration 00 minutes 53 seconds 00:53Iran’s foreign minister sends warning to US on visit to Minab…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+          "author": "Federica Marsi, Shola Lawal",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T020235Z_541231257_RC2DJPAJS7S1_RTRMADP_3_USA-TRUMP-1798769581.jpg?resize=1920%2C1440",
+          "time": "সকাল ৬:০০"
+        },
+        {
+          "headline": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+          "excerpt": "Chinese president strikes a softer tone on Taiwan days after US President Donald Trump appeared to endorse Beijing’s claims over the island.Chinese President Xi Jinping has called on more people in Taiwan to support what he described as the “reunification” of Taiwan with China, days after United States President Donald Trump suggested the self-governing island was part of China.In his televised…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261231__E3Q29MM__v1__HighRes__ChinaPolitics-1798756025.jpg?resize=1920%2C1440",
+          "time": "ভোর ৫:৪৭"
+        },
+        {
+          "headline": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+          "excerpt": "The Democratic Republic of the Congo (DRC) and a rebel alliance that includes the Rwanda-backed M23 armed group have agreed to a monthlong humanitarian pause in fighting during talks in Qatar.Under the agreement announced on Thursday, forces loyal to Kinshasa and the Front for the Refoundation of the Nation (FRN), along with their respective allies, are to cease hostilities on all active fronts…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+          "author": "By AP and Reuters",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/getty_694543237b-1766146851.jpg?resize=1920%2C1440",
+          "time": "ভোর ৫:৪৫"
+        },
+        {
+          "headline": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+          "excerpt": "Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach.In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+          "author": "Achol Arok",
+          "image": "https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=01ef9d9444f7177c063f8f11597c59a8",
+          "time": "সকাল ১০:৫৪"
+        },
+        {
+          "headline": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+          "excerpt": "Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas.The investigation will examine the circumstances leading up to his death, a police spokesperson said on Friday.“The decision of the primacy of the investigation has been made by the Victorian and New South Wales coroners,”…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+          "author": "Achol Arok",
+          "image": "https://i.guim.co.uk/img/media/0321b3f44d951e27eb37d1247ae96eab4fe52e3f/731_0_4192_3353/master/4192.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2ecf38f9e0d49c1d0408ca3d46a3927",
+          "time": "সকাল ৮:২৬"
+        },
+        {
+          "headline": "ভারত–নিয়ন্ত্রিত কাশ্মীরে তুষারধসে চাপা পড়ে অন্তত ৬৫ জনের মৃত্যু",
+          "excerpt": "বিবিসি ভারত-নিয়ন্ত্রিত জম্মু ও কাশ্মীরের গুরেজ এলাকায় উদ্ধার অভিযান চালাচ্ছে দেশটির বিমানবাহিনীছবি: ভারতীয় বিমানবাহিনীভারত-নিয়ন্ত্রিত জম্মু ও কাশ্মীরের গুরেজ উপত্যকার জিজি শেখ নামের একটি প্রত্যন্ত গ্রামে ভয়াবহ তুষারধসে অন্তত ৬৫ জন নিহত হয়েছেন। চলতি সপ্তাহে এ তুষারধসের ঘটনা ঘটে। এতে বেশ কয়েকটি বাড়িঘর বরফে চাপা পড়েছে। বৈরী আবহাওয়া ও ভারী তুষারপাতের কারণে উদ্ধারকাজ ব্যাহত হচ্ছে। এ পর্যন্ত…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/india/0hidz6fzqd",
+          "author": "বিবিসি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2F37j4f85a%2FKashmir-village.webp?rect=0%2C0%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:৪৯"
+        },
+        {
+          "headline": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+          "excerpt": "The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales.On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009. The move,…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+          "author": "Andrew Gregory",
+          "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dc9a0a7563fc92d9e86bfcb42963064a",
+          "time": "সকাল ১১:০০"
+        },
+        {
+          "headline": "New Traitors contestants include professional poker player and wrestler",
+          "excerpt": "A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show The Traitors, which starts on New Year’s Day.The Traitors has been an overwhelming success for the BBC since it first aired in 2022, establishing itself as one of the most watched programmes on British television.The most recent celebrity series, which was won…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+          "author": "Patrick Daly",
+          "image": "https://i.guim.co.uk/img/media/205439783c293852da92c0e1654c1c214be40756/637_0_3010_2410/master/3010.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a33f75de8fdce9b7b7f2da80e84ead15",
+          "time": "সকাল ৬:০১"
+        },
+        {
+          "headline": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+          "excerpt": "Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago.On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury.The actor faces up to 18 months in a county jail, a fine…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+          "author": "Sian Cain",
+          "image": "https://i.guim.co.uk/img/media/fa25ebb10986dbe45c0061ad716e9f8b45c6ad89/0_122_3194_2556/master/3194.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1ca78900b5e6612ba6965f0b7b647050",
+          "time": "সকাল ৯:১৬"
+        },
+        {
+          "headline": "সাজা ঘোষণার এক দিন আগে আত্মহত্যা করলেন ছেলেকে অনাহারে রাখা মা",
+          "excerpt": "তথ্যসূত্র: দ্য ইন্ডিপেনডেন্টদত্তক নেওয়া ছেলেকে অনাহারে রেখেছিলেন অ্যাঞ্জেলা মিটলস্ট্যাডছবি: লারামি কাউন্টি ডিটেনশন সেন্টারযুক্তরাষ্ট্রের ওয়াইওমিং অঙ্গরাজ্যে দত্তক নেওয়া কিশোর ছেলেকে অনাহারে রেখে গুরুতর অপুষ্টির শিকার করার দায় স্বীকার করেছিলেন এক নারী। কারাদণ্ড ঘোষণার এক দিন আগে, স্থানীয় সময় রোববার আত্মহত্যা করেছেন তিনি।অ্যাঞ্জেলা মিটলস্ট্যাড নামের ওই নারীর বয়স ৪৯ বছর। তিনি যুক্তরাষ্ট্রের কলোরাডো…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/usa/pb52kheaan",
+          "author": "তথ্যসূত্র:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Ffgtrzdt2%2FUntitled-2.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "তাইওয়ান দখলে চীনের প্রস্তুতি: কেন বড় যুদ্ধে জড়িয়ে পড়তে পারে যুক্তরাষ্ট্র, জাপান ও রাশিয়া",
+          "excerpt": "তাইওয়ানে হামলার প্রস্তুতি নিচ্ছে চীন। বিশ্বব্যবস্থা বদলে দেওয়ার মতো এই সম্ভাব্য সংঘাত মোকাবিলায় তাইওয়ান ও তার মিত্ররা কতটা প্রস্তুত? নেদারল্যান্ডসে বিশ্বের শীর্ষ আইনপ্রণেতা ও সাবেক প্রতিরক্ষামন্ত্রীদের সঙ্গে কথা বলে সেই উত্তর খুঁজেছেন দ্য ইনডিপেনডেন্টের সাংবাদিক শ্বেতা শর্মা। অনুবাদ: মো. আবু হুরাইরাহ্।তথ্যসূত্র: দ্য ইনডিপেনডেন্টএকটি যুদ্ধজাহাজের ডেক থেকে হেলিকপ্টারগুলো তাইওয়ানের দক্ষিণ-পূর্বের…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/asia/mjykfhknc8",
+          "author": "তথ্যসূত্র:",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F79i6qzmk%2Fchina-war-2027.jpg?rect=0%2C36%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "আতশবাজি ও নানা আয়োজনে বিশ্বজুড়ে নতুন বছর বরণ",
+          "excerpt": "আল–জাজিরা থাইল্যান্ডের রাজধানী ব্যাংককে নতুন বছর বরণের আয়োজনে আতশবাজিতে আলোকিত ওয়াত অরুণ মন্দিরের আকাশ। ৩১ ডিসেম্বর ২০২৬ছবি: রয়টার্সআতশবাজির আলোয় রঙিন হয়ে উঠেছে নিউজিল্যান্ড ও অস্ট্রেলিয়ার আকাশ। বিশ্বের বিভিন্ন দেশে নানা আয়োজনের মধ্য দিয়ে স্বাগত জানানো হয়েছে ২০২৭ সালকে।প্রশান্ত মহাসাগরীয় দ্বীপরাষ্ট্র কিরিবাতি সবার আগে নতুন বছরকে বরণ করে নেয়। দেশটির কিরিতিমাতি দ্বীপে সবার আগে নতুন বছর শুরু হয়।…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/world/lnwzzu51w0",
+          "author": "আল–জাজিরা",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F6e9xonla%2F%E0%A7%A7.avif?rect=0%2C55%2C770%2C404&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৭:৩১"
+        }
+      ],
+      "Tech": [
+        {
+          "headline": "২০২৭ সালে নতুন যেসব মডেলের আইফোন আনতে পারে অ্যাপল",
+          "excerpt": "আহসান হাবীব বছরজুড়েই একাধিক মডেলের আইফোন আনতে পারে অ্যাপলছবি: রয়টার্সআইফোনের ২০ বছর পূর্তি উপলক্ষে ২০২৭ সালে বিশেষ সংস্করণের নতুন আইফোন বাজারে আনতে পারে অ্যাপল। বিশেষ মডেল ছাড়াও বছরজুড়ে আরও কয়েকটি নতুন আইফোন উন্মোচনের পরিকল্পনা রয়েছে প্রতিষ্ঠানটির। সম্ভাব্য তালিকায় রয়েছে আইফোন ১৮, আইফোন ১৮ই, আইফোন এয়ার ২, আইফোন ২০ প্রো ও আইফোন ২০ প্রো ম্যাক্স। প্রযুক্তিবিষয়ক বিভিন্ন ওয়েবসাইটের প্রতিবেদন অনুযায়ী,…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/technology/gadget/8vjs9vejma",
+          "author": "আহসান হাবীব",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F333mzqvc%2Fapple.-reuters.png?rect=0%2C0%2C953%2C500&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ১০:৩০"
+        },
+        {
+          "headline": "কেন খ্রিষ্টীয় নববর্ষ একেক দেশে একেক সময়ে আসে",
+          "excerpt": "জাহিদ হোসাইন খান টাইমজোন মানচিত্রে মান টাইমজোন ও আন্তর্জাতিক সময়রেখাব্রিটানিকাপ্রতিবছর ৩১ ডিসেম্বর রাত পেরিয়ে ১ জানুয়ারি আসার মুহূর্তটি পৃথিবীর সব দেশে একসঙ্গে ঘটে না। প্রশান্ত মহাসাগরের কোনো দ্বীপরাষ্ট্র যখন নতুন বছরের আলোয় উদ্ভাসিত হয়, তখন বিশ্বের অন্য প্রান্তে মানুষ আগের দিনের কাজ বা উৎসবের প্রস্তুতিতে ব্যস্ত থাকে। ইংরেজি নববর্ষের এই ভিন্ন ভিন্ন আগমনের মূল কারণ লুকিয়ে আছে পৃথিবীর ঘূর্ণন,…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/technology/science/afxk4hktet",
+          "author": "জাহিদ হোসাইন খান",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fgesur8ip%2Ftime.jpg?rect=0%2C69%2C1000%2C525&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "FCC grants second approval for an orbital AI data center",
+          "excerpt": "American company Starcloud gets permission to deploy 88,000 satellites for its…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+          "author": "Mariella Moon",
+          "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
+          "time": "সকাল ৯:৩৯"
+        },
+        {
+          "headline": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+          "excerpt": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.AI is making things messier in both directions. Researchers are finding bugs faster, criminals are…",
+          "source": "The Hacker News",
+          "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+          "author": "The Hacker News",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg",
+          "time": "সকাল ৮:০৩"
+        },
+        {
+          "headline": "Linux Release Roundup (December 2026)",
+          "excerpt": "The clock has just about run down on 2026, but before we all start writing the wrong year on things (no? just me?), there’s time to sweep up a few of December’s other Linux app updates.\n\n\n\nAs ever, these roundups cover the software releases that didn’t get a dedicated post and over-engineered hero graphic. Plenty did: Mozilla Firefox 162 (resolving a 13-year old request), OpenShot 4.3…",
+          "source": "omg! ubuntu",
+          "link": "https://www.omgubuntu.co.uk/2026/12/linux-app-release-roundup-december-2026",
+          "author": "Joey Sneddon",
+          "image": "https://www.omgubuntu.co.uk/wp-content/uploads/2026/12/lrr-dec-2026.webp",
+          "time": "ভোর ৫:৫৮"
+        }
+      ],
+      "Entertainment": [
+        {
+          "headline": "বছরের শেষ রাতে এক ঘণ্টার পরিবেশনায় ২৪ কোটি টাকা নিয়েছিলেন তিনি",
+          "excerpt": "বিনোদন ডেস্ক জর্জ মাইকেলছবি: এএফপিএক ঘণ্টার একটি ব্যক্তিগত অনুষ্ঠানে গান গেয়ে ১৫ লাখ পাউন্ড পারিশ্রমিক পেয়েছিলেন ব্রিটিশ সংগীতশিল্পী জর্জ মাইকেল। ২০০৬ সালের শেষ রাতে রাশিয়ার মস্কোর বাইরে এক ধনকুবেরের নববর্ষ উদ্‌যাপনের অনুষ্ঠানে গান গেয়েছিলেন তিনি। বাংলাদেশি মুদ্রায় বর্তমান বিনিময় হার অনুযায়ী, এর পরিমাণ প্রায় ২৪ কোটি টাকা! অনুষ্ঠানে অতিথি ছিলেন ৩০০ জন। তাঁদের সামনে গান গাইতে জর্জ মাইকেলের সঙ্গে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/song/zcc1r5gvyi",
+          "author": "বিনোদন ডেস্ক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fx2lh2lxt%2F0x0-singer-george-michael-died-of-natural-causes-coroner-says-1488897389732.webp?rect=0%2C14%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৯:১৫"
+        },
+        {
+          "headline": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
+          "excerpt": "বিনোদন প্রতিবেদক ঢাকানতুন বছরে চমক নিয়ে আসছেন তারকারা। কোলাজ বড় তারকাদের নিয়ে জমজমাট বছরের অপেক্ষা, ২০২৭ সালে ঢালিউডে আসছে নতুন সিনেমা। শাকিব খান, আফরান নিশো, সিয়াম আহমেদ, মোশাররফ করিম, চঞ্চল চৌধুরী—বড় পর্দায় ফিরছেন জনপ্রিয় তারকারা। দুই ঈদকে ঘিরে এরই মধ্যে ঘোষণা এসেছে বেশ কয়েকটি সিনেমার। বিশেষ করে ঈদুল ফিতর ও ঈদুল আজহাকে ঘিরে প্রস্তুতি নিচ্ছেন প্রযোজক ও নির্মাতারা। কোনোটি অ্যাকশনধর্মী, কোনোটি…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/entertainment/dhallywood/kyo56pwp4q",
+          "author": "বিনোদন প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F22pbdv5v%2Fcb7c7968-6c5c-4df5-af13-69635e24bdf0.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+          "time": "সকাল ৮:০০"
+        },
+        {
+          "headline": "I really want to break the habit of staying up late: Khairul Basar",
+          "excerpt": "After a year marked by strong audience appreciation for his performances in \"Eta Amaderi Golpo\" and \"Fire Ashar Golpo\", Khairul Basar is looking forward to exploring new creative possibilities in 2027. While the response to his recent work has been encouraging, the actor hopes the coming year will bring more diverse storytelling, unconventional projects and opportunities to step beyond familiar…",
+          "source": "The Daily Star Entertainment",
+          "link": "https://www.thedailystar.net/culture/entertainment/news/i-really-want-break-the-habit-staying-late-khairul-basar-4374631",
+          "author": "Sharmin Joya",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/OC_Khairul%20Basar_16Dec%20%287%29_0.jpg",
+          "time": "সকাল ১১:০০"
+        },
+        {
+          "headline": "Less stress, fewer material desires: Nazifa Tushi's hopes for 2027",
+          "excerpt": "Published : 1 January 2027\n            \n          \n          •\n                Updated : 1 January 2027, 10:00\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tSharmin Joya\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhotos: Star\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nUndoubtedly, 2026 was one of the most rewarding years of Nazifa Tushi's career. With each…",
+          "source": "The Daily Star Entertainment",
+          "link": "https://www.thedailystar.net/culture/entertainment/news/less-stress-fewer-material-desires-nazifa-tushis-hopes-2027-4374666",
+          "author": "Sharmin Joya",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Nazifa%20tushi.png",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "I want to choose peace without feeling guilty: Tasnia Farin",
+          "excerpt": "Published : 1 January 2027\n            \n          \n          •\n                Updated : 1 January 2027, 10:00\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tSharmin Joya\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Sheikh Mehedi Morshed \n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nTasnia Farin hopes to make 2027 a year of creative exploration, personal growth…",
+          "source": "The Daily Star Entertainment",
+          "link": "https://www.thedailystar.net/culture/entertainment/news/i-want-choose-peace-without-feeling-guilty-tasnia-farin-4374596",
+          "author": "Sharmin Joya",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/SMM_4397.jpg",
+          "time": "সকাল ১০:০০"
+        },
+        {
+          "headline": "I want to step outside my comfort zone this year: Mehazabien Chowdhury",
+          "excerpt": "Published : 1 January 2027\n            \n          \n          •\n                Updated : 1 January 2027, 09:00\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tSharmin Joya\n\t\t\t\t\t\t\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhotos: Collected\n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nAs 2027 approaches, Mehazabien Chowdhury is looking forward to a year of creative…",
+          "source": "The Daily Star Entertainment",
+          "link": "https://www.thedailystar.net/culture/entertainment/news/i-want-step-outside-my-comfort-zone-year-mehazabien-chowdhury-4374626",
+          "author": "Sharmin Joya",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/34fb55fb-79e5-4696-80db-734565180c4e.jpg",
+          "time": "সকাল ৯:০০"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2026-12-31T23:11:15.874Z",
     "file": "runs/2026-12-31-2311.html",
     "counts": {
