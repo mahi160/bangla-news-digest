@@ -1,5 +1,601 @@
 [
   {
+    "dt": "2027-01-01T23:16:16.941Z",
+    "file": "runs/2027-01-01-2316.html",
+    "counts": {
+      "Local": 8,
+      "International": 27,
+      "Tech": 13,
+      "Sports": 16
+    },
+    "grouped": {
+      "Tech": [
+        {
+          "headline": "Google raises Pixel 11 prices by up to $350",
+          "excerpt": "Skip to main contentThe base Pixel 11 Pro now costs $1,199 instead of $1,099.The base Pixel 11 Pro now costs $1,199 instead of $1,099.by  Emma RothJan 1, 2027, 6:03 PM UTCPhoto: David Imel / The VergeEmma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.Google has raised prices across its Pixel…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "author": "Emma Roth",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0%2C10.731298651824%2C100%2C78.537402696352&w=1200",
+          "time": "রাত ১২:০৩"
+        },
+        {
+          "headline": "Google raises Pixel 11 prices to start 2027, up to $350 more",
+          "excerpt": "Google has kicked off the new year with some new price hikes on the Pixel 11 series, with some variants up by hundreds.\n\n\n\nThe Pixel 11 series launched in August with a price hike over the prior generation, no surprise amid RAMageddon impacts. But Google is now issuing another price hike to its flagship series to start the new year.\n\n\n\nNew prices start as follows in the US, effective immediately…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+          "author": "Ben Schoon",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-and-Googlebook.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১০:৪৯"
+        },
+        {
+          "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "excerpt": "Bubbling up\n  \n\n      \n\n      \n\n      \n        Math describing a soap solution flowing past an obstacle matches quantum behavior.\n      \n\n              \n          \n\n\n\n  \n\n  \n      \n    \n    \n                      \n                      \n          In quantum fluids, huge numbers of particles share a single quantum state and behave as one, which allows them to flow without any friction. Most of…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "author": "Jacek Krywko",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+          "time": "রাত ১:০১"
+        },
+        {
+          "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "author": "Sean Hollister",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+          "time": "রাত ৩:০৮"
+        },
+        {
+          "headline": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "excerpt": "The data includes chat titles, page addresses and device locations. \n            \n\n    \n                \n                                \n                                \n                         \n                                             \n                                                    \n                            \n                        \n                    \n                   …",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "author": "Billy Steele",
+          "image": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+          "time": "ভোর ৪:৩৬"
+        },
+        {
+          "headline": "Google Antigravity kicks off 2027 with Gemini quota reset",
+          "excerpt": "Following the previous one on Christmas Eve, Google Antigravity is rolling out another Gemini quota reset to celebrate 2027.\n\n\n\nThis afternoon’s reset comes with a tease from Google’s Varun Mohan that “2026 had so many updates to the product but 2027 will make it seem like a slow year.”\n\n\n\nLast week, Google published an Antigravity 2026 recap highlighting 318 releases across 45 weeks. September…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Googlebook-Antigravity-Macro.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "ভোর ৫:১৩"
+        },
+        {
+          "headline": "Bacterial debris can reset cells' internal clocks",
+          "excerpt": "What time is it?\n  \n\n      \n\n      \n\n      \n        Different cells respond differently, and we don’t know what mediates the effect.\n      \n\n              \n          \n\n\n\n  \n\n  \n      \n    \n    \n                      \n                      \n          In nearly every cell in the human body, a handful of proteins rise and fall in a cycle that takes about 24 hours and acts as an internal clock.…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+          "author": "Jacek Krywko",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+          "time": "রাত ১১:০১"
+        },
+        {
+          "headline": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+          "excerpt": "The AI notetaking company said it is notifying affected customers by…",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "author": "Cheyenne MacDonald",
+          "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
+          "time": "রাত ১০:৫০"
+        },
+        {
+          "headline": "Google botched the Pixel HiLight launch, but potential remains",
+          "excerpt": "You only get one chance to make a first impression. The HiLight notification light on the Pixel 11 Pro, Pro XL, and Fold botched its debut by launching with too few features. That said, it’s now something I use regularly, and I think Google should keep iterating on it. There is potential for HiLight to be a differentiator for the Pixel series.\n\n\n\nThe rumors around HiLight were more interesting…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2027/01/01/pixel-hilight-potential/",
+          "author": "Abner Li",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-11-Pro-Hilight-Phone-Call.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ২:০০"
+        },
+        {
+          "headline": "Meet the NSA's top secret hidden figures: the Queens of Code",
+          "excerpt": "Ask someone to name a historical female computer scientist and they’ll likely point to Ada Lovelace, Grace Hopper, or  Margaret Hamilton. Very few people would cite Dottie Toplitzky Blum, Virginia Jenkins Riley, or Nancy Welker, all of whom worked for the US National Security Agency (NSA) as computer programmers during the 1960s, 1970s, and 1980s. They and other unsung heroines at the forefront…",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+          "author": "Jennifer Ouellette",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+          "time": "রাত ১০:২১"
+        },
+        {
+          "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "excerpt": "Emma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that “Sift doesn’t need all this data, and we…",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "author": "Emma Roth",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "time": "রাত ১০:৫৬"
+        },
+        {
+          "headline": "Plaud says data breach compromised user recordings and AI transcripts",
+          "excerpt": "Users with Plaud AI’s recording hardware and a data subscription received a notice from the company stating a “cybersecurity incident” took place. The breach affected user-recorded files and transcripts stored in the app.\n\n\n\nPlaud says the data breach took place sometime on or before December 15, when the company discovered “unauthorized activity” within its AWS cloud storage structure. The…",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+          "author": "Andrew Romero",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/06/Desk-Roundup-2025-Plaud-Note-2.jpg?quality=82&strip=all&resize=1200,628",
+          "time": "রাত ১০:১৮"
+        },
+        {
+          "headline": "Proton Drive’s Linux client is in testing (for a lucky few)",
+          "excerpt": "Proton Drive’s long-awaited Linux client, which you some have feared was an urban legend, is now being tested by a select group of users.\n\n\n\nSome subscribers to Proton Visionary, a premium plan available to the company’s most ardent supporters, can access an early version of the new Proton Drive Linux app. On Reddit, someone with access shared their impressions.\n\n\n\n‘I installed the app on Ubuntu…",
+          "source": "omg! ubuntu",
+          "link": "https://www.omgubuntu.co.uk/2027/01/proton-drive-linux-app-in-testing",
+          "author": "Joey Sneddon",
+          "image": "https://www.omgubuntu.co.uk/wp-content/uploads/2026/06/proton-drive-linux.webp",
+          "time": "রাত ১০:৪০"
+        }
+      ],
+      "Local": [
+        {
+          "headline": "কৃষিগুচ্ছের ভর্তি পরীক্ষায় ডিভাইসে জালিয়াতির পরিকল্পনা, হোতাসহ গ্রেপ্তার ২",
+          "excerpt": "বিশেষ প্রতিবেদক ঢাকাজিজ্ঞাসাবাদে ডিভাইস সরবরাহকারী সিন্ডিকেট সম্পর্কে গুরুত্বপূর্ণ তথ্য পাওয়া গেছে বলে জানিয়েছে ডিবিছবি: ডিএমপির সৌজন্যেকৃষিগুচ্ছের ভর্তি পরীক্ষায় ডিভাইস ব্যবহার করে জালিয়াতির পরিকল্পনার অভিযোগে একটি চক্রের হোতাসহ দুই সদস্যকে গ্রেপ্তার করেছে ঢাকা মহানগর পুলিশের (ডিএমপি) গোয়েন্দা বিভাগ (ডিবি)। তাঁদের কাছ থেকে ৩০টি ব্লুটুথ ডিভাইস, ৩০টি মাইক্রো ইয়ারপিস ও চারটি মুঠোফোন উদ্ধার করা…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/crime/whnutf6l1i",
+          "author": "বিশেষ প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fvl48rdra%2FPlan-to-Cheat.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:৩২"
+        },
+        {
+          "headline": "এক দিনে ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু",
+          "excerpt": "বিশেষ প্রতিবেদক ঢাকাকেরানীগঞ্জে ঢাকা কেন্দ্রীয় কারাগারফাইল ছবি: প্রথম আলোঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু হয়েছে। শুক্রবার তাঁদের একজন ঢাকা মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন অবস্থায় এবং অপরজন হাসপাতালে নেওয়ার পর মারা যান। তাঁরা হলেন হাজতি ইমান আলী (৬১) ও কয়েদি কবির শেখ (৫৫)।ইমান আলী গত সোমবার কারাগারে অসুস্থ হয়ে পড়লে তাঁকে ঢাকা মেডিকেল কলেজ হাসপাতালে ভর্তি করা হয়। অন্যদিকে শুক্রবার…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/capital/n0mqi2a9n8",
+          "author": "বিশেষ প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-03-19%2Fm9d2xyad%2FUntitled-2.jpg?rect=0%2C19%2C1000%2C525&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:০৮"
+        },
+        {
+          "headline": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা, দুই যুবক নিহত",
+          "excerpt": "বিশেষ প্রতিবেদক ঢাকাসড়ক দুর্ঘটনার প্রতীকী ছবিএ আই দিয়ে তৈরিরাজধানীর ডেমরায় একটি গাড়ির ধাক্কায় মোটরসাইকেলের দুই আরোহী নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও একজন। শুক্রবার দিবাগত রাতে সুলতানা কামাল সেতুর পশ্চিম পাশে এ দুর্ঘটনা ঘটে।নিহত দুজন হলেন শ্রাবণ (২২) ও রাইয়ান (২০)। আহত হয়েছেন নাজমুল (২৩)। তাঁরা সবাই নারায়ণগঞ্জের রূপগঞ্জে রূপচাঁদা কোম্পানিতে চাকরি করতেন বলে জানা গেছে। আহত ব্যক্তিদের হাসপাতালে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/capital/8whrlcfy87",
+          "author": "বিশেষ প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-06-11%2Fi3ca133o%2FChatGPT-Image-Jun-11-2025-121956-PM.png?rect=0%2C180%2C1024%2C538&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:০৪"
+        },
+        {
+          "headline": "ক্যান্টনমেন্টে ট্রেনের ধাক্কায় কুরিয়ার কর্মী নিহত",
+          "excerpt": "বিশেষ প্রতিবেদক ঢাকাপ্রতীকী ছবিরাজধানীর ক্যান্টনমেন্টের স্টাফ রোড এলাকায় রেললাইন পার হওয়ার সময় ট্রেনের ধাক্কায় মো. হারুন অর রশিদ (৫৫) নামের এক ব্যক্তি নিহত হয়েছেন। শুক্রবার বেলা আড়াইটার দিকে এ দুর্ঘটনা ঘটে। তিনি একটি কুরিয়ার সার্ভিসে চাকরি করতেন।হারুন অর রশিদের ভাগনে সাদমান হোসেন প্রথম আলোকে বলেন, তাঁর মামা ঢাকায় করতোয়া কুরিয়ার সার্ভিস নামের একটি বেসরকারি প্রতিষ্ঠানে চাকরি করতেন। প্রতিদিনের মতো…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/capital/u9dapvyr7c",
+          "author": "বিশেষ প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2021-12%2F06c0832e-1dd6-4e7d-9649-ea7e807e9fa9%2Frailway_accident.png?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ২:০০"
+        },
+        {
+          "headline": "গোপালগঞ্জে সংঘর্ষ-গুলি, নিহত ৬, অনির্দিষ্টকালের জন্য ১৪৪ ধারা জারি",
+          "excerpt": "নিজস্ব প্রতিবেদক ও প্রতিনিধি ঢাকা ও গোপালগঞ্জআইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে আহত ব্যক্তিদের গোপালগঞ্জ মেডিকেল কলেজ হাসপাতালে ভর্তি করা হয়েছে। শুক্রবার পৌনে ৯টার দিকে তোলাছবি: প্রথম আলোগোপালগঞ্জে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সংঘর্ষ হয়েছে। এতে গুলিতে গতকাল শুক্রবার রাত সাড়ে ১১টা পর্যন্ত অন্তত ৬ জন নিহত হওয়ার খবর পাওয়া গেছে। এই পরিস্থিতিতে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/district/y63r22mgit",
+          "author": "নিজস্ব প্রতিবেদক, প্রতিনিধি",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fwssfo7td%2FWhatsApp-Image-2027-01-01-at-9.40.24-PM.jpeg?rect=0%2C30%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১:২৩"
+        },
+        {
+          "headline": "ড্রোনের ফুটেজ ও ছবি দেখে শনাক্ত করা হচ্ছে হামলাকারীদের",
+          "excerpt": "দেশজুড়ে বিশেষ অভিযান ড্রোনের ফুটেজ ও ছবি দেখে শনাক্ত করা হচ্ছে হামলাকারীদেরঢাকাগোপালগঞ্জ পুলিশ লাইনস এলাকায় সড়কে সেনাবাহিনীর টহলছবি: ভিডিও থেকে নেওয়াশেখ হাসিনার দেশে ফেরার ঘোষণা ঘিরে হামলা, ভাঙচুর ও অগ্নিসংযোগের পর দেশজুড়ে যৌথবাহিনীর বিশেষ অভিযান চলছে। নাশকতার ঘটনায় জড়িত ব্যক্তিদের ছবি পাঠানো হচ্ছে জেলায় জেলায়। এক জেলা থেকে অন্য জেলায় গিয়ে কারা নাশকতায় অংশ নিয়েছেন, তা–ও খুঁজে বের করতে বলা হয়েছে…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/crime/dvp7qhusvr",
+          "author": "মাহমুদুল হাসান",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fxpn9pi67%2Fgopalgonj_3.jpg?rect=0%2C106%2C1272%2C668&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১২:০০"
+        },
+        {
+          "headline": "গোপালগঞ্জসহ আশপাশের জেলায় যৌথ বাহিনীর অভিযানে গ্রেপ্তার ২৯, আছে হাসিনার পরিবারের ৩ সদস্য",
+          "excerpt": "বিশেষ প্রতিবেদক ঢাকাছবি: স্বরাষ্ট্র মন্ত্রণালয়ের ফেসবুক পেজগোপালগঞ্জ ও আশপাশের জেলায় যৌথ বাহিনীর ১৭টি অভিযানে ২৯ জনকে গ্রেপ্তার করা হয়েছে। তাঁদের মধ্যে আওয়ামী লীগের পলাতক নেত্রী শেখ হাসিনার পরিবারের তিন সদস্য রয়েছেন। নাশকতা, অগ্নিসংযোগ, ভাঙচুর ও বিশৃঙ্খলা সৃষ্টির অভিযোগে ৩১ ডিসেম্বর সকাল ৮টা থেকে ১ জানুয়ারি সকাল ৮টা পর্যন্ত এসব অভিযান চালানো হয়।শুক্রবার রাতে স্বরাষ্ট্র মন্ত্রণালয়ের ভেরিফায়েড…",
+          "source": "Prothom Alo",
+          "link": "https://www.prothomalo.com/bangladesh/gfqjpehycr",
+          "author": "বিশেষ প্রতিবেদক",
+          "image": "https://media.prothomalo.com/prothomalo-bangla%2F2025-04-21%2Fip86dsgz%2Frumorscanne_2.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+          "time": "রাত ১০:৫৩"
+        },
+        {
+          "headline": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করলো বিশ্ব",
+          "excerpt": "বৃহস্পতিবার যা যা ঘটেছে:\n      বর্ণিল নানান আয়োজনে বিশ্বব্যাপী ইংরেজি ২০২৭ সালকে স্বাগত জানানো শুরু হয়েছে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগেই ইংরেজি নতুন বছরকে স্বাগত জানান প্রশান্ত মহাসাগরীয় কিছু দ্বীপের বাসিন্দারা। এশিয়া মহাদেশের মধ্যে নতুন বছরকে প্রথম স্বাগত জানিয়েছে জাপান, দক্ষিণ কোরিয়া, উত্তর কোরিয়া, পালাউ।\n    \n      ইংরেজি নববর্ষবরণ ঘিরে ঢাকায় আতশবাজি, পটকা, ফানুস ও গ্যাস…",
+          "source": "BBC Bangla",
+          "link": "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/250f/live/e61d1a30-0531-11f2-99bc-6bc8f8b395ce.jpg",
+          "time": ""
+        }
+      ],
+      "International": [
+        {
+          "headline": "গোপালগঞ্জে যৌথবাহিনী-আওয়ামী লীগ সংঘর্ষে নিহত ছয়, ১৪৪ ধারা জারি",
+          "excerpt": "Published ৪ ঘন্টা আগেপড়ার সময়: ২ মিনিটবাংলাদেশের গোপালগঞ্জের টুঙ্গিপাড়া উপজেলায় শুক্রবার সন্ধ্যায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সাথে যৌথ বাহিনীর সদস্যদের সংঘর্ষ হয়েছে। এতে গুলিবিদ্ধ হয়ে অন্তত ছয়জন নিহত হয়েছে বলে জানা গেছে।এই ঘটনার প্রেক্ষাপটে স্থানীয় প্রশাসন গোপালগঞ্জ জেলায় ১৪৪ ধারা জারি করেছে। এর কারণ হিসেবে বলা হয়েছে, গোপালগঞ্জ জেলায় আইন শৃঙ্খলার অবনতি হয়েছে, সেহেতু সার্বিক…",
+          "source": "BBC Bangla World",
+          "link": "https://www.bbc.com/bengali/articles/crwyy67lde4do?at_medium=RSS&at_campaign=rss",
+          "author": "BBC News বাংলা",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_bengali/9790/live/f47cd8a0-0611-11f2-9442-7bcd45367936.jpg",
+          "time": "রাত ১২:৪৭"
+        },
+        {
+          "headline": "UK migrant crossings fall to lowest level in six years in 2026",
+          "excerpt": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.The number of people who reached the United Kingdom across the English Channel fell to its lowest level in six years in 2026, government figures show.In its latest data report updated on Friday, the UK Home Office said 25,636 people arrived from France, often in small boats.…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b381d3c42bd5-1798839612.jpg?resize=1920%2C1440",
+          "time": "ভোর ৪:৫২"
+        },
+        {
+          "headline": "Did Iran supply Cuba with drones? What we know about US claims",
+          "excerpt": "The United States has suggested that Iran may have supplied Cuba with some of the weaponry that Washington cited to justify the strikes on Havana on December 28.US President Donald Trump said on Wednesday that some of the more advanced weaponry “could have” come from Iran.Recommended Stories list of 3 itemslist 1 of 3Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?list…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+          "author": "Mahmoud Sayed",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3803e8-1798833128.jpg?resize=1920%2C1440",
+          "time": "ভোর ৪:৩২"
+        },
+        {
+          "headline": "Several injured after truck explodes in New York",
+          "excerpt": "NewsFeedAt least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day. Preliminary NYPD findings suggest the blast was accidental, caused by a propane tank connected to a makeshift stove inside the truck.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798840176.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৩:৪৯"
+        },
+        {
+          "headline": "New year storm hits California",
+          "excerpt": "NewsFeedFlood alerts remain in place across southern California due to a winter storm that has lasted several days. Parts of Los Angeles were flooded and new year celebrations have been cancelled across the state.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798839955.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ৩:৪৬"
+        },
+        {
+          "headline": "French police investigate new year explosion that injured dozens",
+          "excerpt": "NewsFeedFrench police are examining the wreckage after a New Year’s Eve bonfire explosion in northern France left 36 people injured. The blast shattered windows in surrounding buildings, prompting a major emergency response.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798838867.jpg?resize=1728%2C1080&quality=80",
+          "time": "রাত ৩:২৭"
+        },
+        {
+          "headline": "Goma residents cling to hope for 2027 amid persistent insecurity",
+          "excerpt": "NewsFeedGoma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis. Hundreds of civilians were killed and access to food, clean water and medical supplies was disrupted nearly a year ago when Rwanda-backed M23 rebels seized the city.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798836059.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ২:৪১"
+        },
+        {
+          "headline": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+          "excerpt": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.The United Nations Interim Force in Lebanon (UNIFIL) has begun the process of its “orderly drawdown and withdrawal” following the end of its mission.In a statement on Friday, UNIFIL said that, following the end of its mandate on Thursday, a phased pull-out would be “completed by the end of 2027”.Recommended Stories…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37ff81-1798832001.jpg?resize=1920%2C1440",
+          "time": "রাত ২:১৮"
+        },
+        {
+          "headline": "Thousands take part in Dutch new year dive into sea",
+          "excerpt": "NewsFeedMore than 10,000 people in the Netherlands have welcomed the new year by diving into the North Sea as part of an annual tradition.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798833629.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ২:০০"
+        },
+        {
+          "headline": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+          "excerpt": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF – an accusation Addis Ababa rejects.Prime Minister Abiy Ahmed has accused Sudan of allowing unnamed external parties to exploit its civil war in order to “settle their scores” with Ethiopia, as the neighbours trade accusations of deadly cross-border attacks.In a five-page statement addressing Ethiopia’s relations with…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ad211a2-1792151970.jpg?resize=1200%2C675",
+          "time": "রাত ১:৫৯"
+        },
+        {
+          "headline": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+          "excerpt": "NewsFeedAn Israeli military vehicle attempts to run over journalists covering a raid in the occupied West Bank, while six children watch their mother being arrested. Meanwhile, Netanyahu defends soldiers accused of using Palestinians as human shields and demands protection for himself and his family.\n\nAl Jazeera’s Reem Takieddine has more.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798831417.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১:২৩"
+        },
+        {
+          "headline": "Venezuelan opposition leader Machado calls for protests demanding elections",
+          "excerpt": "Maria Corina Machado is seeking to pressure the country’s interim government to commit to a presidential vote.Venezuelan opposition leader Maria Corina Machado has called for demonstrations later this month to demand that presidential elections be held this year, as pressure grows on the country’s interim government to set a date.In a New Year’s video message on social media on Friday, Machado…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-1.02.54-PM-1798826604.png?resize=1920%2C1440",
+          "time": "রাত ১:১৫"
+        },
+        {
+          "headline": "What might happen if the global cost of living crisis continues?",
+          "excerpt": "Inside StoryGovernments grapple with domestic impact of international crises.Making ends meet has become difficult for millions of people around the world.Conflicts, high energy prices and disruptions in the Gulf have all played a role, and finding solutions has become even more difficult in today’s divided world.Recommended Stories list of 3 itemslist 1 of 3What’s next for the global economy in…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798826714.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১২:৩৭"
+        },
+        {
+          "headline": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+          "excerpt": "Shelling has hit a mosque in the besieged Yemeni city of Taiz and wounded three civilians, local authorities say, as fighting intensifies between government forces and the Houthis in the mountains south of the city.The government-affiliated Siege Affairs Office in Taiz accused the Houthis of shelling the Uqba Ibn Nafi Mosque in the eastern al-Jahmaliya neighbourhood as worshippers gathered for…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37d09f-1798819999.jpg?resize=1920%2C1440",
+          "time": "রাত ১২:১৯"
+        },
+        {
+          "headline": "Cuba relying on China to develop drones, US intel assessment claims",
+          "excerpt": "The new report reveals Havana’s growing military ties with Beijing amid growing questions over the US attack.Cuba is relying heavily on China to develop uncrewed drone systems, according to a declassified intelligence assessment sent to the United States Congress as questions continue to mount over President Donald Trump’s justification for ordering military strikes against the Caribbean…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=1920%2C1440",
+          "time": "রাত ১১:৪২"
+        },
+        {
+          "headline": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+          "excerpt": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.Rescue teams are continuing to search for survivors after two separate avalanches in Indian-administered Kashmir killed a total of 72 people this week.An avalanche in Abdulahan village in Bandipora, in the remote, high-altitude Gurez valley, killed 13 people and left one person missing, officials said…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26365355706067-1798818687.jpg?resize=1920%2C1440",
+          "time": "রাত ১১:৩৩"
+        },
+        {
+          "headline": "New Year floods and landslides hit Indonesia",
+          "excerpt": "NewsFeedFloods and landslides have affected at least six provinces in Indonesia, with at least five people killed in Central Sulawesi. Rescue operations to find missing people are ongoing.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798823464.jpg?resize=1901%2C1080&quality=80",
+          "time": "রাত ১১:১১"
+        },
+        {
+          "headline": "Two Palestinian children injured during Israeli settler attack in West Bank",
+          "excerpt": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.Two Palestinian children have been injured during an attack by Israeli settlers west of Nablus in the occupied West Bank, as raids and settler pogroms continue into the new year.The Palestine Red Crescent Society (PRCS) said its medical teams treated two children, aged five and…",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+          "author": "Al Jazeera Staff",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37c82fef17-1798817839.jpg?resize=1920%2C1440",
+          "time": "রাত ১১:০৬"
+        },
+        {
+          "headline": "Israeli tanks advance in southern Syria on first day of 2027",
+          "excerpt": "NewsFeedIsraeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027, amid reports of three incursions across southern Syria. The advance follows more than 1,000 reported Israeli incursions in 2026, alongside civilian detentions, protests, and allegations of abuse.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798822055.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১০:৪৭"
+        },
+        {
+          "headline": "Chinese astronauts ring in 2027 from orbit",
+          "excerpt": "NewsFeedChina’s three astronauts aboard the Tiangong S pace Station welcomed 2027 from 400km above Earth, sending New Year wishes of peace, prosperity and good health. The crew will continue scientific experiments and station operations into the new year.Published On 1 Jan 2027",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+          "author": "",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798821041.jpg?resize=1920%2C1080&quality=80",
+          "time": "রাত ১০:৩০"
+        },
+        {
+          "headline": "Explosions reported in Iranian cities after Trump meets with security aides",
+          "excerpt": "Iranian state media reported explosions in Tehran and the city of Mashhad on Friday.The extent of the explosions were not immediately clear.News of the explosions came shortly after Donald Trump met with national security advisers regarding potential military action.skip past newsletter promotionafter newsletter promotionMore details soon …",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/af3377a332d2f8e1fa9d98688686b76bc3f6760c/263_0_2630_2104/master/2630.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1fd6c78b0d4321c09c98262b3f621dce",
+          "time": "ভোর ৪:৫৮"
+        },
+        {
+          "headline": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+          "excerpt": "Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday.At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing.Police said 47 bodies had been collected from Gund Gul…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=02e6905a4c86ce21abb705d4b19e9206",
+          "time": "রাত ১২:২৮"
+        },
+        {
+          "headline": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+          "excerpt": "If 2026 was Nigel Farage’s political annus horribilis, at least he ended it on a personal high – by getting married for the third time. But he badly needs his party to make a political comeback in 2027.The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June. Then came Labour’s recovery under Andy Burnham, Restore Britain’s…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+          "author": "Ben Quinn",
+          "image": "https://i.guim.co.uk/img/media/21d950599e1e88fc691ba4e1cbe808fed9d28df2/441_0_4677_3742/master/4677.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f7fbbf1858a2af511c2d4195ca0d8130",
+          "time": "রাত ১১:০৫"
+        },
+        {
+          "headline": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+          "excerpt": "Nigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with his close ally the convicted fraudster George Cottrell as his best man. The Reform UK leader invited about 60 guests for a secret ceremony at the St Osyth Priory estate in Essex, with those attending not told in advance that it was a wedding, the Sun reported. Reform’s honorary treasurer, Nick Candy, was among…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+          "author": "Rowena Mason",
+          "image": "https://i.guim.co.uk/img/media/b88495d8437b219046b7aea397d8ebf9d8ea6663/185_0_3145_2515/master/3145.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=449226aa587cbdc313fa9d40141786a6",
+          "time": "রাত ১০:৫৪"
+        },
+        {
+          "headline": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+          "excerpt": "Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer.Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+          "author": "Guardian staff reporter",
+          "image": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4477ed23dcfd974240cf9990b9c5212e",
+          "time": "রাত ৩:৫৪"
+        },
+        {
+          "headline": "Manhattan explosion linked to makeshift stove on truck injures eight",
+          "excerpt": "Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city.The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+          "author": "Sara Braun",
+          "image": "https://i.guim.co.uk/img/media/ab4a72447805ba128eaaaeb2d7c78d5fe4aae467/257_0_7678_6144/master/7678.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8746c236dd2b9b3b50bc2e70bf3bb0cf",
+          "time": "রাত ৩:২০"
+        },
+        {
+          "headline": "Virginia governor declares state of emergency to tackle cyber threats",
+          "excerpt": "Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month.The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels…",
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+          "author": "Sara Braun",
+          "image": "https://i.guim.co.uk/img/media/48c56a811bf6d62062d36dff2069cf0cbc155856/250_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=297ccc9bae57aec864e56571f4253ca4",
+          "time": "রাত ১১:৪১"
+        }
+      ],
+      "Sports": [
+        {
+          "headline": "My family received death threats - Calvert-Lewin",
+          "excerpt": "Leeds United striker Dominic Calvert-Lewin said scoring against former club Everton was about \"more than football\" after revealing that his family received death threats when he left the Toffees in 2025.Calvert-Lewin has been in brilliant form this season and scored his 12th Premier League goal of the campaign as Leeds easily beat Everton 3-1.The England international scored 71 times for Everton…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+          "author": "Tom Rostance, Emma Smith",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+          "time": "ভোর ৫:০০"
+        },
+        {
+          "headline": "No short-term fixes: Poch lays down January transfer terms",
+          "excerpt": "Mauricio Pochettino says any signings in the January transfer window must have a significant future at Manchester United as he fights to keep the club in the Premier League.\n  \n\nThe 20-time English champions were bottom of the table at Christmas but are now four points above the relegation zone after back-to-back wins over Nottingham Forest and Sunderland.However, they face a tough list of…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/no-short-term-fixes-poch-lays-down-january-transfer-terms-4375401",
+          "author": "AFP, London",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/2026-12-30T200358Z_1617513021_UP1EMCU1JQKFJ_RTRMADP_3_SOCCER-ENGLAND-MUN-SUN.JPG",
+          "time": "রাত ১২:৩৮"
+        },
+        {
+          "headline": "Littler to face Humphries in huge semi-final clash",
+          "excerpt": "Cross, the 2018 world champion, lost to Littler in the 2024 semis and last year's fourth round, but after an imperious tournament and some stunning darts against Beau Greaves, he had hoped to exact revenge.And he matched the world number one early on as 180s flowed and big checkouts were landed - Cross hitting two double tops for a 137 to pinch the first set but Littler responding to go 2-1…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+          "author": "Paul Higham",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
+          "time": "ভোর ৪:৪৯"
+        },
+        {
+          "headline": "Yamal set for Barcelona derby return",
+          "excerpt": "Barcelona coach Hansi Flick said on Friday that star winger Lamine Yamal has recovered from injury and could return for this weekend's derby against Espanyol.\n  \n\nYamal, 19, picked up a right-thigh problem in early December but has recovered to boost table-topping Barcelona, who have an eight-point cushion on second-placed Real Madrid.\"I think everyone is motivated for the derby, Lamine…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/football/news/yamal-set-barcelona-derby-return-4375396",
+          "author": "AFP, Barcelona",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/Lamine_Yamal_Barca_01012027_a6f5_nab.jpg",
+          "time": "রাত ১২:৩৩"
+        },
+        {
+          "headline": "Leeds beat struggling Everton to jump into top four",
+          "excerpt": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.MATCH REPORT: Leeds United 3-1 EvertonAvailable to UK users only.",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+          "author": "",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
+          "time": "ভোর ৪:৩৯"
+        },
+        {
+          "headline": "Free entry ends as D3 Trophy T20 moves to playoffs",
+          "excerpt": "Fans will have to pay to watch the ongoing D3 T20 Trophy playoffs after the Bangladesh Cricket Board (BCB) on Friday announced ticket prices for the remaining fixtures. Entry was free for the league-stage matches in Mirpur, which concluded the same day.\n  \n\nFor the three matches at the Sher-e-Bangla National Cricket Stadium (SBNCS) in Mirpur -- the Eliminator and Qualifier 1 on January 3, and…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/free-entry-ends-d3-trophy-t20-moves-playoffs-4375381",
+          "author": "Sports Reporter",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/938056915_122115093981524852_5809426680569748717_n.jpg",
+          "time": "রাত ১২:২৫"
+        },
+        {
+          "headline": "Seven Rings cruise past Blue Star to top D3 T20 standings",
+          "excerpt": "Published : 2 January 2027\n            \n          \n          •\n                Updated : 2 January 2027, 00:26\n            \n        \n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\n\t\tSports Reporter \n\t\t\t\t\t\n\n\t\t\t\t\t\n\n\t\t\t\n  \n                  \n              \n                  \n\n  \n\n\n\t\t\t\n\t\t\t\t\t\t\tPhoto: Firoz Ahmed \n\t\t\t\t\t\t\n  \n\n\n\t\t\t\n\t\t\t\t\t\nSeven Rings secured top spot in the D3 Trophy T20 standings with an eight-wicket victory over…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/seven-rings-cruise-past-blue-star-top-d3-t20-standings-4375376",
+          "author": "Sports Reporter",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2027-01/WhatsApp%20Image%202027-01-01%20at%207.36.31%20PM.jpeg",
+          "time": "রাত ১২:১৯"
+        },
+        {
+          "headline": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+          "excerpt": "Brazilian striker Arthur Sales has died at the age of 24 after suffering a serious head injury during a training session last month. South African Premiership side Mamelodi Sundowns announced Sales' death via a statement on Friday, saying the club are \"deeply saddened\" by the player's passing. Sales was involved in a collision on 19 December in Cape Town as Sundowns prepared for their league…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+          "author": "Lorraine McKenna",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+          "time": "রাত ১:০৮"
+        },
+        {
+          "headline": "Hasan expected to recover in time for February's England Tests",
+          "excerpt": "Bangladesh pacer Hasan Mahmud is expected to recover in time for the England Tests, Bangladesh Cricket Board (BCB) sources have confirmed following his recent assessment in England.\n  \n\n“Hasan will take an injection. After that, he will rest for two weeks and won't bowl. He will start bowling after two weeks, and after bowling for three to four weeks, he'll be match fit,” a BCB official informed…",
+          "source": "The Daily Star Sports",
+          "link": "https://www.thedailystar.net/sports/cricket/news/hasan-expected-recover-time-februarys-england-tests-4375336",
+          "author": "Sports Reporter",
+          "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-08/Hasan%20Mahmud%20vs%20Australia.jpg",
+          "time": "রাত ১০:২১"
+        },
+        {
+          "headline": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+          "excerpt": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.Bayer Leverkusen have pushed back on enquiries from Manchester United for 23-year-old England defender Jarell Quansah. (Teamtalk), externalManchester City's 25-year-old Algeria left-back Rayan Ait-Nouri is attracting interest from Al Ittihad, as…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+          "author": "BBC Sport",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+          "time": "রাত ২:১৭"
+        },
+        {
+          "headline": "Knight shines as Gloucester beat Bristol in snow",
+          "excerpt": "The PremGloucester (14) 34Tries: W Knight 4, Innard Cons: Barton 3 Pens: BartonBristol (5) 5Tries: Oghre Teenage wing Will Knight starred by scoring four tries to continue his scintillating form as Gloucester leapfrogged local rivals Bristol up to second in the Prem with a convincing 34-5 win.On a freezing, snowy night at a sold-out Kingsholm, where it was unsure if the game was going ahead…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+          "author": "Sophie Hurcom",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c3cf/live/c11a0ae0-0626-11f2-9eb8-877b30e7c4ae.jpg",
+          "time": "ভোর ৫:০৬"
+        },
+        {
+          "headline": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+          "excerpt": "Image source, SNSByRichard WintonBBC Sport ScotlandNew year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership. The 2027 fixture list begins with two derbies - one in Dundee, one in Glasgow. And while events at Ibrox will, predictably, overshadow what happens elsewhere, that's not to say there is not intrigue aplenty in the other five matches.We'll leave the Old Firm chat…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+          "author": "Richard Winton",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
+          "time": "রাত ১০:৫২"
+        },
+        {
+          "headline": "Everton have been in more difficult positions before - Moyes",
+          "excerpt": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.MATCH REPORT: Leeds United 3-1 EvertonAvailable to UK users only.",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+          "author": "",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg",
+          "time": "ভোর ৪:৫৫"
+        },
+        {
+          "headline": "I'm happy to have Calvert-Lewin - Farke",
+          "excerpt": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.MATCH REPORT: Leeds United 3-1 EvertonAvailable to UK users only.",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+          "author": "",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+          "time": "ভোর ৪:৪৬"
+        },
+        {
+          "headline": "Swansea boss plans one beer to mark first home win",
+          "excerpt": "Freyr Alexandersson said he would allow himself one beer to celebrate after registering the first home win of his Swansea City reign.The Icelander's side eased to a 3-1 victory over Charlton Athletic to keep pace in the Championship play-off race.It was a maiden victory at the Swansea.com Stadium for Alexandersson at the fourth time of asking, while it was a first win anywhere since success in…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cx244977l9e4o?at_medium=RSS&at_campaign=rss",
+          "author": "Gareth Vincent",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9cad/live/8de5ef10-060b-11f2-85b4-1b284a3c9f91.jpg",
+          "time": "রাত ১:০৫"
+        },
+        {
+          "headline": "Meet the 14-year-old, trailblazing tennis player",
+          "excerpt": "Image source, BBC SportImage caption, Aryia Pringle-Quinn became the youngest player to win the Irish National Indoor titleByAndy GrayBBC Sport NI JournalistWhile most people were getting ready to celebrate the new year, Aryia Pringle-Quinn was making history.Aged just 14, she became the youngest player to ever win the Irish Indoor Senior title, when she won the final at Fitzwilliam Lawn Tennis…",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss",
+          "author": "Andy Gray",
+          "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8a5e/live/43ef8cd0-0611-11f2-9442-7bcd45367936.jpg",
+          "time": "রাত ১:০০"
+        }
+      ]
+    }
+  },
+  {
     "dt": "2027-01-01T05:32:44.385Z",
     "file": "runs/2027-01-01-0532.html",
     "counts": {
